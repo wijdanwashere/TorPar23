@@ -1,0 +1,9176 @@
+Gare de Mantes-la-Jolie
+Gare de Vernon-Giverny
+Gare de Gaillon-Aubevoye
+Gare de Val-de-Reuil
+Gare de Oissel
+Gare de Rouen-Rive-Droite
+Gare de Paris-St-Lazare
+Gare de Montville
+Gare de Clères
+Gare de Auffay
+Gare de Dieppe
+Gare de Yvetot
+Gare de Bréauté-Beuzeville
+Gare de Le Havre
+Gare de Pont-de-l'Arche
+Gare de Evreux - Normandie
+Gare de Bernay
+Gare de Lisieux
+Gare de Caen
+Gare de Bayeux
+Gare de Lison
+Gare de Carentan
+Gare de Valognes
+Gare de Cherbourg
+Gare de Pont-l'Evêque
+Gare de Trouville-Deauville
+Gare de Dreux
+Gare de Verneuil-sur-Avre
+Gare de L'Aigle
+Gare de Surdon
+Gare de Argentan
+Gare de Briouze
+Gare de Flers
+Gare de Vire
+Gare de Villedieu (Gare)
+Gare de Folligny
+Gare de Granville
+Gare de Paris-Montp.3-Vaug.
+Gare de Paris-Montparnasse 1-2
+Gare de Versailles-Chantiers
+Gare de Nonancourt
+Gare de Ste-Gauburge
+Gare de Bourges
+Gare de St-Florent-sur-Cher
+Gare de Châteauneuf-sur-Cher
+Gare de St-Amand-Montrond-Orval
+Gare de Vallon-en-Sully
+Gare de Montluçon-Ville
+Gare de Nevers
+Gare de Paris-Austerlitz
+Gare de Aubrais-(les)
+Gare de Salbris
+Gare de Vierzon
+Gare de Paris-Bercy
+Gare de Gien
+Gare de Briare
+Gare de Cosne-sur-Loire
+Gare de Nemours-St-Pierre
+Gare de Montargis
+Gare de Nogent-sur-Vernisson
+Gare de Pouilly-sur-Loire
+Gare de Tracy-Sancerre
+Gare de La-Charité-sur-Loire
+Gare de Pougues-les-Eaux
+Gare de Fourchambault
+Gare de Paris-Gare-de-Lyon
+Gare de Orléans
+Gare de Blois-Chambord
+Gare de Onzain-Chaumont-/-L
+Gare de Amboise
+Gare de St-Pierre-des-Corps
+Gare de Tours
+Gare de Amiens
+Gare de Abbeville
+Gare de Noyelles-sur-Mer
+Gare de Rue
+Gare de Rang du Fl. Verton Ber.
+Gare de Etaples Le Touquet
+Gare de Boulogne Ville
+Gare de Marquise Rinxent
+Gare de Calais Ville
+Gare de Longueau
+Gare de Paris Gare du Nord
+Gare de St-Just-SNCF
+Gare de Clermont-de-l'Oise
+Gare de Creil
+Gare de Compiègne
+Gare de St Quentin
+Gare de Aulnoye Aymeries
+Gare de Maubeuge
+Gare de Pont-Ste-Maxence
+Gare de Noyon
+Gare de Chauny
+Gare de Tergnier
+Gare de Busigny
+Gare de Caudry
+Gare de Cambrai Ville
+Gare de Le Cateau
+Le Mont St Michel
+Gare de Alençon
+Gare de Sées
+Gare de St-Pierre-sur-Dives
+Gare de Mézidon-Canon
+Gare de Le Mans
+Gare de Montbizot
+Gare de Vivoin-Beaumont
+Gare de Château-du-Loir
+Gare de Ecommoy
+Gare de La Hutte-Coulombiers
+Gare de Chartres
+Gare de Amilly-Ouerray
+Gare de St-Aubin-St-Luperce
+Gare de Courville-sur-Eure
+Gare de Pontgouin
+Gare de La Loupe
+Gare de Bretoncelles
+Gare de Condé-sur-Huisne
+Gare de Nogent-le-Rotrou
+Gare de Le Theil-la-Rouge
+Gare de La Ferté-Bernard
+Gare de Sceaux-Boessé
+Gare de Connerré-Beillé
+Gare de Montfort-le-Gesnois
+Gare de St-Mars-la-Brière
+Gare de Champagné
+Gare de Rambouillet
+Gare de Gazeran
+Gare de Epernon
+Gare de Maintenon
+Gare de St-Piat
+Gare de Jouy
+Gare de La Villette-St-Prest
+Gare de Chouzy
+Gare de Limeray
+Gare de Veuves-Monteaux
+Gare de Noizay
+Gare de Montlouis
+Gare de La Chapelle-St-Mesmin
+Gare de Chaingy-Fourneaux-Plage
+Gare de St-Ay
+Gare de Meung-sur-Loire
+Gare de Baule
+Gare de Beaugency
+Gare de Mer (Loir-et-Cher)
+Gare de Suèvres
+Gare de Ménars
+Gare de La Chaussée-St-Victor
+Gare de Lyon-Perrache
+Gare de Lyon-Part-Dieu
+Gare de Lozanne
+Gare de Bois-d'Oingt-Légny
+Gare de Lamure-sur-Azergues
+Gare de Chauffailles
+Gare de La Clayette-Baudemont
+Gare de Paray-le-Monial
+Gare de Digoin
+Gare de Gilly-sur-Loire
+Gare de Dompierre-Sept-Fons
+Gare de Moulins-sur-Allier
+Gare de Saincaize
+Gare de Villefranche-sur-Cher
+Gare de Gièvres
+Gare de Selles-sur-Cher
+Gare de St-Aignan-Noyers
+Gare de Montrichard
+Gare de Chenonceaux
+Gare de Bléré-la-Croix
+Gare de Villefranche-Vernet-l.B
+Gare de Serdinya
+Gare de Joncet
+Gare de Olette-Canaveilles-l.B.
+Gare de Nyers
+Gare de Thuès-les-Bains
+Gare de Thuès-Carança
+Gare de Fontpédrouse-St-Thomas
+Gare de Sauto
+Gare de Planès
+Gare de Mont-Louis-la-Cabanasse
+Gare de Bolquère-Eyne
+Gare de Font-Romeu-Odeillo-Via
+Gare de Estavar
+Gare de Saillagouse
+Gare de Err
+Gare de Ste-Léocadie
+Gare de Osséja
+Gare de Bourg-Madame
+Gare de Ur-les-Escaldes
+Gare de Béna-Fanes
+Gare de Latour-de-Carol-Enveitg
+Gare de Gap
+Gare de Chorges
+Gare de Embrun
+Gare de Montdauphin-Guillestre
+Gare de L'Argentière-les-Ecrins
+Gare de Briançon
+Gare de Romans-Bourg-de-Péage
+Gare de Valence-TGV
+Gare de Valence-Ville
+Gare de Livron
+Gare de Crest
+Gare de Saillans
+Gare de Die
+Gare de Luc-en-Diois
+Gare de Veynes-Dévoluy
+Gare de Serres
+Gare de Laragne
+Gare de Sisteron
+Gare de Château-Arnoux-St-Auban
+Gare de La Brillanne-Oraison
+Gare de Manosque-Gréoux
+Gare de Meyrargues
+Gare de Aix-en-Provence
+Gare de Gardanne
+Gare de Simiane
+Gare de Septèmes
+Gare de Saint-Antoine
+Gare de Marseille-St-Charles
+Gare de St-Joseph-Le-Castellas.
+Gare de Ste-Marthe-en-Provence
+Gare de Picon-Busserine.
+Aix-Gare-Routière
+Gare de Toulon
+Gare de Carnoules
+Gare de Les Arcs-Draguignan
+Gare de Fréjus
+Gare de St-Raphaël-Valescure
+Gare de Mandelieu-la-Napoule
+Gare de Cannes-la-Bocca
+Gare de Cannes
+Gare de Juan-les-Pins
+Gare de Antibes
+Gare de Cagnes-sur-Mer
+Gare de St-Laurent-du-Var
+Gare de Nice-St-Augustin
+Gare de Nice-Ville
+Gare de Nice-Riquier
+Gare de Villefranche-sur-Mer
+Gare de Beaulieu-sur-Mer
+Gare de Monaco-Monte-Carlo
+Gare de Carnolès
+Gare de Menton
+Gare de Annecy
+Gare de Rumilly
+Gare de Albens
+Gare de Grésy-sur-Aix
+Gare de Aix-les-Bains-le-Revard
+Gare de Chambéry-Chal.-les-Eaux
+Gare de Montmélian
+Gare de Pontcharra-sur-Bréda
+Gare de Grenoble U.-Gières
+Gare de Grenoble
+Gare de Moirans
+Gare de Tullins-Fures
+Gare de St-Marcellin
+Gare de St-Hilaire-St-Nazaire
+Gare de Montélimar
+Gare de Pierrelatte
+Gare de Bollène-la-Croisière
+Gare de Orange
+Gare de Avignon-Centre
+Gare de Genève
+Gare de Bellegarde-s-V. Gare
+Gare de Seyssel-Corbonod
+Gare de Culoz
+Gare de Vinay
+Gare de La Verpillière
+Gare de Bourgoin-Jallieu
+Gare de La Tour-du-Pin
+Gare de Voiron
+Gare de Vienne
+Gare de Le Péage-de-Roussillon
+Gare de Tain
+Gare de St-Peray
+Gare de Le Teil
+Gare de Arles
+Gare de St-Martin-de-Crau
+Gare de Miramas
+Gare de Vitrolles-Aér-Marseille
+Gare de Dijon-Ville
+Gare de Beaune
+Gare de Chagny
+Gare de Chalon-sur-Saône
+Gare de Tournus
+Gare de Mâcon-Ville
+Gare de Belleville-sur-Saône
+Gare de Villefranche-sur-Saône
+Gare de St-Germain-au-Mont-d'Or
+Gare de Bourg-en-Bresse
+Gare de Laroche-Migennes
+Gare de St-Florentin-Vergigny
+Gare de Tonnerre
+Gare de Nuits-sous-Ravières
+Gare de Montbard
+Gare de Les Laumes-Alésia
+Gare de Sens
+Gare de Joigny
+Gare de Etigny-Véron
+Gare de Villeneuve-sur-Yonne
+Gare de St-Julien-du-Sault
+Gare de St-Pierre-d'Albigny
+Gare de Grésy-sur-Isère
+Gare de Frontenex
+Gare de Albertville
+Gare de Notre-Dame-de-Briançon
+Gare de Moûtiers-Salins-Brides
+Gare de Aime-la-Plagne
+Gare de Landry
+Gare de Bourg-St-Maurice
+Gare de Aiguebelette-le-Lac
+Gare de Lépin-le-Lac-la-Bauche
+Gare de St-Béron-la-Bridoire
+Gare de Pont-de-Beauvoisin
+Gare de Les Abrets-Fitilieu
+Gare de St-André-le-Gaz
+Gare de Ambérieu-en-Bugey
+Gare de Chamousset
+Gare de Aiguebelle
+Gare de Epierre-St-Léger
+Gare de St-Avre-la-Chambre
+Gare de St-Jean-de-Maurienne-A.
+Gare de St-Michel-Valloire
+Gare de Modane
+Gare de Besançon-Mouillère
+Gare de Morre
+Gare de Saône
+Gare de Mamirolle
+Gare de L'Hôpital-du-Gros-Bois
+Gare de Etalans
+Gare de Valdahon-Camp-Militaire
+Gare de Le Valdahon
+Gare de Avoudrey
+Gare de Gilley
+Gare de Morteau
+Gare de Le Locle-Col-des-Roches
+Gare de Le Locle
+Gare de La Chaux-de-Fonds
+Gare de Besançon-Viotte
+Gare de Crêt-du-Locle (le)
+Gare de Dole-Ville
+Gare de Mouchard
+Gare de Frasne
+Gare de Vallorbe-Cff
+Gare de Labergement-Ste-Marie
+Gare de Pontarlier
+Gare de Andelot
+Gare de Champagnole
+Gare de Champagnole-PE-Victor
+Gare de La Chaux-des-Crotenay
+Gare de La Chaumusse-Fort-du-Pl
+Gare de St-Laurent-en-Grandvaux
+Gare de Morbier
+Gare de Morez
+Gare de Saint-Claude
+Gare de Montbarrey
+Gare de Arc-et-Senans
+Gare de La Rivière
+Gare de Ste-Colombe
+Gare de Travers
+Gare de Neuchâtel
+Gare de Franois
+Gare de Belfort-Ville
+Gare de Danjoutin
+Gare de Meroux
+Gare de Morvillars
+Gare de Grandvillars
+Gare de Joncherey
+Gare de Delle
+Gare de Boncourt
+Gare de Buix
+Gare de Courtemaiche
+Gare de Courchavon
+Gare de Porrentruy
+Gare de Courgenay
+Gare de St Ursanne
+Gare de Glovelier
+Gare de Bassecourt
+Gare de Courfaivre
+Gare de Courtételle
+Gare de Delémont
+Gare de Moutier
+Gare de Grenchen Nrd
+Gare de Biel
+Gare de Delle Frontière
+Gare de Chamonix-Mont-Blanc
+Gare de Les Praz-de-Chamonix
+Gare de Les Tines
+Gare de Lajoux
+Gare de Argentière (Hte-Savoie)
+Gare de Montroc-le-Planet
+Gare de Le Buet
+Gare de Vallorcine
+Gare de St-Gervais-L-B-Le-Fayet
+Gare de Chedde
+Gare de Servoz
+Gare de Vaudagne
+Gare de Viaduc-Ste-Marie
+Gare de Les Houches
+Gare de Taconnaz
+Gare de Les Bossons
+Gare de Les Pèlerins
+Gare de Les Moussoux
+Gare de Chamonix-Aiguille-Midi
+Gare de Mons
+Gare de Lille Flandres
+Gare de Croix Wasquehal
+Gare de Croix l'Allumette
+Gare de Roubaix
+Gare de Tourcoing
+Gare de Mouscron / Moeskroen
+Gare de Courtrai/Kortrijk
+Gare de Charleroi Sud
+Gare de Namur
+Gare de Lezennes
+Gare de Hellemmes
+Gare de Pont de Bois
+Gare de Annappes
+Gare de Ascq
+Gare de Baisieux
+Gare de Froyennes.
+Gare de Tournai
+Gare de Mulhouse
+Gare de St-Louis (Haut-Rhin)
+Gare de Basel-SBB
+Gare de Strasbourg
+Gare de Sélestat
+Gare de Colmar
+Gare de Callac
+Gare de Le Pénity
+Gare de Carnoët-Locarn
+Gare de Carhaix
+Gare de Guingamp
+Gare de Mousteru
+Gare de Coat-Guégan
+Gare de Pont-Melvez
+Gare de Plougonver
+Gare de Les Mais
+Gare de Ussel
+Gare de Meymac
+Gare de Egletons
+Gare de Corrèze
+Gare de Tulle
+Gare de Aubazine-St-Hilaire
+Gare de Brive-la-Gaillarde
+Gare de Montchanin
+Gare de 
+Gare de Blanzy
+Gare de Montceau-les-Mines
+Gare de Galuzot
+Gare de Ciry-le-Noble
+Gare de Génelard
+Gare de St-Agnan
+Gare de Decize
+Gare de Imphy
+Gare de Etang
+Gare de Mesvres
+Gare de Broye
+Gare de St-Symphorien-de-Marma.
+Gare de Marmagne-Gare
+Gare de Le Creusot
+Gare de Autun
+Gare de Luzy(Nièvre)
+Gare de Cercy-la-Tour
+Gare de Nuits-St-Georges
+Gare de Nice-Pont-Michel
+Gare de L'Ariane-la-Trinité
+Gare de La Trinité-Victor
+Gare de Drap-Cantaron
+Gare de Halte-De-Fontanil
+Gare de Peillon-Ste-Thècle
+Gare de Peille
+Gare de L'Escarène
+Gare de Touet-de-l'Escarène
+Gare de Sospel
+Gare de Breil-sur-Roya
+Gare de Fontan-Saorge
+Gare de St-Dalmas-de-Tende
+Gare de La Brigue
+Gare de Tende
+Gare de Annemasse
+Gare de Chêne-Bourg
+Gare de Genève Eaux-Vives
+Gare de Genève-Champel
+Gare de Lancy Bachet
+Gare de Lancy-Pont-Rouge
+Gare de Genève-Sécheron
+Gare de Chambésy
+Gare de Les Tuileries
+Gare de Genthod-Bellevue
+Gare de Creux-de-Genthod
+Gare de Versoix
+Gare de Pont-Céard
+Gare de Mies
+Gare de Tannay
+Gare de Coppet
+Gare de Bons-en-Chablais
+Gare de Thonon-les-Bains
+Gare de Evian-les-Bains
+Gare de Machilly
+Gare de Perrignier
+Gare de Cluses (Hte-Savoie)
+Gare de Sallanches-Comb.Megève
+Gare de Reignier
+Gare de La Roche-sur-Foron
+Gare de St-Pierre-en-Faucigny
+Gare de Bonneville
+Gare de Marignier
+Gare de Magland
+Gare de Mesves-Bulcy
+Gare de La Marche
+Gare de Tronsanges
+Gare de Garchizy
+Gare de Vauzelles
+Gare de Les Perrières
+Gare de Nevers-Le-Banlay
+Gare de Béard
+Gare de Pringy
+Gare de Groisy-Thorens-la-Caill
+Pringy-Gare-Arret-Sibra
+Gare de Bening
+Gare de Forbach
+Gare de Saarbrücken /Sarrebruck
+Gare de Metz-Ville
+Gare de Rémilly
+Gare de Herny
+Gare de Faulquemont
+Gare de St-Avold
+Gare de Hombourg-Haut
+Gare de Téting (Moselle)
+Bitche
+Eguelshardt-(-Abri-)
+Bannstein
+Philippsbourg (Lieschb)
+Philippsbg-Falkenstein
+Niederbronn (Usine)
+Gare de Niederbronn
+Niederbronn-H.-de-Ville
+Niederbronn (Archéo)
+Gare de Reichshoffen-Ville
+Reichshoffen-Usines
+Gundershoffen (cygne)
+Gare de Gundershoffen
+Gare de Mertzwiller
+Mertzwiller (Moulin)
+Gare de Schweighouse (Bas-Rhin)
+Schweighouse-(Villa)
+Gare de Haguenau
+Bitche-Camp
+Bitche-Quartier-Driant
+Haguenau-(Statuette)
+Marienthal-(Basilique-N
+Gare de Marienthal
+Kaltenhouse-Rue-Bischwi
+Bischwiller-(Vestra).
+Gare de Bischwiller
+Bischwiller-Eglise
+Kurtzenhouse-(CMDP)
+Kurtzenhouse-(Mairie)
+Weyersheim-R-République
+Hoerdt-(Mairie)
+Hoerdt-(M.De-Retraite)
+Gare de Wissembourg
+Wissembourg-Altenstadt.
+Riedseltz-Centre
+Riedseltz-Chapelle
+Ingolsheim-(Centre).
+Schoenenbourg-Centre.
+Gare de Soultz-sous-Forêts
+Surbourg-St-Aboga.
+Walbourg-Séminaire.
+Bouxwiller-Babenhausen
+Gare de Obermodern
+Pfaffenhoffen-Républiqu
+Pfaffenhoffen-(Mairie).
+La-Walck-Monument
+Niedermodern/Uberach
+Bouxwiller-Schattenmann
+Bouxwiller-Centre-Ville
+Bouxwiller-Clos-des-S.
+Neubourg-(Eglise).
+Schweighouse-M.-Leclerc
+Schweighouse-Eglise-P.
+Haguenau-Moulin-Neuf.
+Dossenheim-(Mairie)
+Dossenheim-Lotissement
+Neuwiller-(Pharmacie)
+Neuwiller-R.-Bouxwiller
+Gare de Ingwiller
+Menchhoffen-(Abri)
+Gare de Saverne
+Uttwiller-R-Principale.
+Saverne-(Lycée-Verne)
+Saverne-(Pl.-Dragons)
+Saverne-(Ht-Barr)
+Gare de Fegersheim-Lipsheim
+Gare de Erstein
+Gare de Benfeld
+Gare de Herrlisheim-près-Colmar
+Gare de Rouffach
+Rouffach-(CHS)
+Gare de Merxheim
+Merxheim-(Pl.-CDG)
+Gare de Raedersheim
+Buswiller-Eglise
+Ettendorf-(Angle-Pont)
+Ettendorf-Pl;-de-L'ecol
+Ettendorf-Gare-Routière
+Alteckendorf-Abri
+Alteckendorf-Mairie
+Alteckendorf-Eckendorf
+Minversheim-Rue-Princip
+Gare de Mommenheim
+Gare de Diemeringen
+Adamswiller-(Mairie).
+Adamswiller Lot. forêt.
+Gare de Tieffenbach-Struth
+Frohmuhl- (Lavoir)
+Col-De-Puberg
+Gare de Wingen-sur-Moder
+Wimmenau-(D919 R/Gar)
+Gare de Sarreguemines
+Gare de Oermingen
+Lichtenberg-(Eglise).
+Lichtenberg-(Picardie)
+Reipertswiller-SP.
+Wimmenau
+Wimmenau-(Centre).
+Gare de Dettwiller
+Wilwisheim-(Hte Montée)
+Gare de Hochfelden
+Schwindratzheim-Leclerc
+Brumath-(Mairie).
+Stephansfeld-(Hopital).
+Gare de Lutzelbourg
+Gare de Kruth
+Oderen-(La-Poste).
+Fellering-(Eglise).
+Gare de Wesserling
+Ranspach-Anc.-Fonderie.
+St-Amarin-Hotel-Cheval.
+Malmerspach-Rond-Point.
+Moosch-(Mairie).
+Willer-/-Thur-(Mairie).
+Bitschwiller-/-T-Mairie
+Gare de Thann-Saint-Jacques
+Gare de Thann
+Vieux-Thann-Park.-Gare.
+Cernay-(Eglise).
+Gare de Cernay (Haut-Rhin)
+Gare de Graffenwald
+Gare de Lutterbach (Haut-Rhin)
+Dornach-Incorporation
+Thann Arrêt La Poste
+Gare de Metzeral
+Muhlbach/Munster-Mairie
+Breitenbach-Breit's-Bar
+Luttenbach-(Fronzel).
+Luttenbach-R-Principale
+Gare de Munster
+Munster-D417-Badischhof
+Gunsbach-Restaurant.
+Wihr-Soultz-D-417.
+Walbach-La-Forge Abri
+Turckheim-P.-République
+Logelbach-Arrêt-Hirn
+Colmar-St-Jo-VSG
+Ingersheim-Arrêt-Centre
+Sewen-(Eglise)
+Sewen-(11-Gd-Rue)
+Dolleren-(Mairie)
+Oberbruck-(Rest.Ast)
+Wegscheid-(Numéro-64)
+Kirchberg-(Café-Rose)
+Kirchberg-(Lotissement)
+Niederbruck-Centre
+Sickert-(Abri)
+Masevaux-Off.-Tourisme
+Masevaux-(Pharmacie)
+Masevaux-Café-Sports
+Lauw-numéro-20
+Lauw-(Cimetère)
+Sentheim-Gge-Renault
+Sentheim-(Eglise)
+Sentheim-M.-de-Repos
+Guewenheim-Café-2-clés
+Burnhaupt-Ht- Café/Gare
+Burnhaupt-Ht-Gendarmeri
+Aspach-Bs-Malakov
+Aspach-le-Haut-(gare)
+Aspach-le-Haut-D103/34
+Cernay-(St André)
+Cernay-(Lycée)
+Rixheim-Arrêt-Barrière.
+Gare de Habsheim
+Sierentz-Rest.-Soleil.
+Bartenheim-(Pharmacie).
+Rosteig-Mon.-Aux-Morts
+Wingen-sur-Moder-Mairie
+Monswiller-(Rue-Haute)
+Monswiller-(Zornhoff)
+Steinbourg-Rte-Saverne
+Steinbourg-(Mairie)
+Steinbourg-Ernolsheiml
+Hattmatt-(Mairie)
+Hattmatt-S.-Polyvalente
+Saverne-(Lycée-Sources)
+Gare de Steinbourg
+Gare de Herrlisheim (Bas-Rhin)
+Gare de Gambsheim
+Gambsheim-(Poste).
+Gambsheim-Peugeot.
+Kilstett-Rue-de-la-Gare
+Gare de La Wantzenau
+Gare de Hoenheim-Tram
+Bischheim-Arrêt-CTS-R.G
+Gare de Lauterbourg
+Gare de Seltz
+Gare de Roeschwoog
+Gare de Barr
+Obernai-Passage-Niveau.
+Gare de Rosheim
+Gare de Molsheim
+Gare de Entzheim-Aéroport
+Scherwiller rue Gare
+Gare de Dambach-la-Ville
+Epfig-Eglise-/-RN.
+Eichhoffen-Gare.
+Gare de Gertwiller
+Gare de Goxwiller
+Gare de Bischoffsheim
+Rosheim-Maison-Enfance.
+Gare de Dorlisheim
+Gare de Duppigheim
+Gare de Duttlenheim-Ernolsheim-
+Gare de Dachstein
+Mutzig-Passage-A-Niveau
+Mutzig-Porte-Ctre.
+Gresswiller-(Abri).
+Gare de Heiligenberg-Mollkirch
+Gare de Urmatt
+Lutzelhouse-Abri-Eglise
+Wisches-(Abri-Eglise).
+Gare de Russ-Hersbach
+Gare de Schirmeck-la-Broque
+Gare de Rothau
+Gare de St-Blaise-Roche-Poutay
+Saales-(Mairie).
+Gare de Saales
+Gare de Altkirch
+Illfurth-Croisement-Gar
+Zillisheim-(Mohn)
+Gare de Petit-Croix
+Gare de Montreux-Vieux
+Gare de Dannemarie
+Kintzheim-(Cigoland)
+Kintzheim-Mairie
+Orschwiller-Chapelle
+St-Hippolyte-Hot-Munsch
+St-Hippolyte-Parc-Walte
+Rorschwihr-Mairie
+Bergheim-Porte-Haute
+Guémar-Rd-Point-Sony
+Ribeauville-Gare-Routière
+Zellenberg-Route-du-Vin
+Riquewihr-Poste
+Liepvre-(-R.-GUTH-)
+Lièpvre-(Pharmacie)
+Lièpvre-(Rte-Vancelle)
+La-Vancelle-(Centre)
+La-Vancelle-(hurst)
+Châtenois-V.-Villé-Gare
+Châtenois-(Gare)
+Sélestat-R-S-Marie-/-Ms
+Sélestat-(Schweisguth)
+Selestat-(Koeberlé)
+Sèlestat-(Schwilgué)
+Gare de St-Dié-des-Vosges
+Saint-Die-Rue-D'Alsace
+Ste-Marguerite-(Cora)
+Ste-Marguerite-Village
+Remomeix-(Abri)
+Raves-(Ancienne-Gare)
+Ste-Marie-/-Ms-S.Techni
+Ste-Marie-/-Ms-(Musées)
+Ste-Marie-/-Mines-Maire
+Ste-Marie-/-Ms-Pl-.CdG
+Ste-Marie/-Ms-(-Théâtre
+Ste-Marie-/-Ms-(-Super-
+Ste-Croix/Mines-Sq-de-G
+Ste-Croix-Ms-Centre
+Ste-Croix/Mines-Stimbac
+Liepvre-(-Musloch-)
+Rombach-Le-F-(Pl-Fêtes)
+Rombach-Le-F-(Scierie)
+Lièpvre-R.-Vieux-Moulin
+Lièpvre-Bois-Abbesse-ZI
+Lièpvre-(Centre)
+Liepvre-(-Ecoles-)
+Urcay-Hotel-du-Lyon-d'O
+Meaulne-Place-Centrale
+La Grave-Carrefour
+Reugny RN 144
+Ville-Gozet-Henri-Dunan
+St-Florent-Sur-Cher-Gar
+Gare de Magnette
+Reugny-Rue-Bascule
+Gare de Clermont-Ferrand
+Laqueuille
+St-Sauves-Bourg
+La-Bourboule-Centre
+La Bourboule
+Le-Mont-Dore-Centre
+Le Mont Dore Ski
+Le-Mont-Dore-Gare
+Rochefort-Montagne
+Tauves
+Lanobre
+Bort-les-Orgues
+Bort-les-Orgues-Ville
+Quatre-Routes-de-Saigne
+Ydes
+Vendes
+Mauriac
+Mauriac-Lycée-Cortat
+Bourg-Lastice-Pl.-Poste
+Eygurande-Merlines
+Gare de Gannat
+Gannat-Lycée-Procule
+Gannat-Lycée-Eiffel
+Gare de Aigueperse
+Pontmort RN9/D17
+Gare de Riom-Châtel-Guyon
+Gare de Commentry
+Gare de Lapeyrouse(Puy-de-Dôme)
+Gare de Vichy
+Gare de St-Germain-des-Fossés
+MONTLUCON LEM
+Gare de St-Denis-près-Martel
+Gare de Puybrun
+Gare de Bretenoux-Biars
+Gare de Laroquebrou
+Gare de Aurillac
+Gare de Le Rouget
+Gare de Maurs
+Gare de Bagnac
+Gare de Figeac
+Gare de Capdenac
+Gare de Vertaizon
+Gare de Lezoux
+Gare de Pont-de-Dore
+Gare de Thiers
+Chabreloche-Pont-Bascul
+Noirétable
+Gare de Boën
+Gare de Montbrison
+Gare de Bonson
+Saint-Etienne-Chtx GR
+Gare de Aulnat-Aéroport
+Gare de Pont-du-Château
+Gare de Arvant
+Gare de Brioude
+Vieille-Brioude
+La Chomette
+Paulhaguet-Monument
+Gare de Langeac
+Le Treuil
+St-Eble
+St-George-d'Aurac-Bourg
+Sainte-Eugénie-de-Ville
+Fix-St-Geneys-RN102.
+Coubladour-Rond-Point
+Lanthenas
+Borne
+Puy-en-Velay-Hopital
+Le Puy-en-Velay Lafayette
+Gare de Le Puy-en-Velay
+Brioude-Lycée-Lafayette
+Gare de St-Georges-d'Aurac
+Gare de Issoire
+Gare de Le Breuil-sur-Couze
+Jumeaux
+Gare de Brassac-les-Mines
+Gare de Paulhaguet
+Brassac-les-Mines-Ly-Ra
+St-Florine-Place-F-Mitt
+Ste-Florine-Lycée-C-fav
+Arrest-Usine-Mélius
+Le-Breuil-sur-Couze-Lyc
+Gare de Vic-le-Comte
+Gare de Parent-Coudes-Champeix
+Issoire-Lycée-Murat
+Issoire-Lycée-Deville
+Le Breuil/Couzes-S.-Fêt
+Gare de Massiac-Blesle
+Gare de Neussargues
+Gare de Murat (Cantal)
+Gare de Le Lioran
+Gare de Vic-sur-Cère
+Gare de Varennes-sur-Allier
+Ancizes-St-Georges-Bour
+Ancizes-St-Georges-Usin
+St-Georges-Mons-Ecoles
+Paugnat-Eglise
+Moulet-Marcenat
+Gare de Volvic
+Clermont-Uni-T2C.
+Royat-T2C-Beausite.
+Durtol-squa-sabourin.
+Pontgibaud-Ville
+Le Vauriat
+St-Eloy
+St-Eloy-les-Mines-Lycée
+St-Gervais-Mairie
+St-Gervais-Ch-LPA.
+Chateauneuf-Lamontgie
+Manzat
+Chatel-Guyon-Tourisme
+Montaigut-en-Combraille
+Durdat-Larequille
+Neris les Bains Place
+Gare de St-Flour-Chaudes-Aigues
+St-Flour-les-Allées
+Talizat
+Roueyre
+Andelat
+Gare de St-Chély-d'Apcher
+Riom_Es_M_la_Poste.
+Riom-es-Montagne-Cliniq
+St-Amandin
+Condat
+Feniers
+Marcenat
+Landeyrat
+Allanche
+Ste-Anastasie
+Gare de Lavoûte-sur-Loire
+Gare de St-Vincent-le-Château
+Gare de Vorey
+Gare de Chamalières
+Gare de Retournac
+Beauzac-Rue-des-Vivats
+Gare de Bas-Monistrol
+Gare de Aurec
+Gare de Firminy
+Lyon-Part-Dieu-Gare-Rou
+Gare de Givors-Ville
+Gare de Rive-de-Gier
+Gare de St-Chamond
+Ambert
+Ambert-Ville
+Marsac-en-Livradois
+Arlanc-Place-Eglise
+Dore-Eglise
+La Chaise-Dieu
+Sembadel
+Monlet
+Allègre
+Allegre-Maison-Retraite
+Serres-Hte-Loire
+Céaux-d'Allègre
+Gare de Darsac
+Darsac-Lotissement
+Freycenet
+Coubladour
+Le Puy-en-Velay-Hermit.
+Le-Puy-en-Velay-Fayolle
+Saint-Paulien
+Abrest Mairie
+St-Yorre-Nouvel-Hotel
+St-Yorre-Croix-des-Vern
+Mariol
+Ris-Abris-Bus
+Puy-Guillaume-Ville
+Puy-Guillaume-Emmaüs
+La-Croix-St-Bonnet
+Chauprillade-(La)
+Thiers-Lycée
+Thiers-Ville-Mairie
+Thiers-le-Moutier
+Pont-de-Dore-le-Chambon
+Néronde
+Courpière
+Giroux
+Olliergues
+Vertolaye
+Nevers-Mouesse-ANPE
+Nevers-Petit-Canal
+St-Eloi-Eglise
+Imphy-Square-Lamartine
+Imphy-le-Grand-Vernay
+St-Ouen-le-Port-des-Boi
+St-Ouen-Arrêt-Cars
+Béard-Bourg
+Sougy-BIF-N81-D262
+St-Léger-Vignes-Valette
+St-Léger Vignes Mairie
+Decize-Ville
+Decize-Café-Bel-Aire
+Verneuil
+Fours
+Rémilly Le Charnay Pont
+Avrée
+Luzy-Ville
+Brion-Laisy-Mairie
+Gare de Brion-Laizy
+Gare de St-Pierre-le-Moûtier
+Chantenay-Imbert-Bourg
+Gare de Chantenay-St-Imbert
+Villeneuve-/-Allier-Cen
+Montbeugny-Centre
+Thiel-Sur-Acolin-Bus
+Diou-ville-Allier-(Bus)
+Perrigny-sur-Loire
+Digoin-Lycée
+Charolles
+Changy-Tourny-Monument
+Le-Guidon
+Dyo
+St-Symphorien-des-Bois
+La Chapelle-sous-Dun
+Chauffailles-Gambetta
+Poule-Mairie
+Poule
+St-Nizier-d'Azergues
+Lamure-Collège
+Grandris-Folletière.
+Chambost-Allières.
+Chamelet-Centre.
+Letra-Gabodière
+Ternand
+Gare de Chessy (Rhône)
+Gare de Chatillon-d'Azergues
+Gare de Seurre
+Gare de Mervans
+Gare de Louhans
+Gare de Auxerre-St-Gervais
+Gare de Vincelles
+Accolay-Le-Pont
+Gare de Vermenton
+Lucy-Sur-Cure-RD-606
+Gare de Arcy-sur-Cure
+Voutenay-/-Cure-Mairie
+Gare de Sermizelles-Vézelay
+Gare de Avallon
+Gare de Cravant-Bazarnes
+Gare de Mailly-la-Ville
+Gare de Châtel-Censoir
+Gare de Coulanges-Sur-Yonne
+Gare de Clamecy
+Tannay-Place-Eglise
+Gare de Flez-Cuzy-Tannay
+Gare de Corbigny
+Gare de Quimperlé
+Gare de Lorient
+Châteaubriant
+Martigné-Ferchaud
+Gare de Retiers
+Gare de Le Theil-de-Bretagne
+Gare de Janzé
+Gare de Dol
+Plerguer
+Miniac
+Pleudihen
+La Hisse
+Gare de Dinan
+Gare de Valençay
+La Gauterie
+Luçay-le-Male
+Gare de Faubourg-d'Orléans
+Gare de Romorantin-Blanc-Argent
+Gare de Les Quatre-Roues
+Gare de Pruniers
+Gare de Chabris
+Gare de Varennes-sur-Fouzon
+Gare de La Ferté-Imbault
+Gare de Selles-St-Denis
+Gare de Loreux
+Gare de Villeherviers
+Sedan-Place-Calonne
+Gare de Sedan
+Wadelincourt
+Pont-Maugis
+Remilly-Aillicourt
+Bazeilles
+Douzy
+Pouru-St-Rémy
+Sachy
+Wé
+Carignan Rue Paix
+Gare de Carignan
+Blagny
+Linay
+Fromy
+Margut-Fromy
+Margut Village
+La Ferté-sur-Chiers
+Gare de Châlons-en-Champagne
+Suippes-Ferme
+Suippes-Garage
+Suippes-Camp
+Ste-Ménéhould-Médiathèq
+Les-Islettes-Centre
+Clermont-En-Argonne-Cen
+Gare de Verdun
+Gare de Chaumont
+Chaumont-Gendarmerie
+Chaumont-Quartier-Foch
+Luzy-sur-Marne
+Foulain RN19
+Marnay-sur-Marne
+Vesaignes-sur-Marne
+Thivet
+Rolampont-Mairie
+Chanoy
+Humes RN19
+Langres-La-Maladière
+Langres-St-Gilles
+Gare de Langres
+Langres-Boulière
+Langres-Bel-Air
+Langres-Gendarmerie
+Gare de Joinville
+Rupt
+Fronville-Lotissement
+Gare de Donjeux
+Rouvroy-sur-Marne
+Gudmont-Centre
+Gare de Froncles
+Vignory Centre
+Vouécourt
+Soncourt
+Vraincourt-Vieville
+Vieville
+Roôcourt-la-Côte
+Bologne-Salle-des-Fêtes
+Chaumont-Hôpital
+Gare de St-Dizier
+Eurville-Mairie
+Bienville
+Bayard
+Gourzon
+Gare de Chevillon
+St-Dizier-Godard-Jeanso
+St-Dizier-St-Amand
+Marnaval-Eglise
+Rachecourt-sur-Marne
+Curel
+Chatonrupt
+Vecqueville
+Gare de Vitry-le-François
+Blesme-Haussignemont
+Blesme-Centre
+St-Eulien
+Villiers-en-Lieu
+Gare de Bar-sur-Aube
+Bar-sur-Aube (HV)
+Bar-sur-Aube(Hôpital)
+Bayel-Eglise
+Forges-de-Clairvaux(Les
+Clairvaux D12
+Ville-sous-La-Ferté
+Juvancourt
+Bricon(la Poste)
+Buxieres-les-Villiers
+Villiers-le-Sec(Mairie)
+Villiers-le-Sec(Poste)
+Gare de Troyes
+Troyes-Victor-Hugo
+Troyes(Bld 14 Juillet)
+Troyes-Quennedey
+St-Julien-Villas-Mairie
+Rouilly-St-Loup-Guérade
+Rouilly-St-Loup-D21
+Daudes
+Montaulin-Mairie
+Montaulin-vallée-Verte
+Lusigny-sur-Barse RN19
+Lusigny-sur-Barse Centr
+Le Ménilot
+Montiéramey-Eglise
+La Villeneuve-Ch.RN19
+Vendeuvre-Centre
+Gare de Vendeuvre (Aube)
+Magny-Fouchard
+Vauchonvilliers-Mairie
+Jessains-Eglise
+Trannes
+Bossancourt
+Arsonval
+Ailleville
+Bar-sur-Aube(Piscine)
+Longchamp-sur-Aujon
+Maranville-la-Poste
+Cirfontaines-en-Azois
+Pont-la-Ville
+Orges
+Brienon Mairie
+St-Florentin-Ville
+Neuvy-Sautour-RN
+Neuvy-Sautour
+Coursan-en-Othe
+Villeneuve-au-Chemin
+Montfey
+Ervy-le-Châtel-Halle
+Ervy-le-Châtel-Gare
+Auxon Eglise
+Montigny-les-Monts-Mair
+Chamoy-Carrefour D1/D23
+St Phal (Mon. Morts)
+Fays-La-Chapelle
+Jeugny (Eglise)
+Machy
+Longeville-Sur-Mogne-Ma
+Lirey-La-Chapelle
+St Jean Bonneval (Egl.)
+Villery
+Bouilly (Mairie)
+Troyes-Lombards
+Troyes-Chambre-Commerce
+Auxon-Route-Nationale
+Le Cheminot
+Roncenay
+Moussey
+St-Léger
+Rosières
+Payns Abri Savières
+Payns Mairie
+Payns Église
+Saint-Lyé Régales
+Saint Lyé Gravières
+Saint-Lyé Église
+Saint-Lyé Mantenay
+St-Lyé Maisons Brûlées
+Barberey-Route-de-Méry
+Barberey-Centre-Comm
+Troyes Pont Vert
+Troyes Théâtre Champ.
+Gare de Romilly-sur-Seine
+Maizières-Gde-P. Tabac
+Maizières-la-Gde-P. Égl
+Maizières Clairvaux
+Châtres S. Polyvalente
+Méry-sur-Seine HdV
+Mesgrigny Mairie
+Vallan-St-George Mairie
+Saint-Mesmin Courlanges
+Saint-Mesmin Monument
+Saint-Mesmin Gare SNCF
+Fontaine L. Grés Mairie
+Savières Rue St-Gilles
+Savière Impasse St-Phal
+Savières Arbre Liberté
+Gare de Nogent-sur-Seine
+Nogent-sur-Seine-Théât.
+Nogent-S/S De Gaulle
+Marnay-sur-Seine
+Pont-sur-Seine S.Martin
+Pont-S/S Fleming
+Crancey RN
+St-Hilaire-sous-Romilly
+Romilly-S/S Hôpital
+Romilly-S/S SNCF
+Gare de Hirson
+Gare de Charleville-Mézières
+Gare de Fismes
+Gare de Magneux-Courlandon
+Gare de Breuil-Romain
+Gare de Jonchery-sur-Vesle
+Gare de Muizon (PN32)
+Gare de Reims
+Gare de Aillevillers
+St-Loup-sur-Semouse
+Gare de Luxeuil-les-Bains
+Gare de Lure
+Gare de Ronchamp
+Gare de Champagney
+Gare de Arbois (Jura)
+Buvilly-Halte-Routiere.
+Gare de Poligny
+Gare de St-Lothain
+Passenans
+Domblans-Halte-Routier.
+Voiteur-Halte-Routiere.
+Montain-Lavigny
+Gare de Lons-le-Saunier
+Gare de Liesle
+Gare de Byans
+Dompierre-Halte-Rout.
+Bouverans-Halte-Routier
+Les Granges-Narboz
+Bonnevaux
+Vaux-et-Chantegrue
+Les Granges-Ste-Marie
+Malbuisson
+Les Longevilles-Rochej.
+St-Antoine
+Métabief
+Les Hôpitaux-Neufs
+Jougne
+Les-Tavins
+Gare de Alès
+Gare de Nîmes
+Gare de Langogne
+Gare de Luc (Lozère)
+Gare de La Bastide-St-Laurent
+Gare de Mende
+Gare de Bagnols-Chadenet
+Gare de Allenc
+Gare de Belvezet
+Gare de Chasserades
+Marvejols Place Chayla
+Gare de Marvejols
+Gare de Banassac-la-Canourgue
+Gare de Sévérac-le-Château
+Gare de Millau
+Gare de Aumont-Aubrac
+Costaros
+Pradelles
+L'Habitarelle
+Chirac-Ville
+Le-Monastier-Ville
+Les-Salelles-RN88
+Gare de Chanac
+Le-Bruel-RN88
+Gare de Barjac
+Balsieges-Arrêt-RN88
+Gare de Le Monastier
+Gare de Carcassonne
+Pomas-Lavoir
+Gare de Limoux-Flassian
+Gare de Limoux
+Alet-les-Bains
+Couiza-Ste-Anne
+Couiza-Montazels
+Esperaza
+Campagne-sur-Aude-Pont
+Quillan
+Gare de Bédarieux
+Gare de Magalas
+Gare de Béziers
+Gouzon-Champ-de-Foire
+Gare de Parsac-Gouzon
+Ajain
+Gare de Guéret
+Ussel-Place-Henri-Queui
+St-Angel
+Meymac-Bourg
+Maussac Pl de la Poste
+Maussac-le-Poteau
+Egletons-ville
+Rosiers-d'Egletons
+Gare de Montaignac-St-Hippolyte
+Eyrein
+Gare de Cornil
+Mirecourt
+Mirecourt (Lycée Agric)
+Mattaincourt-la-Poste
+Hymont-Mairie
+Gare de Vittel
+Gare de Contrexéville
+Gare de Nancy-Ville
+Ceintrey Eglise
+Gare de Pont-St-Vincent
+Ceintrey-Grp-Scolaire
+Vézelise Beauregard
+Tantonville-Ligneville
+Praye-sous-Vaudemont PN
+Diarville-Place-Midon
+Haréville-ss-Montf. Cte
+Martigny-les-Bains
+Lamarche-Centre-Arrêt
+Lamarche (Vosges)
+Rozières-sur-Mouzon
+Damblain Eglise
+Vézelise-J.-Leclerc
+Sion Saxon Basilique
+Praye-sous-Vaudémont
+Rémoncourt Pl. Fêtes
+Martigny-les-B-Thiebaut
+Cocheren (Village)
+Farébersviller (Moulin)
+Farébersviller (Cité)
+Théding
+Ebring Croisement
+Diebling-Forestière
+Diebling-Centre.
+Metzing
+Gare de Hundling
+Ippling
+Welferding Rue D France
+Sarreguemines (Poste)
+Welferding Cimetière-
+Farschviller (Centre)
+Gare de Charmes (Vosges)
+Igney (Centre)
+Gare de Igney-Avricourt
+Avricourt (Café St Nic)
+Avricourt (Rue de Lorr)
+Nouvel-Avricourt
+Réchicourt-le-Château
+Réchicourt-le-Chateau c
+Gondrexange D. Ketzing
+Gondrexange (Centre)
+Hertzing
+Héming-Mairie
+Bébing
+Sarrebourg (Verreries)
+Gare de Sarrebourg
+Sarrebourg-LP-Messmer
+Gare de Longuyon
+Longuyon (Pont-2-Eaux)
+Longuyon (La Machine)
+Viviers-sur-Chiers
+La Roche-sous-Montigny
+Montigny-sur-Chiers
+Cons-la-Grandville
+Cons-la-Grandville (Mo)
+Ugny-Meurthe-et-Moselle
+Cons-la-Grandville Lot.
+Lexy
+Lexy (Rue du Square)
+Lexy (Providence-Usine)
+Rehon-Poste
+Rehon
+Longwy-Route-de-Metz
+Longwy-Espace-Bus
+Gare de Longwy
+Gare de Montmédy
+Montmédy (Centre)
+Ire-le-Sec
+Marville Pl de l'Eglise
+Jean-les-Longuyon (St)
+Villers-le-Rond
+Vezin-Carrefour
+Charency-Carrefour
+Vilette-Centre
+Flabeuville (Carrefour)
+Colmey-Flabeuville
+Epiez-sur-Chiers
+Longuyon (Collège)
+Berthelming-Mairie
+Berthelming-Principale
+Bettborn-Grand-Rue
+Oberstinzel-Rue-Princip
+Sarraltroff R. la Forêt
+Sarraltroff (Mairie)
+Sarraltroff-Gare-SNCF
+Sarrebourg-Abri-Phalsbo
+Fénétrange (Gendarm.)
+Romelfing-Eglise
+Gosselming-Mairie
+Gosselming (Poste)
+Dolving-Rue-Sarrebourg
+Sarrebourg-Mairie
+Loudrefing
+Mittersheim (L'Escale)
+Mittersheim
+Fénétrange Carrefour Et
+Fenetrange-Mairie
+Romelfing-Rue-Europe
+Sarrebourg (Place Math)
+Gare de Morhange
+Morhange (Pl. Républiq)
+Morhange Jeanne d'Arc
+Racrange
+Bermering
+Bénestroff (Centre)
+Vahl-lès-Bénestroff
+Nébing
+Marimont-lès-Bénestroff
+Bassing
+Domnon-les-Dieuze
+Cutting
+Gare de Berthelming
+Sarrebourg-Méphisto
+St-Jean-de-Bassel-Eglis
+Sarraltroff-Fénétrange
+Sarrebourg-Hôpital
+Remilly-Place-du-11-Nov
+Aubecourt
+Han-sur-Nied
+Vatimont-Mairie
+Baudrecourt
+Lucy
+Chenois
+Lesse
+Holacourt
+Arraincourt
+Brulange
+Destry
+Baronville
+Allamps-Esat
+Barisey-la-Côte
+Barisey-la-Côte Mairie
+Bulligny-Centre
+Blénod-lès-Toul-Les-Nau
+Toul-Gare-Routière
+Gare de Toul
+Neufchateau-Lp
+Gare de Neufchâteau
+Neufchâteau Hôpital
+Soulosse-Route-National
+Martigny-les-Ger. Ctre
+Autreville
+Gare de Liverdun
+Gare de Thionville
+Yutz-St-Vitus
+Yutz
+Kuntzig (Place liberté)
+Kuntzig (Bibiche)
+Distroff (Eglise)
+Metzervisse (Eglise)
+Metzervisse (Centre)
+Metzeresche
+Kédange
+Kédange (Eglise)
+Hombourg (Tilleuls)
+Hombourg (Chapelle)
+Budange
+Aboncourt
+Ebersviller (Centre)
+Hestroff
+Anzeling
+Anzeling (Carrefour)
+Freistroff
+Remelfang
+Vaudreching
+Bouzonville
+Bouzonville (Alzing)
+Alzing
+Brettnach
+Téterchen
+Hargarten-aux-Mines
+Hargarten-Falck
+Falck (Rue principale)
+Merten-République
+Merten
+Creutzwald G.R.
+Bruyères (Vosges)
+Lépanges/Vologne Poste
+Lépanges
+Docelles-Cheniménil
+Gare de Arches
+Gare de Epinal
+Bruyères Chanzy Gare
+Corcieux Le Conti
+La Houssière Vanémont Centre
+Biffontaine Mairie
+Laveline-d-Bruy. Mairie
+Saint-Léonard Centre
+Basse-Ham Stade
+Koenigsmacker-Centre
+KÅ“nigsmacker Ecole
+Sierck-Pl-Morbach
+Apach-Eglise
+Perl Gare DB
+Herbitzheim Mairie
+Herbitzheim MSP
+Keskastel R. Libération
+Keskastel
+Sarre-Union
+Herbitzheim R. Hambach
+Remelfing-Centre
+Sarreinsming-Pont
+Zetting-Salle-des-Fêtes
+Wittring-Pont
+Gare de Kalhausen
+Sarralbe Centre
+Sarralbe
+Schopperten
+Sarrewerden-Eglise
+Sarrewerden Lotissement
+Bischtroff-Mairie
+Wolfskirchen-Moulin
+Diedendorf-Rond-Point
+Niederstinzel-Princi
+Fénétrange-Val-Fleuri
+Gare de Ars-sur-Moselle
+Gare de Ancy-sur-Moselle
+Gare de Novéant
+Gare de Pagny-sur-Moselle
+Gare de Vandières
+Gare de Pont-à-Mousson
+Gare de Champigneulles
+Gare de Frouard
+Gare de Pompey
+Gare de Marbache
+Gare de Belleville
+Gare de Dieulouard
+Gare de Bar-le-Duc
+Gare de Revigny
+Gare de Châtel-Nomexy
+Gare de Thaon
+Gare de Onville
+Gare de Conflans-Jarny
+Gare de Gramat
+L'Hôpital-Village
+Thémines
+Rudelle-Mairie
+Bourg (le)
+Assier-Ville
+Gare de Assier
+Livernon-Gendarmerie
+Cambes-Village
+Ceint-d'Eau-Village
+Figeac-Lycée-Champollio
+Gare de Toulouse-Matabiau
+Montastruc-Conseill-N88
+Gare de St-Sulpice (Tarn)
+Gare de Lavaur
+Lavaur-Centre
+St-Paul-Cap-Joux-Centre
+Gare de Vielmur-sur-Agout
+Gare de Castres
+Labruguière-Abri-Bus
+Gare de Mazamet
+Gare de Longages-Noé
+Capens-la-Girouette
+Capens
+St-Sulpice-sur-Lèze
+Gare de Montréjeau-Gourdan-Pol.
+Gourdan-Polignan-Lycée
+Seilhan-Le-Bazert
+Labroq.-St-Bert.-de-Com
+Loures-Barousse
+Loures-Barbazan
+Luscan-Pont
+Bertren-Nord
+Bertren-Abri
+Bertren-Sud
+Galié
+Bagiry
+Siradan
+Saléchan-Siradan
+Salechan-Emb
+Estenos
+Chaum-Pont
+Le-Rouziet-ParcAventure
+Marignac-St-Béat
+Cierp
+Gaud
+Muna-Burgalays
+Anos-31
+PONT DE GURAN
+Lège
+Cazaux-Layrisse
+Cier-de-Luchon
+Pratviel-la-Ferme
+Gouaux-de-Luchon
+Antignac (Hte-Garonne)
+Moustajon
+Luchon
+Luchon-Richelieu
+Gare de Muret
+Gare de St-Gaudens
+Gare de Tarbes
+Gare de Lourdes
+Gare de Pau
+Gare de Agen
+Gare de Valence-d'Agen
+Gare de Moissac
+Gare de Castelsarrasin
+Gare de Ax-les-Thermes
+Mérens-les-Vals-Village
+Gare de Andorre-L'Hospitalet
+Gare de Porte-Puymorens
+Latour de Carol
+Gare de Foix
+Tarascon-Ariège-Mitter.
+Gare de Tarascon-sur-Ariège
+Ussat-les-Bains-Centre
+Les-cabannes-09-Centre
+Vèbre-La-Remise
+Gare de Luzenac-Garanou
+Gare de Pamiers
+Pamiers-Centre
+Varilhes-Centre
+Gare de Varilhes
+Gare de St-Jean-de-Verges
+Montgaillard (Ariège)
+St-Paul-St-Antoine
+Mercus-Garrabet-Centre
+Gare de Venerque-le-Vernet
+Gare de Auterive
+Cintegabelle-Rond-Point
+Gare de Saverdun
+Vernet-Ariège-Abri-Bus
+Gare de Vernet-d'Ariège
+Gare de Cintegabelle
+Gare de Pins Justaret
+Gare de Portet-St-Simon
+Gare de Souillac
+Souillac-Renaissance
+Le Pigeon
+Le Baladou
+Martel
+Martel-M.-Retraite
+Gare de Albi-Ville
+Gare de Gaillac
+Gare de Lisle-sur-Tarn
+Quesnoy sur Deule
+Ste Marguerite
+Comines (France)
+Marquette
+Wambrechies
+Gare de Lens
+Gare de Billy Montigny
+Gare de Hénin Beaumont
+Gare de Dourges
+Gare de Libercourt
+Gare de Seclin
+Gare de Avesnes
+Gare de Sains du Nord
+Gare de Fourmies
+Gare de Anor
+Gare de Hirson-Ecoles
+Gare de Lesquin
+Gare de Fretin (Nord)
+Gare de Templeuve
+Gare de Orchies
+Gare de Landas
+Gare de Rosult
+Gare de St-Amand-les-Eaux
+Gare de Valenciennes
+Gare de Dompierre (Nord)
+Gare de Arras
+Gare de Roeux (Pas de Calais)
+Gare de Biache St Vaast
+Gare de Vitry en Artois
+Gare de Brebières Sud
+Gare de Corbehem
+Gare de Douai
+Gare de Pont de la Deule
+Gare de Leforest
+Gare de Ostricourt
+Gare de Phalempin
+Gare de Wattignies Templemars
+Gare de Ronchin
+Gare de Armentières
+Gare de Bailleul (Nord)
+Gare de Hazebrouck
+Gare de Cassel
+Gare de Arnèke
+Gare de Esquelbecq
+Gare de Bergues
+Gare de Dunkerque
+Gare de Pérenchies
+Gare de Nieppe
+Gare de Steenwerck
+Gare de Strazeele
+Gare de Bohain
+Gare de Fresnoy-le-Grand
+Gare de Calais Fréthun
+Gare de Boulogne Tintelleries
+Gare de Bretteville-Norrey
+Gare de Audrieu
+Gare de Le Molay-Littry
+Gare de St-Lô
+Gare de Coutances
+Gare de Avranches
+Gare de Pontorson-Mt-St-Michel
+Gare de Rennes
+Rennes Beaulieu Tourne.
+Gare de Pontchaillou
+La Ferté-Macé
+La Ferté-Macé Pl. Neust
+Bagnoles-de-l'Orne O.T.
+Bagnoles- Orne Egl.Mad.
+Ecouche-Centre
+Fromentel-Embt.
+Bellou-en-Houlme (Ctre)
+Messei-Centre
+Lonlay-le-Tesson
+Vire-Centre
+St-Sever (Centre)
+Villedieu (Centre)
+St-Planchers
+Aube-Centre RN 26
+Le Merlerault-Centre
+Nonant-Centre
+Gare de Le Grand-Jardin
+Blonville Centre
+Villiers Centre
+Houlgate Centre
+Gare de Dives-Cabourg
+Gare de Blonville-Bénerville
+Gare de Villers-sur-Mer
+Gare de Houlgate
+Gare de Dives-sur-Mer-Port-Guil
+Gare de Serquigny
+Gare de Brionne (Eure)
+Gare de Bourgthéroulde-T.h.
+Gare de Elbeuf-St-Aubin
+Gare de La Bonneville-sur-Iton
+Gare de Conches
+Gare de Romilly-la-Puthenaye
+Gare de Beaumont-le-Roger
+Gare de Bréval
+Gare de Bueil
+Goderville
+Gare de Fécamp
+Rouen-Gare-Routière
+Rouen Saint-Sever
+Stade-Diochon
+Zénith Parc Expo
+Lycée-Fernand-Léger
+La-Maison-Brulée-D-675
+St-Ouen-Thoub. Chouque
+St-Ouen-Thouberv. D675
+La-Trinité-Thouberville
+Bosgouet-D-675
+Bourg-Achard Champ de F
+Bouquetot-Village
+Routot-Place-de-mairie
+Rougemontie-RD144
+La-Chapelle-Brestot
+Cauverville-en-Roumois
+Corneville/Risle-D-675
+Pont-Audemer-Les-Baquet
+Pont-Audemer-Gare-SNCF
+Gare de Nantes
+Ste-Pazanne-Rue-Vigneau
+Gare de Machecoul
+Gare de Challans
+St-Hilaire-Riez (Cent.)
+Gare de St-Hilaire-de-Riez SNCF
+Gare de St-Gilles-Croix-de-Vie
+Nantes-Pirmil
+Gare de Clisson
+Gare de Boussay-la-Bruffière
+Gare de Torfou-Tiffauges
+Cholet-les-Halles
+Gare de Cholet
+Gare de Albert
+Gare de Corbie
+Gare de Montataire
+Gare de Cires-lès-Mello
+Gare de Balagny-St-Epin
+Gare de Mouy-Bury
+Gare de Hermes-Berthecourt
+Gare de Beauvais-Gare-SNCF
+Laon-Gare-Routière-Poma
+Gare de Barenton-Bugny
+Gare de Verneuil-sur-Serre
+Gare de Dercy-Froidmont
+Gare de Voyenne
+Gare de Marle-sur-Serre
+Gare de Vervins
+Gare de La Bouteille
+Gare de Origny-en-Thiérache
+Lugny
+Barenton-sur-Serre
+BarentonÂ Cel
+Gare de Longueil-Annel
+Gare de Thourotte
+Gare de Ribécourt
+Gare de Abancourt
+Aumale
+Blangy-sur-Bresle
+Longroy-Gamaches
+Eu
+Le Tréport-Mers-Les-B
+Gare de Chatellerault
+Gare de Nerpuy
+Gare de Naintré-les-Barres
+Gare de La Tricherie
+Gare de Dissay (Vienne)
+Gare de Jaunay-Clan
+Gare de Futuroscope
+Gare de Chasseneuil (Vienne)
+Gare de Poitiers
+Gare de Niort
+Gare de Prin-Deyrançon
+Gare de Mauzé
+Gare de Lusignan
+Gare de Rouillé
+Gare de Pamproux
+Gare de La Mothe-St-Héray
+Gare de St-Maixent (Deux-Sèvr.)
+Gare de La Crèche
+Gare de Surgères
+Gare de Aigrefeuille-le-Thou
+Gare de La-Jarrie
+Gare de La Rochelle-Ville
+Gare de Fors
+Gare de Marigny (Deux-Sèvres)
+Gare de Beauvoir-sur-Niort
+Gare de Prissé-la-Charrière
+Gare de St-Jean-d'Angély
+Gare de Saintes
+Gare de Saujon
+Gare de Royan
+Gare de Villeneuve-la-Comtesse
+Gare de Loulay
+Gare de St-Hilaire-Brizambourg
+Gare de Saumur
+Gare de Montreuil-Bellay
+Brion-près-Thouet
+Gare de Thouars
+Ste Gemme
+Noirterre
+Gare de Bressuire
+Gare de Cerizay
+St-Mesmin-le-Vieux
+Pouzauges (centre)
+Gare de Chantonnay
+Gare de La Roche-sur-Yon
+Les-Abrets-Rue-Italie
+Domessin-le-Bonnard
+La Bridoire
+La-Bridoire-Abris-Bus
+Aiguebelette-Centre
+Grésy-S/Aix-Ondea
+Gare de Viviers-du-Lac
+Grenoble-Gare-Routière
+Valence-Gare-Routière
+Gare de Lancey
+Gare de Brignoud
+Gare de Goncelin
+Gare de Rives
+Gare de Le Grand-Lemps
+Gare de Chabons
+Gare de Virieu-sur-Bourbre
+Gare de L'Isle-d'Abeau
+Gare de St-Quentin-Fallavier
+Gare de Vénissieux
+Lyon-Perrache-Gare-Rout
+Civrieux-d'Azergues D 385
+Dommartin La Chicotière
+Gare de Dardilly-Le-Jubin
+Gare de Dardilly-Les-Mouilles
+Ecully TCL Vaudoin
+Gare de Lyon-Gorge-de-Loup
+Lyon-St-Paul-Quai-Bondy
+Roanne-Gare-Routière
+Gare de Le Coteau
+Gare de Régny
+Gare de St-Victor-Thizy
+Gare de Amplepuis
+Gare de Tarare
+Gare de Pontcharra-St-Forgeux
+Gare de St-Romain-de-Popey
+Gare de L'Arbresle
+Bois-d'Oingt-Centre
+Le Breuil (Rhône)
+Grandris-Centre
+Gare de Chamelet
+Gare de St-Romain-le-Puy
+Gare de Sury-le-Comtal
+Gare de Andrézieux
+Gare de St-Etienne-la-Terrasse
+Grenoble-Victor-Hugo
+Grenoble-Eugène-Chavant
+St-Martin-d'Hères
+Gare de St-Julien-en-Genevois
+Vienne-Gare-Routière
+Romans-Gare-Routière
+Tournon-Centre
+Annonay-Gare-Route
+Ugine-Place-Val-d'Arly
+Flumet-Office-Tourisme
+Praz-sur-Arly-O.T.
+Megève-Autogare
+Montélimar-G-Routière
+Le-Teil-Sablons
+Alba-Ruines-Romaines
+St-Jean-Centenier-Ctr
+Villeneuve-de-Berg-Cent
+Gare de Lavilledieu
+Aubenas-Gare-Routière
+Aubenas-Pl.-de-la-Paix
+Charmes-sur-Rhône-centr
+La Voulte-Mairie
+Le Pouzin Pl Maréchal L
+St-Julien-en-St-Alban-C
+Flaviac-Place-René-Cass
+Coux-centre
+Privas-Cours-du-Palais
+Lavilledieu-Centre
+Grenoble-Champollion
+Le-Bourget-du-Lac-STAC
+Chamberry-Jacob
+Bourg-en-Bresse Gare R
+Gare de Pont-d'Ain
+Gare de St-Rambert-en-Bugey
+Gare de Tenay-Hauteville
+Gare de Virieu-le-Grand-Belley
+Gare de Chindrieux
+Gare de Vions-Chanaz
+Gare de Brion-Montréal-la-Cluse
+Bellignat Lycée
+Gare de Oyonnax
+Molinges
+Morez Lycée
+La Bathie
+Cévins-échangeur
+St-Paul-College
+Petit-Coeur-la-Léchère
+Aigueblanche-Centre
+Moutiers-Lycée
+Sarre-Union R des Roses
+Domfessel Abri R. prin.
+Lorentzen R. principale
+Gare de Corseul-Languenan
+Gare de Plancoet
+Gare de Landébia
+Gare de Lamballe
+Gare de St-Brieuc
+Gare de Dannemarie-Velesmes
+Gare de St-Vit
+Gare de Auxonne
+Gare de Villers-les-Pots
+Gare de Neuilly-lès-Dijon
+Gare de Valleiry
+Miribel-RD1084-Élysée
+St-Maurice Beyn Rd 1084
+Beynost-RD1084-Gare
+Gare de Montluel
+Gare de La Valbonne
+Gare de Meximieux-Pérouges
+Gare de St-Paul-de-Varax
+Gare de Villars-les-Dombes
+Gare de St-André-de-Corcy
+Gare de Pont-de-Veyle
+St-Jean-sur-Veyle
+Gare de Vonnas
+Gare de Mézériat
+Polliat-Mairie
+Bourg-en-Bresse-Charité
+Gare de Mâcon-Loché-TGV
+Gare de Clelles-Mens
+Lus-La-Croix-Haute-1075
+Gare de Aspres-sur-Buech
+Pont-Claix-TAG-Marcelli
+Gare de Jarrie-Vizille
+Gare de St-Georges-de-Commiers
+Gare de Vif
+Monestier-Centre
+Gare de Monestier-de-Clermont
+Clelles-Mairie
+Gare de Lus-la-Croix-Haute
+Gare de Sain-Bel
+Fleurieux-RN7
+Gare de Lentilly
+Gare de Lentilly-Charpenay
+La Tour-de-Salvagny Ctr
+Tour-de-Salvagny-Hyppo
+Gare de Casino-Lacroix-Laval
+Gare de Charbonnières-les-Bains
+Gare de Le Méridien
+Tassin-le-Baraillon
+Lyon-St-Paul-la-Feuilée
+Feyzin-TCL-Gare
+Gare de Sérézin
+Gare de Chasse-sur-Rhône
+Anse-(Monument)
+Gare de Quincieux
+Albigny-Neuville-Arret
+Couzon-Au-Mont-D'or-Arr
+Collonges-F.-Tcl-Gar
+Lyon-Vaise-Gare-Routièr
+Bourg-En-Bresse-Archive
+La-Vavrette-Tossiat
+St-Martin-Du-Mont-Le-Fa
+Ambronay-Priay-Rd-1075
+Aiton-Salle-Polyvalente
+Argentine-Gemelly
+Argentine
+Les Chavannes-St-Rémy
+La-Chambre
+Saint-Étienne-de-Cuines
+Pontamafrey
+Argentine-La-Combe
+Gare de St-Priest
+St-Pierre-de-Chandieu-R
+Gare de Veauche St Galmier
+Gare de Montrond-les-Bains
+Gare de Feurs
+Ternay-Chemin-de-gare
+Ternay-Centre
+Ternay-Boucherrates
+Communay-les-Brosses
+Communay-les-Bonnières
+Communay-la-Guicharde
+Communay-Stade
+Ternay-Croix-du-Morze
+Ternay-Chassagne-GC
+Ternay-Barbières
+Gare de Joué-lès-Tours
+Gare de Ballan
+Azay-le-Rideau(Mairie)
+Gare de Azay-le-Rideau
+St-Benoit-La-Foret-Hopi
+Gare de Chinon
+Chinon-LEP-Cugnot
+Chinon-Lycée-Rabelais
+St Christophe / Nais C.
+Gare de St-Paterne
+Gare de Neuillé-Pont-Pierre
+Neuille (Gendarmerie)
+Gare de St-Antoine-du-Rocher
+Gare de Brou
+Gare de Arrou
+Arrou-Place-De-L'eglise
+Courtalain-Centre
+St-Pellerin-Mairie
+Gare de Courtalain-St-Pellerin
+Droué (Centre)
+Fontenay-Pt-Tranchefêtu
+Gare de La Taye
+Gare de Bailleau-le-Pin
+Gare de Illiers-Combray
+Brou-Centre
+Chartres-Gare-Routière
+Gare de Vendôme
+Gare de Vendôme-Villiers-s-Loir
+Epuisay-Eglise
+Savigny/Braye (Centre)
+Sargé/Braye (Centre)
+Cormenon-Centre
+Mondoubleau-Station-Tot
+Mondoubleau-Rue-Leroy
+Gien-Hôpital
+Gien Puy de Dôme
+Gien-Rte-De-Bourges
+Coullons
+Argent-sur-Sauldre
+Aubigny-sur-Nere-Mail
+Gien Rue Thiers
+Montargis-OT
+Cosne-sur-Loire-Sud
+Bannay-Hautes-De-Bussy
+Bannay-Bourg
+St-Satur-Place-du-Marc.
+St-Satur-Fontenay
+Sancerre-Hôtel-du-Remp.
+Sancerre-Porte-Cesar
+Bourges-Gare-Routière
+Bruere-Allichamp-Mairie
+
+Bourges-Place-Nation
+Bourges-Aéroport
+Subdray-Lycée-Agricole
+St-Florent-sur-Cher-M.
+Civray-Grand-Entrevin
+Charost-Pont
+Charost-café-du-Centre
+Avail
+Avail-Halte
+Issoudun-Jardin
+Issoudun-Place-de-la-G.
+Gare de Neuvy-Pailloux
+Neuvy-Pailloux-4-Routes
+Montierchaume-Crevant
+Montierchaume-Couturier
+Montierchaume-Rosiers
+Deols
+Châteauroux Gare Rout.
+Mereau
+Chéry-Centre
+Lury-sur-Arnon
+Gare de Reuilly (Indre)
+Diou (Indre)
+Gare de Ste-Lizaigne
+Issoudun-CHU
+Gare de Issoudun
+St-Gaultier-Gendarmerie
+Le-Blanc-Pl-du-Bateau
+St-Savin
+Chauvigny
+Poitiers-Gare-Routière
+Gare de Lamotte-Beuvron
+Chaumont-sur-Tharonne
+Romorantin-Lycée-de-F
+Romorantin-BA-G.R.
+Gare de Nouan-le-Fuzelier
+Gare de Argenton-sur-Creuse
+Châteauroux-Ly-B-Pascal
+Châteauroux-Charmilles
+St-Marcel-Prieure
+Châteauroux-Médiathèque
+Châteauroux-P-M-Curie
+Châteauroux-Lycée-Agric
+Gare de Eguzon
+Argenton-sur-Creuse-LEP
+St-Aignan-Quai-Delorme
+St-Aignan-Pl-Wilson
+St-Aignan-Lep
+Noyers-S-Cher-Pl-Guerri
+Gare de Thesee
+Gare de Cormery
+Gare de Courcay-Tauxigny
+Courcay-Eglise
+Reignac-Bourg-Du-Fau
+Reignac-Jonquilles
+Azay-sur-Indre-Le Parad
+Azay-Rivieres
+Chambourg-Chopin
+Loches-St-Jacques
+Gare de Loches
+Gare de Esvres
+Esvres-Vauguinier
+Truyes-Chapelle
+Cormery-Pl-du-Croissant
+Courcay-Rouvre
+Gare de La Douzillère
+Gare de Montbazon
+Gare de Veigné
+Loches-LEP
+TOURS LYCEE GRANDMONT
+Chambray-CHR-Trousseau
+Chambray-Lycée-Agricole
+Esvres-Chene-Pendu
+Esvres-St-Malo
+Esvres-Les-Recais
+Esvres-Champgault
+Chambray-Trousseau
+Tauxigny-Node-Park
+Gare de Reignac
+Truyes-St-Blaise
+Truyes-Pl-Du-Souvenir
+Reignac-Café-Brulé
+Loches-Lycee-St-Denis
+Veigné-la-Croix
+Veigné-Bourg
+Buzançais
+Villedieu-8-mai-1945
+Surins-Carref-RN143
+Chatillon-Mail
+Chatillon-Hôtel
+Clion-sur-Indre
+Le Tranger
+Palluau-Mairie
+Palluau-Onzay
+St-Genou-Ecole
+St-Genou-ZI
+Mehun-sur-Indre
+Niherne Les Roches
+Niherne-Centre
+Loches-Agnès-Sorel
+Perrusson
+St-Jean-St-Germain-Hote
+Verneuil-Laiterie
+Bridore-St-Martin
+Bridoré-Carrefour-943
+Flere-La-Rivière-Mairie
+St-Genou-Brisepaille
+Buzancais-Sapin-Vert
+St-Lactensin-Tesseau
+Villedieu-Le-Pouillou
+Villedieu-Chambon
+Villedieu-Golf
+Châteauroux-Préfecture
+Châteauroux-Crx-Perrine
+Saint-Genou
+Châteauroux-L-Giraudoux
+Romorantin-Villefranche
+Romorantin-Plaisance
+Villefranche-Aubrier
+Villefranche / Cher G.R
+Villefranche-La-Croix-F
+Langon (Loir-et-Cher)
+Gare de Mennetou-sur-Cher
+Chatres-Zelie-Fouquet
+Chatres (Loir-et-Cher)
+Thénioux
+Thenioux-Les-Forges
+Mery-sur-Cher
+Vierzon-Hôpital
+Vierzon-Médiathèque
+Chouzy-Mairie
+Gare de Dourdan
+Auneau-Piscine
+Auneau-Texier-Gallas
+Gare de Auneau
+Gare de Voves
+Gare de Bonneval
+Gare de Châteaudun
+Châteaudun-LEP-Paulsen
+Auneau-Résistance
+Gare de Cloyes
+Cloyes-Médiathèque
+Gare de Château-Renault
+Monnaie-Jean-Baptiste-M
+St-Hilaire-La-Gravelle
+Morée-Centre
+Gare de Fréteval-Morée
+Gare de Pézou
+St-Amand-Longpré
+Chateau-Renault-ZI
+Château-Renault-Pl.J.J.
+Château-Renault-La-Tann
+Dompaire-Centre
+Uxegney-Bois-L'-Abbé
+Uxegney-La-Ménère
+Uxegney
+Darnieulles (Stat. Sce)
+Darnieulles-Mairie
+Lamerey
+Dompaire Rte Mirecourt
+Racécourt
+Velotte-et-Tatignécourt
+Mattaincourt
+Mattaincourt De Gaulle
+Mirecourt Hôpital
+Mirecourt Hôtel Le Luth
+Ramecourt
+Dombasle-en-Xaintois
+Ménil-en-Xaint. Mairie
+Chatenois Foyer
+Hymont-Mattaincourt
+Mattaincourt (MVM)
+Bocquegney
+Luneville-LP
+Lunéville (Cité Scolai)
+Gare de Lunéville
+Rehainviller Centre
+Mont-sur-Meurthe (Mont)
+Xermaménil
+Gerbeviller-Foch
+Gerbeviller-Barbe
+Gerbéviller
+Haudonville
+Gerbéviller (Rue Gambet
+Moyen
+Vallois (Centre)
+Magnières (Lotissement)
+Magnières
+St-Pierremont
+Deinvillers-Carrefour
+Roville-aux-Chênes Ctre
+Rambervillers (Lunev.)
+Rambervillers (Boucher)
+Rambervillers
+Rambervillers (11 Nov)
+Blanchifontaine
+Jeanménil
+Autrey
+Frémifontaine
+Brouvelieures (Forges)
+Brouvelieures Hôtel Vil
+Bruyères (Cameroun)
+Gare de Mont-sur-Meurthe
+Roville-aux-Chènes Lyc.
+Gare de Remiremont
+Remiremont-Pont
+Dommartin (Vosges)
+Dommartin (Franould)
+Peccavillers
+St-Amé
+Le Syndicat
+Cremanvillers
+Vagney
+Zainvillers
+Thiéfosse
+Gare de Saulxures sur Moselotte
+Saulxures/M av. J Ferry
+Saulxures/M (Pl Claude)
+Cornimont (Perception)
+Cornimont
+Cornimont (Hôp. Rural)
+Cornimont (Lansauchamp)
+La-Bresse (Pl Champtel)
+Bresse-Claudel (la)
+Gérardmer Les Bas Rupt
+Gérardmer La Mauselaine
+La Bresse Honeck
+La Bresse Le Lispach
+Remiremont (Cora)
+Vecoux
+Hielle (Rupt)
+Hielle (Lépange)
+Maxonchamp
+Rupt/Moselle Pont Rupt
+Rupt-sur-Moselle
+Rupt/Moselle-La-Roche
+Rupt/Moselle (Saulx)
+Ferdrupt
+Remanvillers
+Ramonchamp
+Le Thillot Rue Verdun
+Le-Thillot-République
+Fresse-Centre
+Fresse (La Hardoye)
+St-Maurice-sur-Moselle
+St-Maurice/M. (Mairie)
+Bussang (Gare SNCF)
+Gare de Audun-le-Roman
+Audun-le-Roman (H. V).
+Audun-le-Roman-JJ.
+Fontoy
+Knutange-Nilvange-Place
+Gare de Hayange
+Woelfling-Sarreguemines
+Gros-Rederching-Rue-Pri
+Rohrbach R. Sarreg.
+Rohrbach R. Alliés
+Petit-Rederching
+Enchenberg (Mairie)
+Lemberg-Mairie
+Lemberg Grand-Rue
+Schwangerbach
+Bitche (Rue de la Paix)
+HOMMARTING-BELLEVUE
+Hommarting-Tilleuls
+Guntzviller-Rue-du-Réht
+Arzviller-rue-du-Plan-I
+Arzviller-Ecole
+St-Louis-57-Eglise
+St-Louis-57-Incliné
+Verdun-la-Tour-du-Champ
+Etain-Centre
+Gare de Etain
+Buzy-Village
+Gare de Maroeuil
+Gare de Frévin Capelle
+Gare de Aubigny en Artois
+Gare de Savy-Berlette
+Gare de Tincques
+Gare de St Pol sur Ternoise
+Gare de Mohon
+Gare de Lumes-Halte
+Gare de Nouvion-sur-Meuse
+Gare de Vrigne-Meuse
+Gare de Donchery
+Gare de Bazancourt
+Gare de Rethel
+Gare de Amagne-Lucquy
+Gare de Poix-Terron
+Gare de Mothern
+Gare de Munchhausen
+Gare de Beinheim-Roppenheim
+Gare de Rountzenheim
+Gare de Sessenheim
+Gare de Drusenheim
+Gare de Kilstett
+Gare de Bischheim
+Gare de WOERTH RHEIN
+Gare de Maximiliansau Im Rüsten
+Gare de Hagenbach
+Gare de Neuburg (Rhein)
+Gare de Berg (Pfalz)
+Gare de Neustadt (Weinstr) Hbf
+Gare de Landau-Pfalz-Hbf
+Gare de WINDEN PFALZ
+Gare de Golfe-Juan-Vallauris
+Gare de Biot
+Gare de Villeneuve-Loubet-Plage
+Gare de Cros-de-Cagnes
+Gare de Eze
+Gare de Cap-d'Ail
+Gare de Cap-Martin-Roquebrune
+Gare de Menton-Garavan
+Gare de Ventimiglia-Stazione
+Gare de Grasse
+Gare de Mouans Sartoux
+Gare de Ranguin
+Gare de Frayère (la)
+Gare de Le Bosquet
+Gare de Boulouris-sur-Mer
+Gare de Le Dramont
+Gare de Agay
+Gare de Anthéor-Cap-Roux
+Gare de Le Trayas
+Gare de Théoule-sur-Mer
+Gare de Krimmeri-Meinau
+Gare de Basse-Ham
+Gare de Koenigsmacker
+Gare de Malling
+Gare de Sierck-les-Bains
+Gare de Apach (Moselle)
+Gare de Perl
+Gare de Konz-Mitte
+Gare de Trier-Hbf (Trèves)
+Gare de Baroncourt
+Gare de Rodange
+Gare de Petange
+Gare de Bascharage-Sanem
+Gare de Dippach-Reckange
+Gare de Hollerich
+Gare de Luxembourg
+Gare de Tarascon-sur-Rhône
+Gare de Beaucaire
+Gare de Nîmes Pont-du-Gard
+Gare de Vergèze-Codognan
+Gare de Lunel
+Gare de Baillargues
+Gare de Montpellier-Saint-Roch
+Gare de Frontignan
+Gare de Sète
+Gare de Agde
+Gare de Narbonne
+Gare de Port-la-Nouvelle
+Gare de Leucate-la-Franqui
+Gare de Salses
+Gare de Rivesaltes
+Gare de Perpignan
+Gare de Elne
+Gare de Argelès-sur-Mer
+Gare de Collioure
+Gare de Port-Vendres
+Gare de Banyuls-sur-Mer
+Gare de Cerbère
+Gare de St-Césaire
+Gare de Milhaud
+Gare de Uchaud
+Gare de Gallargues
+Gare de Lunel-Viel
+Gare de Valergues-Lansargues
+Gare de St-Aunès
+Gare de Villeneuve-les-Maguel.
+Gare de Vic-Mireval
+Gare de Marseillan-Plage
+Gare de Vias
+Gare de Coursan
+Gare de Port-Bou
+Gare de Montaudran
+Gare de Labège-Innopole
+Gare de Escalquens
+Gare de Baziège
+Gare de Villenouvelle
+Gare de Villefranche-Lauragais
+Gare de Avignonet
+Gare de Castelnaudary
+Gare de Bram
+Gare de Lézignan-Corbières
+Gare de Kehl
+Gare de Kork
+Gare de Legelshurst
+Gare de Appenweier
+Gare de Offenburg
+Gare de Bantzenheim
+Gare de NEUENBURG BADEN
+Gare de Mullheim-Baden-Bf
+Gare de Freiburg-Breisgau
+Gare de Walygator-Parc
+Gare de Hagondange
+Gare de Uckange
+Gare de Hettange-Grande
+Gare de Bettembourg
+Gare de Howald
+Gare de Maizières-lès-Metz
+Gare de Woippy
+Gare de Metz-Nord
+Gare de Rixheim
+Gare de Sierentz
+Gare de Bartenheim
+Gare de St-Louis-la-Chaussée
+Gare de Bâle-St-Jean
+Gare de Bollwiller
+Gare de Mulhouse-Dornach
+Gare de Geispolsheim
+Gare de Staffelfelden
+Gare de Pougny-Chancy
+Gare de Russin
+Gare de Satigny
+Gare de Zimeysa
+Gare de Vernier-Meyrin
+Gare de Vernier
+Gare de La Plaine
+Gare de Riedseltz
+Gare de Hoffen
+Gare de Hoelschloch-Surbourg
+Gare de Walbourg
+Gare de St-Gilles-L (Haut-Rhin)
+Ingersheim-Lycée.
+Gare de Colmar-Mésanges
+Gare de Mullerhof
+Devant-Fouday-RN-420.
+Bourg-Bruche-Eglise.
+Gare de Provenchères-sur-Fave
+Gare de Graffenstaden
+Geispolsheim Cts Gare
+Gare de Limersheim
+Matzenheim Rue Gare/Éch
+Gare de Kogenheim
+Gare de Ebersheim
+Gare de Strasbourg-Roethig
+Gare de Lingolsheim
+Dachstein-R.-Gare.
+Gare de Peltre
+Gare de Courcelles-sur-Nied
+Gare de Sanry-sur-Nied
+Gare de Bénestroff
+Gare de Reding
+Gare de Brumath
+Gare de Artix
+Gare de Orthez
+Gare de Puyoô
+Gare de Peyrehorade
+Gare de Urt
+Gare de Bayonne
+Gare de Ossun
+Gare de St-Pé (Htes-Pyrénées)
+Gare de Montaut-Bétharram
+Gare de Coarraze-Nay
+Gare de Assat
+Gare de Bordeaux-St-Jean
+Gare de Pessac
+Gare de Alouette-France
+Gare de Gazinet-Cestas
+Gare de Marcheprime
+Gare de Biganos-Facture
+Gare de Ychoux
+Gare de Labouheyre
+Gare de Morcenx
+Gare de Arengosse
+Gare de Ygos
+Gare de St-Martin-d'Oney
+Gare de Mont-de-Marsan
+Gare de Mérignac-Arlac
+Gare de Caudéran-Mérignac
+Gare de Bruges
+Gare de Blanquefort
+Gare de Parempuyre
+Gare de Ludon
+Gare de Macau
+Gare de Margaux
+Gare de Moulis-Listrac
+Gare de Pauillac
+Gare de Lesparre
+Gare de Soulac-sur-Mer
+Gare de Le-Verdon
+Gare de Dax
+Gare de Le Teich
+Gare de Gujan-Mestras
+Gare de La Hume
+Gare de La Teste
+Gare de Arcachon
+Gare de Condat-le-Lardin
+Gare de Terrasson
+Gare de La Rivière-de-Mansac
+Gare de Larche
+Gare de Périgueux
+Gare de Niversac
+Gare de Thenon
+Gare de St-Pierre-de-Chignac
+Gare de Milhac-d'Auberoche
+Gare de Limeyrat
+Gare de La Bachellerie
+Gare de Cenon
+Gare de Libourne
+Gare de Coutras
+Gare de St-Médard-de-Guizières
+Gare de St-Seurin-sur-l'Isle
+Gare de Montpon-Ménestérol
+Gare de Mussidan
+Gare de Neuvic (Dordogne)
+Gare de St-Léon-de-L'Isle
+Gare de St-Astier
+Gare de Razac
+Gare de Croix-du-Prince
+Gare de Gan
+Gare de Buzy-en-Béarn
+Gare de Ogeu-les-Bains
+Gare de Oloron-Ste-Marie
+Gare de Bidos
+Gare de Lurbe-St-Christau
+Gare de Sarrance
+Gare de Bedous
+Gare de Villefranque (Pyr.-Atl)
+Gare de Ustaritz
+Gare de Halsou-Larressore
+Gare de Cambo-les-Bains
+Gare de Bidarray-Pont-Noblia
+Gare de Ossès-St-Mart-d'Arrossa
+Gare de St-Jean-Pied-de-Port
+Gare de Saubusse-les-Bains
+Gare de St-Geours-de-Maremne
+Gare de St-Vincent-de-Tyrosse
+Gare de Bénesse-Maremne
+Gare de Labenne
+Gare de Ondres
+Gare de Boucau
+Gare de Biarritz
+Gare de Guéthary
+Gare de St-Jean-de-Luz-Ciboure
+Gare de Les Deux-Jumeaux (64)
+Gare de Hendaye
+Gare de Bergerac
+Gare de Lamonzie-St-Martin
+Gare de Gardonne
+Gare de Ste-Foy-la-Grande
+Gare de St-Antoine-de-Breuilh
+Gare de Velines
+Gare de Lamothe-Montravel
+Gare de Castillon
+Gare de St-Emilion
+Gare de Sarlat
+Gare de St-Cyprien (24)
+Gare de Siorac-en-Périgord
+Gare de Le Buisson
+Gare de Lalinde
+Gare de Couze
+Gare de Mauzac
+Gare de Trémolat
+Gare de Langon
+Gare de La Réole
+Gare de Marmande
+Gare de Tonneins
+Gare de Aiguillon (Lot et Gar)
+Gare de Port-Ste-Marie
+Gare de Beautiran
+Gare de Cérons
+Gare de St-Macaire
+Gare de St-Pierre-d'Aurillac
+Gare de Caudrot
+Gare de Gironde
+Gare de Lamothe-Landerron
+Gare de Ste-Bazeille
+Gare de St-Médard-d'Eyrans
+Gare de Portets
+Gare de Podensac
+Gare de Preignac
+Gare de Barsac
+Gare de Arbanats
+Gare de Cadaujac
+Gare de Villenave-d'Ornon
+Gare de Monsempron-Libos
+Gare de Trentels-Ladignac
+Gare de Penne (Lot-et-Garonne)
+Gare de Laroque
+Gare de Pont-du-Casse
+Gare de Les Eyzies
+Gare de Le Bugue
+Gare de Belvès
+Gare de Villefranche-Périgord
+Gare de Sauveterre-la-Lémance
+Gare de Les Versannes
+Gare de Mauzens-Miremont
+Gare de St-Denis-de-Pile
+Gare de Montluçon-Rimard
+Gare de Aubiat
+Gare de Pontmort
+Gare de Gerzat
+Gare de St-Bonnet-de-Rochefort
+Gare de Bellenaves
+Gare de Louroux-de-Bouble
+
+Gare de Clermont-la-Pardieu
+Gare de Sarliève-Cournon
+Gare de Le Cendre-Orcet
+Gare de Les Martres-de-Veyre
+Gare de Bessay
+Gare de St-Geniès-de-Malgoirès
+Gare de Villefort
+Gare de Génolhac
+Gare de Chamborigaud
+Gare de Grand-Combe-la-Pise
+Gare de Monistrol-d'Allier
+Gare de Alleyras
+Gare de Chapeauroux
+Gare de Lachaud-Curmilhac
+Gare de Ytrac
+Gare de La Capelle-Viescamp
+Gare de Pers
+Gare de Boisset (Cantal)
+Gare de Les Quatre-Routes
+Gare de Turenne
+Gare de Laval-de-Cère
+Lavoute-Arrêt-CG.
+Chamalières-park-mun.
+Gare de Montereau
+Gare de Villeneuve-la-Guyard
+Gare de Pont-sur-Yonne
+Gare de Champigny-sur-Yonne
+Gare de Melun
+Gare de Bois-le-Roi
+Gare de Fontainebleau-Avon
+Gare de Moret-Veneux-les-Sabl.
+Gare de St-Mammès
+Gare de Champagne-sur-Seine
+Gare de Champs-St-Bris
+Gare de Chemilly-Appoigny
+Gare de Monéteau-Gurgy
+Gare de Dijon-Porte-Neuve
+Gare de Is-sur-Tille
+Gare de Ruffey
+Gare de Brétigny-Norges
+Gare de St-Julien-Clenay
+Gare de Gemeaux
+Gare de Thenissey
+Gare de Verrey
+Gare de Blaisy-Bas
+Gare de Malain
+Gare de Lantenay
+Gare de Velars
+Gare de Ouges
+Gare de Saulon
+Gare de Longecourt-en-Plaine
+Gare de Aiserey
+Gare de Brazey-en-Plaine
+Gare de St-Jean-de-Losne
+Gare de Chaugey
+Gare de Pagny (Côte-d'Or)
+Gare de St-Amour
+Gare de Genlis
+Gare de Collonges (Côte-d'Or)
+Gare de Orchamps
+Gare de Ranchot
+Gare de St-Léger-sur-Dheune
+Gare de Cheilly-les-Maranges
+Gare de Santenay-les-Bains
+Gare de Lyon-Vaise
+Gare de Xertigny
+Gare de Bains-les-Bains
+Gare de Bas-Evette
+Gare de Trois-Chênes
+Gare de Vesoul
+Gare de Héricourt
+Gare de Montbéliard-Ville
+Gare de L'Isle-sur-le-Doubs
+Gare de Clerval
+Gare de Baume-les-Dames
+Gare de Cousance
+Gare de Voujeaucourt
+Gare de Colombier-Fontaine
+Gare de Domblans-Voiteur
+Gare de Montferrand-Thoraise
+Gare de Torpes-Boussières
+Gare de Besançon-Franche-Comté
+Gare de Ecole-Valentin
+Gare de Laval
+Gare de Le Genest
+Gare de Port-Brillet
+Gare de St-Pierre-la-Cour
+Gare de Vitré
+Gare de Châteaubourg
+Gare de Servon
+Gare de Noyal-Acigné
+Gare de Cesson-Sévigné
+Gare de Les Lacs
+Gare de L'Hermitage-Mordelles
+Gare de Breteil
+Gare de Montfort-sur-Meu
+Gare de Montauban-de-Bretagne
+Gare de La Brohinière
+Gare de Caulnes
+Gare de Broons
+Gare de Yffiniac
+Gare de Quédillac
+Gare de Plenée-Jugon
+Gare de Plestan
+Gare de Messac-Guipry
+Gare de Redon
+Gare de Malansac
+Gare de Questembert
+Gare de Vannes
+Gare de Bruz
+Gare de Ker Lann
+Gare de Guichen-Bourg-des-Comp.
+Gare de St-Jacques-de-la-Lande
+Gare de Laillé
+Gare de St-Senoux-Pléchatel
+Gare de Pléchatel
+Gare de Beslé
+Gare de Massérac
+Gare de Fougeray-Langon
+Gare de Auray
+Gare de Hennebont
+Gare de Rosporden
+Gare de Quimper
+Gare de Bannalec
+Gare de Gestel
+Gare de Ste-Anne (Morbihan)
+Gare de Landaul-Mendon
+Gare de Landevant
+Gare de Branderion
+Gare de Brest
+Gare de Savenay
+Gare de Pontchâteau
+Gare de Sévérac
+Gare de St-Gildas-des-Bois
+Gare de Dreffeac
+Gare de La Forest
+Gare de Kerhuon
+Gare de Landerneau
+Gare de Morlaix
+Gare de Landivisiau
+Gare de Pleyber-Christ
+Gare de St-Thégonnec
+Gare de Guimiliau
+Gare de La Roche (Maurice)
+Gare de Châteaulin-Emb.
+Gare de Pont-de-Buis
+Gare de Dirinon
+Gare de Plouaret-Trégor
+Gare de Lannion
+Gare de Chatelaudren-Plouagat
+Gare de La Méaugon
+Gare de Plouvara-Plerneuf
+Gare de Belle-Isle-Bégard
+Gare de Corps-Nuds
+Gare de St-Armel
+Gare de Vern
+Gare de La Poterie
+Gare de Monts (Indre-et-Loire)
+Gare de Villeperdue
+Gare de Ste-Maure-Noyant
+Gare de Maillé
+Gare de Port-de-Piles
+Gare de Les Ormes-sur-Vienne
+Gare de Dangé
+Gare de Ingrandes-sur-Vienne
+Gare de Druye
+Gare de Rivarennes
+Gare de Châteauroux
+Gare de Etampes
+Gare de Guillerval
+Gare de Monnerville
+Gare de Angerville
+Gare de Boisseaux
+Gare de Toury
+Gare de Château-Gaillard
+Gare de Artenay
+Gare de Chevilly
+Gare de Cercottes
+Gare de St-Martin-le-Beau
+Gare de Azay-sur-Cher
+Gare de Veretz-Montlouis
+Gare de Chissay-en-Touraine
+Gare de Vierzon-Forges
+Gare de Foëcy
+Gare de Mehun-sur-Yèvre
+Gare de Marmagne
+Gare de St-Germain-du-Puy
+Gare de Avord
+Gare de Bengy
+Gare de Nérondes
+Gare de La Guerche-sur-l'Aubois
+Gare de St-Amand-de-Vendôme
+Gare de Monnaie
+Gare de Notre-Dame-d'Oé
+Gare de St-Genouph
+Gare de Savonnières
+Gare de Cinq-Mars
+Gare de Langeais
+Gare de St-Patrice
+Gare de La Chapelle-sur-Loire
+Gare de Port-Boulet
+Gare de Base-Aérienne
+Gare de La Verrière
+Gare de Lucé
+Gare de Magny-Blandainville
+Gare de Nouzonville
+Gare de Bogny-sur-Meuse
+Gare de Monthermé
+Gare de Deville
+Gare de Laifour
+Gare de Anchamps
+Gare de Revin
+Gare de Fumay
+Gare de Haybes
+Gare de Fépin
+Gare de Vireux-Molhain
+Gare de Aubrives
+Gare de Givet
+Gare de Laon
+Gare de Coucy-les-Eppes
+Gare de St-Erme
+Gare de Amifontaine
+Gare de Guignicourt (Aisne)
+Gare de Aguilcourt-Variscourt
+Gare de Loivre
+Gare de Courcy-Brimont
+Gare de Vignory
+Gare de Bologne
+Gare de Château-Thierry
+Gare de Dormans
+Gare de Epernay
+Gare de Culmont-Chalindrey
+Gare de Couffoulens-Leuc
+Gare de Verzeille
+Gare de Pomas
+Gare de Boucoiran
+Gare de Nozières-Brignon
+Gare de Fons-St-Mamert
+Gare de Ste-Cécile-d'Andorge
+Gare de La Levade
+Gare de Chirac
+Gare de Les Salelles
+Gare de Le Bruel
+Gare de Balsieges-Bourg
+Gare de Vauvert
+Gare de Le Cailar
+Gare de St-Laurent-d'Aigouze
+Gare de Aigues-Mortes
+Gare de Le Grau-du-Roi
+Gare de Générac
+Gare de Beauvoisin
+Gare de Aimargues
+Gare de Labège-Village
+Gare de Montlaur
+Millas
+Ille-sur-Têt
+Vinça
+Marquixanes
+Prades-Molitg-les-Bains
+Ria
+Gare de Montaigut (Creuse)
+Gare de Vieilleville
+Gare de Marsac (Creuse)
+Gare de St-Sulpice-Laurière
+Gare de Ambazac
+Gare de Limoges-Bénédictins
+Gare de Lavaufranche
+Gare de Busseau-sur-Creuse
+Gare de Huriel
+Gare de Le Dorat
+Gare de Bellac
+Gare de Nantiat
+Gare de Nieul
+Gare de Peyrilhac-St-Jouvent
+Gare de Lussac-les-Châteaux
+Gare de Montmorillon
+Gare de Mignaloux-Nouaillé
+Gare de Lathus
+Gare de Limoges-Montjovis
+Gare de Aixe-sur-Vienne
+Gare de St-Victurnien
+Gare de St-Brice-sur-Vienne
+Gare de St-Junien
+Gare de Saillat-Chassenon
+Gare de Nexon
+Gare de Thiviers
+Gare de Lafarge
+Gare de Bussière-Galant
+Gare de La Coquille
+Gare de Négrondes
+Gare de Château-l'Evêque
+Gare de Agonac
+Gare de L'Aiguille
+Gare de La Meyze
+Gare de St-Yrieix-la-Perche
+Coussac-Bonneval
+Lubersac
+Pompadour
+Gare de Objat
+Gare de St-Aulaire
+Gare de Le Burg
+Gare de Varetz
+Vignols-St-Solve
+Gare de Solignac-le-Vigen
+Gare de Pierre-Buffière
+Gare de Magnac-Vicq
+Gare de St-Germain-les-Belles
+Gare de La-Porcherie-Gare
+Gare de Masseret
+Gare de Uzerche
+Gare de Vigeois
+Gare de Allassac
+Gare de Eymoutiers-Vassiviere
+Gare de Châteauneuf-Bujaleuf
+Gare de St-Denis-des-Murs
+Gare de St-Léonard-de-Noblat-S
+Gare de Brignac
+Gare de St-Priest-Taurion
+Gare de Jassonneix
+Gare de Perols
+Gare de Bugeat
+Gare de Lacelle-Corrèze
+Gare de Jarville-la-Malgrange
+Gare de Laneuveville-devt-Nancy
+Gare de Varangéville-St-Nicolas
+Gare de Dombasle-sur-Meurthe
+Gare de Rosières-aux-Salines
+Gare de Blainville-Damelevières
+Gare de Pouxeux
+Gare de Eloyes
+Gare de St-Nabord
+Gare de Einvaux
+Gare de Bayon
+Gare de Vincey (Vosges)
+Gare de Igney
+Gare de Fontenoy-sur-Moselle
+Gare de Farschviller
+Gare de Farebersviller
+Gare de Houdemont
+Gare de Ludres
+Gare de Messein
+Gare de Neuves-Maisons
+Gare de Lérouville
+Gare de Commercy
+Gare de Nançois-Tronville
+Gare de Pagny-sur-Meuse
+Gare de Foug
+Gare de Homécourt
+Gare de Joeuf
+Gare de Moyeuvre-Grande
+Gare de Rombas-Clouange
+Gare de Hatrize
+Gare de Valleroy-Moineville
+Gare de Auboué
+Gare de Gandrange-Amnéville
+Gare de St-Clément-Laronxe
+Gare de Chenevières
+Gare de Ménil-Flin
+Gare de Azerailles
+Gare de Baccarat
+Gare de Bertrichamps
+Gare de Thiaville
+Gare de Raon-l'Etape
+Gare de Etival-Clairefontaine
+Gare de St-Michel-sur-Meurthe
+Laissac-Foirail
+Embranchement Grèzes
+Gaillac-12-N88/D95
+Recoules
+Lapanouse
+Séverac-D'Aveyron-DeGau
+Hopital-Fenaille
+Aguessac
+Gare de Rodez
+Onet-Le-Chateau-Bosch
+La-Roquette-Hôt.-Rocade
+Gages-Mairie
+Bertholène (Café Girou)
+Gare de Labruguière
+Gare de Damiatte-St-Paul
+Gare de Les Cauquillous
+Gare de Montastruc-la-Conseil.
+Gare de Montrabé
+Gare de Salles-Courbatiers
+Gare de Villefranche-Rouergue
+Gare de Najac
+Gare de Laguépie
+Gare de Lexos
+Gare de Cordes-Vindrac
+Villeneuve-d'Aveyron
+Fouillade (la)
+Gare de Tessonnières
+Gare de Colomiers
+Gare de Colomiers-Lycée-Interna
+Gare de Pibrac
+Gare de Brax-Léguevin
+Gare de L'Isle-Jourdain (Gers)
+Gare de Gimont-Cahuzac
+Gare de Auch
+Gare de Aubiet
+Gare de Saint-Cyprien-Arènes
+Gare de Le Toec
+Gare de Lardenne
+Gare de St-Martin-du-Touch
+Gare de Les Ramassiers
+Gare de Mérenvielle
+Gare de St-Agne
+Gare de Gallieni-Cancéropôle
+Gare de Gourdon
+Gare de Cahors
+Gare de Lalbenque-Fontanes
+Gare de Caussade (T.-et-G.)
+Albias-Abri-Bus
+Gare de Montauban-Ville-Bourbon
+Gare de Gignac-Cressensac (Lot)
+Gare de Dégagnac
+Gare de Albias
+Gare de Montbartier
+Gare de Dieupentale
+Gare de Grisolles
+Gare de Castelnau-d'Estrétefond
+Gare de St-Jory
+Gare de Lacourtensourt
+Gare de Boussens
+Gare de Fauga
+Gare de Carbonne
+Gare de Cazères-sur-Garonne
+Gare de Martres-Tolosane
+Saint-Martory Centre
+Gare de Lannemezan
+Gare de Tournay (Htes-Pyrénées)
+Gare de Saint-Martory
+Gare de Capvern
+Gare de Lamagistère
+Gare de Rocamadour-Padirac
+Gare de Viviez-Decazeville
+Gare de Aubin
+Gare de Cransac
+Gare de St-Christophe
+Gare de Miraumont
+Gare de Achiet
+Gare de Boisleux
+Gare de Courcelles-le-Comte
+Gare de Iwuy
+Gare de Bouchain
+Gare de Lourches
+Gare de Denain
+Gare de Prouvy Thiant
+Gare de Trith St Léger
+Gare de Hautmont
+Gare de Jeumont
+Gare de Ors
+Gare de Landrecies
+Gare de Hachette
+Gare de Le Poirier Université
+Gare de Le Quesnoy (Nord)
+Gare de Berlaimont
+Gare de Ebblinghem
+Gare de Renescure
+Gare de St Omer
+Gare de Watten Eperlecques
+Gare de Ruminghem
+Gare de Audruicq
+Gare de Pont d'Ardres
+Gare de Les Fontinettes
+Gare de St-Roch (Somme)
+Gare de Dreuil-lès-Amiens
+Gare de Ailly-sur-Somme
+Gare de Picquigny
+Gare de Hangest
+Gare de Longpré-Corps-Saints
+Gare de Pont-Rémy
+Gare de Vimy
+Gare de Avion
+Gare de Pont à Vendin
+Gare de Meurchin
+Gare de Bauvin Provin
+Gare de Don Sainghin
+Gare de Wavrin
+Gare de Lille CHR
+Gare de Lille Porte de Douai
+Gare de Namps-Quevauvillers
+Gare de Poix-de-Picardie
+Gare de Fouilloy
+Gare de Formerie
+Gare de Serqueux
+Gare de Sommery
+Gare de Montérolier-Buchy
+Gare de Longuerue-Vieux-Manoir
+Gare de Morgny
+Gare de Luçon
+Gare de Montaigu (Vendée)
+Gare de L'Herbergement-les-Br.
+Gare de Belleville-sur-Vie
+Gare de Pouzauges
+Gare de La Chaize-le-Vicomte
+Gare de Fougeré
+Gare de Bournezeau
+Gare de Ancenis
+Gare de Oudon
+Gare de Le Cellier
+Gare de Mauves-sur-Loire
+Gare de Thouaré
+Gare de Angers-St-Laud
+Gare de Savennières-Béhuard
+Gare de La Possonnière
+Gare de Champtocé-sur-Loire
+Gare de Ingrandes-sur-Loire
+Gare de Varades-St-Florent Le V
+Gare de Voivres
+Gare de La Suze
+Gare de Noyen
+Gare de Sablé-sur-Sarthe
+Gare de Morannes
+Gare de Etriché-Chateauneuf
+Gare de Tiercé
+Gare de Le Vieux-Briollay
+Gare de Angers-Maitre-Ecole
+Gare de Domfront (Sarthe)
+Gare de Conlie
+Gare de Crissé
+Gare de Sillé-le-Guillaume
+Gare de Rouessé-Vassé
+Gare de Voutré
+Gare de Evron
+Gare de Neau
+Gare de Montsurs
+Gare de Louverné
+Gare de La Menitré
+Gare de St-Mathurin
+Gare de Trélazé
+Gare de Les Rosiers-sur-Loire
+Gare de La Bohalle
+Gare de Chalonnes
+Gare de Chemillé
+Gare de Persan-Beaumont
+Gare de Chambly
+Gare de Bornel-Belle-Eglise
+Gare de Esches
+Gare de Méru
+Gare de St-Sulpice-Auteuil
+Gare de Ham (Somme)
+Gare de Villers-Bretonneux
+Gare de Marcelcave
+Gare de Rosières (Somme)
+Gare de Chaulnes-SNCF
+Gare de Nesle (Somme)
+Gare de Flavy-le-Martel
+Gare de Mennessis
+Gare de La Fère
+Gare de Versigny
+Gare de Crépy-Couvron
+Gare de Crépy-en-Valois
+Gare de Longpont
+Gare de Soissons
+Gare de Anizy-Pinon
+Gare de Villers-Cotterets
+Gare de Breteuil-Embranchement
+Gare de Ailly-sur-Noye
+Gare de Liancourt-Rantigny
+Gare de Laigneville
+Gare de Ligugé
+Gare de Iteuil (Centre)
+Gare de Vivonne
+Gare de Anché-Voulon
+Gare de St-Saviol
+Gare de Ruffec (Charente)
+Gare de Luxé
+Gare de Angoulême
+Gare de Epanvilliers
+Gare de Aytre.-Plage
+Gare de Angoulins-sur-Mer
+Gare de Chatelaillon-Plage
+Gare de St-Laurent-Fouras
+Gare de Rochefort
+Gare de St-Savinien/Charente
+Gare de Tonnay-Charente
+Gare de Bords
+Gare de La-Rochelle-Pt-Dauphine
+Gare de Pons
+Gare de Jonzac
+Gare de Montendre
+Gare de St-Mariens-St-Yzan
+Gare de St-André-de-Cubzac
+Gare de Bussac
+Gare de Châteauneuf/Charente
+Gare de Jarnac-Charente
+Gare de Cognac
+Gare de Marseille-Blancarde
+Gare de La Pomme
+Gare de St-Marcel
+Gare de La-Barasse
+Gare de La Penne-sur-Huveaune
+Gare de Aubagne
+Gare de Cassis
+Gare de La Ciotat
+Gare de St-Cyr-les-Lecq.la-Cad.
+Gare de Bandol
+Gare de Ollioules-Sanary-S-Mer
+Gare de La Seyne-Six-Fours
+Gare de La Garde
+Gare de La Pauline-Hyères
+Gare de La Crau
+Gare de Hyères
+Gare de Solliès-Pont
+Gare de Cuers-Pierrefeu
+Gare de Puget-Ville
+Gare de Gonfaron
+Gare de Le Luc-et-le-Cannet
+Gare de Pignans
+Gare de Vidauban
+Gare de Martigues
+Gare de Sausset-les-Pins
+Gare de Carry-le-Rouet
+Gare de Istres
+Gare de Rassuen
+Gare de Fos-sur-Mer
+Gare de Port-de-Bouc
+Gare de Croix-Sainte
+Gare de La Couronne
+Gare de La Redonne-Ensuès
+Gare de Niolon
+Gare de L'Estaque
+Gare de Arenc-Euroméditerranée
+Neulise
+Balbigny Gare Routière
+Gare de Wilwisheim
+Gare de Schwindratzheim
+Gare de Stephansfeld
+Gare de Vendenheim
+Gare de Walheim
+Gare de Illfurth
+Gare de Zillisheim
+Gare de Flaxlanden
+Gare de Kurtzenhouse
+Gare de Weyersheim
+Gare de Hoerdt
+Gare de Mundolsheim
+Gare de Hunspach
+Gare de Matzenheim
+Gare de Muhlbach-sur-Munster
+Gare de Breitenbach
+Gare de Luttenbach-près-Munster
+Gare de Munster-Badischhof
+Gare de Gunsbach-Griesbach
+Gare de Wihr-au-Val-Soultzbach
+Gare de Walbach-la-Forge
+Gare de Turckheim
+Gare de Ingersheim-Cité-Sc.
+Gare de Logelbach
+Gare de Colmar-St-Joseph
+Gare de Obernai
+Gare de Scherwiller
+Gare de Epfig
+Gare de Eichhoffen
+Gare de Wisches
+Gare de Muhlbach-sur-Bruche-Lut
+Gare de Gresswiller
+Gare de Mutzig
+Gare de Bourg-Bruche
+Gare de Fouday
+Gare de Lutterbach Tram-train
+Gare de Mulhouse-Musées
+Gare de Mulhouse Dornach TT
+Gare de Zu-Rhein
+Gare de Daguerre
+Gare de Mulhouse Tour Nessel
+Gare de Mulhouse Porte Haute
+Gare de Mulhouse Mairie
+Gare de Mulhouse Porte-Jeune
+Gare de Mulhouse République
+Gare de Mulhouse-Gare-Centrale
+Gare de Vieux-Thann
+Gare de Vieux-Thann-Zi
+Gare de Thann-Centre
+Gare de Oderen
+Gare de Fellering
+Gare de Ranspach
+Gare de St-Amarin
+Gare de Moosch
+Gare de Willer-sur-Thur
+Gare de Bitschwiller (Ht-Rhin)
+Gare de Paris-Est
+Gare de Longueville (S.-et-M.)
+Gare de Champagne-Ardenne
+Gare de Reims-Maison-Blanche
+Gare de Franchet-D'espèrey
+Gare de Ay
+Gare de Avenay
+Gare de Rilly-la-Montagne
+Gare de Germaine
+Gare de Joigny-sur-Meuse
+Gare de La Ferté-sous-Jouarre
+Gare de Prunay
+Gare de Val-de-Vesle (Marne)
+Gare de Sept-Saulx
+Gare de Mourmelon-le-Petit
+Gare de Leval
+Gare de St Hilaire
+Gare de Avesnelles
+Gare de Liart-SNCF
+Gare de Mont de Terre
+Gare de Ennevelin
+Gare de Nomain
+Gare de Escaudoeuvres
+Gare de Sous-le-Bois
+Gare de Louvroil
+Gare de Les Bons Pères
+Gare de Recquignies
+Gare de Loos lès Lille
+Gare de Haubourdin
+Gare de Santes
+Gare de Marquillies
+Gare de Salomé
+Gare de La Bassée
+Gare de Cuinchy
+Gare de Beuvry (Pas de Calais)
+Gare de Béthune
+Gare de Sallaumines
+Gare de Loison sous Lens
+Gare de La Fontaine (Nord)
+Gare de Wimille Wimereux
+Gare de Le Haut-Banc
+Gare de Caffiers
+Gare de Pihen
+Gare de Hesdigneul
+Gare de Neufchâtel-Hardelot-Pge
+Gare de Dannes Camiers
+Gare de Pont de Briques
+Gare de Coron de Méricourt
+Gare de Pont de Sallaumines
+Gare de Aubigny au Bac
+Gare de Brunémont
+Gare de Arleux
+Gare de Cantin
+Gare de Sin le Noble
+Gare de Maurois
+Gare de Bertry
+Gare de Cattenières
+Gare de Wambaix
+Gare de Montigny en Ostrevent
+Gare de Somain
+Gare de Wallers
+Gare de Raismes (Nord)
+Gare de Beuvrages
+Gare de Daours
+Gare de Heilly
+Gare de Méricourt Ribémont
+Gare de Buire sur l'Ancre
+Gare de Coudekerque Branche
+Gare de La Madeleine (Nord)
+Gare de St-André (Nord)
+Gare de Lille Europe
+Gare de Grande Synthe
+Gare de Bourbourg
+Gare de Gravelines
+Gare de Beau Marais
+Gare de Bully Grenay
+Gare de Noeux
+Gare de Liévin
+Gare de Lillers
+Gare de Ham en Artois
+Gare de Isbergues
+Gare de Nortkerque
+Gare de Bailleul Sir Berthoult
+Gare de Farbus
+Gare de Loos en Gohelle
+Gare de Mazingarbe
+Gare de Fouquereuil
+Gare de Chocques
+Gare de Thiennes
+Gare de Steenbecque
+Gare de Laboissière-le-Déluge
+Gare de Cramoisy
+Gare de Heilles-Mouchy
+Gare de Villers-St-Sépulcre
+Gare de Montreuil-sur-Thérain
+Gare de Rochy-Condé
+Gare de Herchies
+Gare de Milly-sur-Thérain
+Gare de St-Omer-en-Chaussée
+Gare de Marseille-en-Beauvaisis
+Gare de Grandvilliers
+Gare de Feuquières-Broquiers
+Gare de Orry-la-Ville-Coye
+Gare de Chantilly-Gouvieux
+Gare de Ourscamps
+Gare de Appilly
+Gare de Viry-Noureuil
+Gare de Montescourt
+Gare de Villers-St-Paul
+Gare de Rieux-Angicourt
+Gare de Chevrières
+Gare de Le Meux-Croix-St-Ouen
+Gare de Jaux
+Gare de Longueil-Ste-Marie
+Gare de Rémy (Oise)
+Gare de Estrées-St-Denis
+Gare de Wacquemoulin
+Gare de Tricot
+Gare de Montdidier-SNCF
+Gare de Hargicourt-Pierrepont
+Gare de Moreuil
+Gare de Thézy-Glimont
+Gare de Boves
+Gare de St-Rémy-en-l'Eau
+Gare de Avrechy
+Gare de Gannes
+Gare de La Faloise
+Gare de Dommartin-Remiencourt
+Gare de Vaumoise
+Gare de Corcy
+Gare de Vierzy
+Gare de Crouy
+Gare de Margival
+Gare de Vauxaillon
+Gare de Clacy-Mons
+Gare de Ormoy-Villers
+Gare de Dammartin-Juilly-St-Mar
+Gare de Le Plessis-Belleville
+Gare de Nanteuil-le-Haudouin
+Gare de Rosny-sur-Seine
+Gare de Bonnières
+Gare de Montivilliers
+Gare de J.Monod-la-Demi-Lieue
+Gare de Harfleur (Halte)
+Gare de Le Havre-Graville
+Gare de Rolleville
+Gare de Epouville
+Gare de Etainhus-St-Romain
+Gare de St-Laurent-Gainneville
+Gare de Harfleur
+Gare de Barentin
+Gare de Pavilly
+Gare de Foucart-Alvimare
+Gare de Tourville
+Gare de St-Etienne-du-Rouvray
+Gare de Sotteville
+Gare de Maromme
+Gare de Malaunay-le-Houlme
+Gare de Motteville
+Gare de St-Victor
+Gare de Longueville-sur-Scie
+Gare de St-Aubin-sur-Scie
+Gare de Moult-Argences
+Gare de Frénouville-Cagny
+Gare de Betton
+Gare de Chevaigne
+Gare de St-Germain-sur-Ille
+Gare de St-Médard-sur-Ille
+Gare de Montreuil-sur-Ille
+Gare de Dingé
+Gare de Combourg
+Gare de Bonnemain
+Gare de La Fresnais
+Gare de La Gouesnière-Cancale
+Gare de St-Malo
+Gare de Gourland
+Gare de Trégonneau-Squiffiec
+Gare de Brélidy-Plouec
+Gare de Pontrieux (Halte)
+Gare de Pontrieux
+Gare de Frynaudour
+Gare de Traou Nez
+Gare de Lancerf
+Gare de Paimpol
+Gare de Plounérin
+Gare de Plouigneau
+Gare de Arnage
+Gare de Laigné-St-Gervais
+Gare de Mayet
+Gare de Aubigné-Racan
+Gare de Vaas
+Gare de La Membrolle-sur-Chois.
+Gare de Neuville-sur-Sarthe
+Gare de La Guierche
+Gare de Teillé (Sarthe)
+Gare de St-Nazaire
+Gare de Pornichet
+Gare de La Baule-les-Pins
+Gare de La Baule-Escoublac
+Gare de Le Pouliguen
+Gare de Batz-sur-Mer
+Gare de Le Croisic
+Gare de Chantenay
+Gare de La Basse-Indre-St-Herb.
+Gare de Couéron
+Gare de St-Etienne-de-Montluc
+Gare de Cordemais
+Gare de Donges
+Gare de Montoir-de-Bretagne
+Gare de La Croix-de-Méan
+Gare de Penhoet
+Gare de La Mothe-Achard
+Gare de Olonne-sur-Mer
+Gare de Les Sables-d'Olonne
+Gare de Rezé-Pont-Rousseau
+Gare de Bouaye
+Gare de Port-St-Père-St-M.
+Gare de Ste-Pazanne
+Gare de St-Hilaire-de-Chaléons
+Gare de Bourgneuf-en-Retz
+Gare de Les Moutiers-en-Retz
+Gare de La Bernerie-en-Retz
+Gare de Pornic
+Gare de Châteaubriant-TT
+Gare de Issé
+Gare de Abbaretz
+Gare de Nort-sur-Erdre
+Gare de Sucé-Sur-Erdre
+Gare de La-Chapelle-Aulnay
+Gare de La-Chapelle-Centre
+Gare de Erdre-Active
+Gare de Babinière
+Gare de Haluchère-Batignolles
+Gare de Cugand
+Gare de St-Sébastien-P-E
+Gare de St-Sébastien-F-R
+Gare de Vertou
+Gare de La Haie-Fouassière
+Gare de Le Pallet
+Gare de Gorges
+Gare de Chambourg
+Gare de Les Trillers
+Gare de La Ville-Gozet
+Gare de Urçay
+Gare de Lunery
+Gare de Bigny
+Gare de St-Cyr-en-Val-La-Source
+Gare de La Ferté-St-Aubin
+Gare de Theillay
+Gare de Luant
+Gare de Lothiers
+Gare de Chabenet
+Gare de St-Sébastien
+Gare de La Souterraine
+Gare de Fromental
+Gare de Bersac
+Gare de La Jonchère
+Gare de Les Bardys
+Gare de Beillant
+Gare de Montmoreau
+Gare de Chalais
+Gare de St-Aigulin-la-Roche-Cha
+Gare de Les Eglisottes
+Gare de Vayres
+Gare de St-Sulpice-Izon
+Gare de St-Loubès
+Gare de La Gorp
+Gare de Bassens
+Gare de Cavignac
+Gare de Gauriaguet
+Gare de Aubie-St-Antoine
+Gare de Cubzac-les-Ponts
+Gare de La Grave-d'Ambarès-G-i
+Gare de Ste-Eulalie-Carbon-Blan
+Gare de Bègles
+Gare de Felletin-Gare
+Gare de Aubusson
+Gare de Lavaveix-les-Mines
+Gare de Marssac-sur-Tarn
+Gare de Rabastens-Couffouleux
+Gare de Gragnague
+Gare de Carmaux
+Gare de Albi-Madeleine.
+Gare de Roqueserière-Buzet
+Gare de Luc-Primaube
+Gare de Baraqueville-Carce.Pey.
+Gare de Naucelle
+Gare de Tanus
+Gare de Les Cabannes
+Gare de Mérens-les-Vals
+Gare de Clermont - La Rotonde
+Gare de Royat-Chamalières
+Gare de Durtol-Nohanent
+Gare de Villeneuve-sur-Allier
+Gare de Vayrac
+Gare de Bétaille
+Gare de Roanne
+Gare de St-Georges-de-Luzençon
+Gare de St-Rome-de-Cernon
+Gare de Tournemire-Roquefort
+Gare de Montpaon
+Gare de Ceilhes-Roqueredonde
+Gare de Les Cabrils
+Gare de Lunas
+Gare de Le Bousquet-d'Orb
+Gare de Campagnac-St-Geniez
+Gare de Avignon-TGV
+Gare de Montfavet
+Gare de Morières-lès-Avignon
+Gare de St-Saturnin-d'Avignon
+Gare de Gadagne
+Gare de Le Thor
+Gare de L'Isle-s-Sorgue - Font
+Gare de Cavaillon
+Gare de Orgon
+Gare de Sénas
+Gare de Lamanon
+Gare de Salon
+Gare de St-Chamas
+Gare de Rognac
+Gare de Pas-des-Lanciers
+Gare de Courthézon
+Gare de Bédarrides
+Gare de Sorgues-Chât.du-Pape
+Gare de Carpentras
+Gare de Monteux
+Gare de Entraigues-S-La-Sorgue
+Gare de St-Martin-du-Mont
+Gare de Ambronay-Priay
+Gare de Polliat
+Gare de Echirolles
+Gare de Réaumont-St-Cassien
+Gare de Voreppe
+Gare de Poliénas
+Gare de Moirans-Galifette
+Gare de St-Egrève-St-Robert
+Gare de Pont-de-Claix
+Gare de St-Clair-les-Roches
+Gare de St-Rambert-d'Albon
+Gare de St-Vallier-sur-Rhône
+Gare de Lyon-Jean-Macé
+Gare de CRÊCHE SUR SAÔNE - Mair
+Gare de Pontanevaux
+Gare de Romanèche-Thorins
+Gare de St-Georges-de-Reneins
+Gare de Anse
+Gare de Albigny-Neuville
+Gare de Couzon-au-Mont-d'Or
+Gare de Collonges-Fontaines
+Gare de Donzère
+Gare de Loriol
+Gare de Le Chambon-Feugerolles
+Gare de La Ricamarie
+Gare de St-Etienne-Bellevue
+Gare de St-Etienne-le-Clapier
+Gare de St-Etienne-Carnot
+Gare de St-Etienne-Châteaucreux
+Gare de Givors-Canal
+Gare de Grigny-Le Sablon
+Gare de Vernaison
+Gare de Irigny - Yvours
+Gare de Pierre-Bénite
+Gare de Oullins
+Gare de Ceyzériat
+Gare de Villereversure
+Gare de Simandre-sur-Suran
+Gare de Cize-Bolozon
+Gare de Nurieux Gare
+Gare de Bellignat
+Gare de Chazay-Marcilly
+Gare de Beynost
+Gare de St-Maurice-de-Beynost
+Gare de Miribel
+Gare de Crépieux-la-Pape
+Gare de St-Jodard
+Gare de Balbigny
+Gare de Bouthéon
+Gare de St Fons
+Gare de Feyzin
+Gare de Estressin
+Gare de Cessieu
+Gare de Servas-Lent
+Gare de Marlieux-Chatillon
+Gare de St-Marcel-en-Dombes
+Gare de Mionnay
+Gare de Les Echets
+Gare de Sathonay-Rillieux
+Gare de La Fouillouse
+Gare de Fraisse-Unieux
+Gare de Pont-de-Lignon
+Gare de Fleurieux-sur-Arbresle
+Gare de La Tour-de-Salvagny
+Gare de Tassin
+Gare de Ecully-la-Demi-Lune
+Gare de Lyon-St-Paul
+Gare de Civrieux-d'Azergues
+Gare de Dommartin-Lissieu
+Gare de Les Flachères
+Gare de Brignais
+Gare de Chaponost
+Gare de Francheville
+Gare de Alai
+Gare de Sennecey-le-Grand
+Gare de Fleurville-Pont-de-Vaux
+Gare de Senozan
+Gare de Gevrey-Chambertin
+Gare de Vougeot-Gilly-Les-Cît.
+Gare de Corgoloin
+Gare de Meursault
+Gare de Rully
+Gare de Fontaines-Mercurey
+Gare de Roche-lez-Beaupré
+Gare de Novillars
+Gare de Deluz
+Gare de Laissey
+Gare de Fougères
+Gare de Mantes-la-Jolie
+Gare de Vernon-Giverny
+Gare de Gaillon-Aubevoye
+Gare de Val-de-Reuil
+Gare de Oissel
+Gare de Rouen-Rive-Droite
+Gare de Paris-St-Lazare
+Gare de Rouen-Rive-Droite
+Gare de Montville
+Gare de Clères
+Gare de Auffay
+Gare de Dieppe
+Gare de Vernon-Giverny
+Gare de Gaillon-Aubevoye
+Gare de Val-de-Reuil
+Gare de Oissel
+Gare de Yvetot
+Gare de Bréauté-Beuzeville
+Gare de Le Havre
+Gare de Mantes-la-Jolie
+Gare de Pont-de-l'Arche
+Gare de Evreux - Normandie
+Gare de Bernay
+Gare de Lisieux
+Gare de Caen
+Gare de Bayeux
+Gare de Lison
+Gare de Carentan
+Gare de Valognes
+Gare de Cherbourg
+Gare de Pont-l'Evêque
+Gare de Trouville-Deauville
+Gare de Caen
+Gare de Bayeux
+Gare de Lison
+Gare de Carentan
+Gare de Valognes
+Gare de Cherbourg
+Gare de Dreux
+Gare de Verneuil-sur-Avre
+Gare de L'Aigle
+Gare de Surdon
+Gare de Argentan
+Gare de Briouze
+Gare de Flers
+Gare de Vire
+Gare de Villedieu (Gare)
+Gare de Folligny
+Gare de Granville
+Gare de Paris-Montp.3-Vaug.
+Gare de Paris-Montparnasse 1-2
+Gare de Versailles-Chantiers
+Gare de Nonancourt
+Gare de Ste-Gauburge
+Gare de Bourges
+Gare de St-Florent-sur-Cher
+Gare de Châteauneuf-sur-Cher
+Gare de St-Amand-Montrond-Orval
+Gare de Vallon-en-Sully
+Gare de Montluçon-Ville
+Gare de Bourges
+Gare de St-Florent-sur-Cher
+Gare de Châteauneuf-sur-Cher
+Gare de St-Amand-Montrond-Orval
+Gare de Vallon-en-Sully
+Gare de Montluçon-Ville
+Gare de Nevers
+Gare de Paris-Austerlitz
+Gare de Aubrais-(les)
+Gare de Salbris
+Gare de Vierzon
+Gare de Paris-Bercy
+Gare de Vierzon
+Gare de Aubrais-(les)
+Gare de Gien
+Gare de Briare
+Gare de Cosne-sur-Loire
+Gare de Nemours-St-Pierre
+Gare de Montargis
+Gare de Nogent-sur-Vernisson
+Gare de Gien
+Gare de Briare
+Gare de Cosne-sur-Loire
+Gare de Pouilly-sur-Loire
+Gare de Tracy-Sancerre
+Gare de La-Charité-sur-Loire
+Gare de Pougues-les-Eaux
+Gare de Fourchambault
+Gare de Paris-Gare-de-Lyon
+Gare de Orléans
+Gare de Blois-Chambord
+Gare de Onzain-Chaumont-/-L
+Gare de Amboise
+Gare de St-Pierre-des-Corps
+Gare de Tours
+Gare de Amiens
+Gare de Abbeville
+Gare de Noyelles-sur-Mer
+Gare de Rue
+Gare de Rang du Fl. Verton Ber.
+Gare de Etaples Le Touquet
+Gare de Boulogne Ville
+Gare de Marquise Rinxent
+Gare de Calais Ville
+Gare de Longueau
+Gare de Paris Gare du Nord
+Gare de St-Just-SNCF
+Gare de Clermont-de-l'Oise
+Gare de Creil
+Gare de Compiègne
+Gare de St Quentin
+Gare de Aulnoye Aymeries
+Gare de Maubeuge
+Gare de Pont-Ste-Maxence
+Gare de Noyon
+Gare de Chauny
+Gare de Tergnier
+Gare de Busigny
+Gare de Caudry
+Gare de Cambrai Ville
+Gare de Le Cateau
+Gare de Villedieu (Gare)
+Le Mont St Michel
+Gare de Alençon
+Gare de Sées
+Gare de St-Pierre-sur-Dives
+Gare de Mézidon-Canon
+Gare de Alençon
+Gare de Sées
+Gare de Surdon
+Gare de Le Mans
+Gare de Argentan
+Gare de Le Mans
+Gare de Montbizot
+Gare de Vivoin-Beaumont
+Gare de Tours
+Gare de Château-du-Loir
+Gare de Ecommoy
+Gare de Ecommoy
+Gare de Château-du-Loir
+Gare de La Hutte-Coulombiers
+Gare de Chartres
+Gare de Amilly-Ouerray
+Gare de St-Aubin-St-Luperce
+Gare de Courville-sur-Eure
+Gare de Pontgouin
+Gare de La Loupe
+Gare de Bretoncelles
+Gare de Condé-sur-Huisne
+Gare de Nogent-le-Rotrou
+Gare de Le Theil-la-Rouge
+Gare de La Ferté-Bernard
+Gare de Sceaux-Boessé
+Gare de Connerré-Beillé
+Gare de Montfort-le-Gesnois
+Gare de St-Mars-la-Brière
+Gare de Champagné
+Gare de Rambouillet
+Gare de Gazeran
+Gare de Epernon
+Gare de Maintenon
+Gare de St-Piat
+Gare de Jouy
+Gare de La Villette-St-Prest
+Gare de Champagné
+Gare de St-Mars-la-Brière
+Gare de Montfort-le-Gesnois
+Gare de Connerré-Beillé
+Gare de Sceaux-Boessé
+Gare de La Ferté-Bernard
+Gare de Le Theil-la-Rouge
+Gare de Nogent-le-Rotrou
+Gare de Chouzy
+Gare de Limeray
+Gare de Veuves-Monteaux
+Gare de Noizay
+Gare de Montlouis
+Gare de La Chapelle-St-Mesmin
+Gare de Chaingy-Fourneaux-Plage
+Gare de St-Ay
+Gare de Meung-sur-Loire
+Gare de Baule
+Gare de Beaugency
+Gare de Mer (Loir-et-Cher)
+Gare de Suèvres
+Gare de Ménars
+Gare de La Chaussée-St-Victor
+Gare de Lyon-Perrache
+Gare de Lyon-Part-Dieu
+Gare de Lozanne
+Gare de Bois-d'Oingt-Légny
+Gare de Lamure-sur-Azergues
+Gare de Chauffailles
+Gare de La Clayette-Baudemont
+Gare de Paray-le-Monial
+Gare de Digoin
+Gare de Gilly-sur-Loire
+Gare de Dompierre-Sept-Fons
+Gare de Moulins-sur-Allier
+Gare de Saincaize
+Gare de Villefranche-sur-Cher
+Gare de Gièvres
+Gare de Selles-sur-Cher
+Gare de St-Aignan-Noyers
+Gare de Montrichard
+Gare de Chenonceaux
+Gare de Bléré-la-Croix
+Gare de Villefranche-Vernet-l.B
+Gare de Serdinya
+Gare de Joncet
+Gare de Olette-Canaveilles-l.B.
+Gare de Nyers
+Gare de Thuès-les-Bains
+Gare de Thuès-Carança
+Gare de Fontpédrouse-St-Thomas
+Gare de Sauto
+Gare de Planès
+Gare de Mont-Louis-la-Cabanasse
+Gare de Bolquère-Eyne
+Gare de Font-Romeu-Odeillo-Via
+Gare de Estavar
+Gare de Saillagouse
+Gare de Err
+Gare de Ste-Léocadie
+Gare de Osséja
+Gare de Bourg-Madame
+Gare de Ur-les-Escaldes
+Gare de Béna-Fanes
+Gare de Latour-de-Carol-Enveitg
+Gare de Gap
+Gare de Chorges
+Gare de Embrun
+Gare de Montdauphin-Guillestre
+Gare de L'Argentière-les-Ecrins
+Gare de Briançon
+Gare de Romans-Bourg-de-Péage
+Gare de Valence-TGV
+Gare de Valence-Ville
+Gare de Livron
+Gare de Crest
+Gare de Saillans
+Gare de Die
+Gare de Luc-en-Diois
+Gare de Veynes-Dévoluy
+Gare de Serres
+Gare de Laragne
+Gare de Sisteron
+Gare de Château-Arnoux-St-Auban
+Gare de La Brillanne-Oraison
+Gare de Manosque-Gréoux
+Gare de Meyrargues
+Gare de Aix-en-Provence
+Gare de Gardanne
+Gare de Simiane
+Gare de Septèmes
+Gare de Saint-Antoine
+Gare de Marseille-St-Charles
+Gare de St-Joseph-Le-Castellas.
+Gare de Ste-Marthe-en-Provence
+Gare de Picon-Busserine.
+Gare de Sisteron
+Gare de Château-Arnoux-St-Auban
+Gare de La Brillanne-Oraison
+Gare de Manosque-Gréoux
+Gare de Meyrargues
+Aix-Gare-Routière
+Gare de Marseille-St-Charles
+Gare de Toulon
+Gare de Carnoules
+Gare de Les Arcs-Draguignan
+Gare de Fréjus
+Gare de St-Raphaël-Valescure
+Gare de Mandelieu-la-Napoule
+Gare de Cannes-la-Bocca
+Gare de Cannes
+Gare de Juan-les-Pins
+Gare de Antibes
+Gare de Cagnes-sur-Mer
+Gare de St-Laurent-du-Var
+Gare de Nice-St-Augustin
+Gare de Nice-Ville
+Gare de Nice-Riquier
+Gare de Villefranche-sur-Mer
+Gare de Beaulieu-sur-Mer
+Gare de Monaco-Monte-Carlo
+Gare de Carnolès
+Gare de Menton
+Gare de St-Raphaël-Valescure
+Gare de Les Arcs-Draguignan
+Gare de Annecy
+Gare de Rumilly
+Gare de Albens
+Gare de Grésy-sur-Aix
+Gare de Aix-les-Bains-le-Revard
+Gare de Chambéry-Chal.-les-Eaux
+Gare de Montmélian
+Gare de Pontcharra-sur-Bréda
+Gare de Grenoble U.-Gières
+Gare de Grenoble
+Gare de Moirans
+Gare de Tullins-Fures
+Gare de St-Marcellin
+Gare de St-Hilaire-St-Nazaire
+Gare de Montélimar
+Gare de Pierrelatte
+Gare de Bollène-la-Croisière
+Gare de Orange
+Gare de Avignon-Centre
+Gare de Genève
+Gare de Bellegarde-s-V. Gare
+Gare de Seyssel-Corbonod
+Gare de Culoz
+Gare de Vinay
+Gare de La Verpillière
+Gare de Bourgoin-Jallieu
+Gare de La Tour-du-Pin
+Gare de Voiron
+Gare de Vienne
+Gare de Le Péage-de-Roussillon
+Gare de Tain
+Gare de St-Peray
+Gare de Le Teil
+Gare de Arles
+Gare de St-Martin-de-Crau
+Gare de Miramas
+Gare de Vitrolles-Aér-Marseille
+Gare de Dijon-Ville
+Gare de Beaune
+Gare de Chagny
+Gare de Chalon-sur-Saône
+Gare de Tournus
+Gare de Mâcon-Ville
+Gare de Belleville-sur-Saône
+Gare de Villefranche-sur-Saône
+Gare de St-Germain-au-Mont-d'Or
+Gare de Bourg-en-Bresse
+Gare de Laroche-Migennes
+Gare de St-Florentin-Vergigny
+Gare de Tonnerre
+Gare de Nuits-sous-Ravières
+Gare de Montbard
+Gare de Les Laumes-Alésia
+Gare de Dijon-Ville
+Gare de Sens
+Gare de Joigny
+Gare de Laroche-Migennes
+Gare de St-Florentin-Vergigny
+Gare de Tonnerre
+Gare de Nuits-sous-Ravières
+Gare de Montbard
+Gare de Les Laumes-Alésia
+Gare de Etigny-Véron
+Gare de Villeneuve-sur-Yonne
+Gare de St-Julien-du-Sault
+Gare de St-Pierre-d'Albigny
+Gare de Grésy-sur-Isère
+Gare de Frontenex
+Gare de Albertville
+Gare de Notre-Dame-de-Briançon
+Gare de Moûtiers-Salins-Brides
+Gare de Aime-la-Plagne
+Gare de Landry
+Gare de Bourg-St-Maurice
+Gare de Aiguebelette-le-Lac
+Gare de Lépin-le-Lac-la-Bauche
+Gare de St-Béron-la-Bridoire
+Gare de Pont-de-Beauvoisin
+Gare de Les Abrets-Fitilieu
+Gare de St-André-le-Gaz
+Gare de Ambérieu-en-Bugey
+Gare de Chamousset
+Gare de Aiguebelle
+Gare de Epierre-St-Léger
+Gare de St-Avre-la-Chambre
+Gare de St-Jean-de-Maurienne-A.
+Gare de St-Michel-Valloire
+Gare de Modane
+Gare de Besançon-Mouillère
+Gare de Morre
+Gare de Saône
+Gare de Mamirolle
+Gare de L'Hôpital-du-Gros-Bois
+Gare de Etalans
+Gare de Valdahon-Camp-Militaire
+Gare de Le Valdahon
+Gare de Avoudrey
+Gare de Gilley
+Gare de Morteau
+Gare de Le Locle-Col-des-Roches
+Gare de Le Locle
+Gare de La Chaux-de-Fonds
+Gare de Besançon-Viotte
+Gare de Besançon-Mouillère
+Gare de Morre
+Gare de Saône
+Gare de Mamirolle
+Gare de L'Hôpital-du-Gros-Bois
+Gare de Etalans
+Gare de Valdahon-Camp-Militaire
+Gare de Le Valdahon
+Gare de Avoudrey
+Gare de Gilley
+Gare de Morteau
+Gare de Le Locle-Col-des-Roches
+Gare de Le Locle
+Gare de La Chaux-de-Fonds
+Gare de Besançon-Viotte
+Gare de Crêt-du-Locle (le)
+Gare de Dole-Ville
+Gare de Mouchard
+Gare de Frasne
+Gare de Vallorbe-Cff
+Gare de Frasne
+Gare de Vallorbe-Cff
+Gare de Labergement-Ste-Marie
+Gare de Pontarlier
+Gare de Andelot
+Gare de Champagnole
+Gare de Champagnole-PE-Victor
+Gare de La Chaux-des-Crotenay
+Gare de La Chaumusse-Fort-du-Pl
+Gare de St-Laurent-en-Grandvaux
+Gare de Morbier
+Gare de Morez
+Gare de Saint-Claude
+Gare de Montbarrey
+Gare de Arc-et-Senans
+Gare de La Rivière
+Gare de Ste-Colombe
+Gare de Travers
+Gare de Neuchâtel
+Gare de Pontarlier
+Gare de Travers
+Gare de Franois
+Gare de Belfort-Ville
+Gare de Danjoutin
+Gare de Meroux
+Gare de Morvillars
+Gare de Grandvillars
+Gare de Joncherey
+Gare de Delle
+Gare de Belfort-Ville
+Gare de Danjoutin
+Gare de Meroux
+Gare de Boncourt
+Gare de Buix
+Gare de Courtemaiche
+Gare de Courchavon
+Gare de Porrentruy
+Gare de Courgenay
+Gare de St Ursanne
+Gare de Glovelier
+Gare de Bassecourt
+Gare de Courfaivre
+Gare de Courtételle
+Gare de Delémont
+Gare de Moutier
+Gare de Grenchen Nrd
+Gare de Biel
+Gare de Delle Frontière
+Gare de Delle
+Gare de Joncherey
+Gare de Grandvillars
+Gare de Morvillars
+Gare de Chamonix-Mont-Blanc
+Gare de Les Praz-de-Chamonix
+Gare de Les Tines
+Gare de Lajoux
+Gare de Argentière (Hte-Savoie)
+Gare de Montroc-le-Planet
+Gare de Le Buet
+Gare de Vallorcine
+Gare de St-Gervais-L-B-Le-Fayet
+Gare de Chedde
+Gare de Servoz
+Gare de Vaudagne
+Gare de Viaduc-Ste-Marie
+Gare de Les Houches
+Gare de Taconnaz
+Gare de Les Bossons
+Gare de Les Pèlerins
+Gare de Les Moussoux
+Gare de Chamonix-Aiguille-Midi
+Gare de Mons
+Gare de Lille Flandres
+Gare de Croix Wasquehal
+Gare de Croix l'Allumette
+Gare de Roubaix
+Gare de Tourcoing
+Gare de Mouscron / Moeskroen
+Gare de Courtrai/Kortrijk
+Gare de Charleroi Sud
+Gare de Namur
+Gare de Lezennes
+Gare de Hellemmes
+Gare de Pont de Bois
+Gare de Annappes
+Gare de Ascq
+Gare de Baisieux
+Gare de Froyennes.
+Gare de Tournai
+Gare de Mulhouse
+Gare de St-Louis (Haut-Rhin)
+Gare de Basel-SBB
+Gare de Strasbourg
+Gare de Sélestat
+Gare de Colmar
+Gare de Callac
+Gare de Le Pénity
+Gare de Carnoët-Locarn
+Gare de Carhaix
+Gare de Guingamp
+Gare de Mousteru
+Gare de Coat-Guégan
+Gare de Pont-Melvez
+Gare de Plougonver
+Gare de Les Mais
+Gare de Guingamp
+Gare de Mousteru
+Gare de Coat-Guégan
+Gare de Pont-Melvez
+Gare de Plougonver
+Gare de Les Mais
+Gare de Callac
+Gare de Le Pénity
+Gare de Carnoët-Locarn
+Gare de Carhaix
+Gare de Ussel
+Gare de Meymac
+Gare de Egletons
+Gare de Corrèze
+Gare de Tulle
+Gare de Aubazine-St-Hilaire
+Gare de Brive-la-Gaillarde
+Gare de Montchanin
+Gare de 
+Gare de Blanzy
+Gare de Montceau-les-Mines
+Gare de Galuzot
+Gare de Ciry-le-Noble
+Gare de Génelard
+Gare de St-Agnan
+Gare de Decize
+Gare de Imphy
+Gare de Nevers
+Gare de Etang
+Gare de Mesvres
+Gare de Broye
+Gare de St-Symphorien-de-Marma.
+Gare de Marmagne-Gare
+Gare de Le Creusot
+Gare de Le Creusot
+Gare de Marmagne-Gare
+Gare de St-Symphorien-de-Marma.
+Gare de Broye
+Gare de Mesvres
+Gare de Etang
+Gare de Autun
+Gare de Luzy(Nièvre)
+Gare de Cercy-la-Tour
+Gare de Montchanin
+Gare de Imphy
+Gare de Decize
+Gare de Cercy-la-Tour
+Gare de Luzy(Nièvre)
+Gare de Nuits-St-Georges
+Gare de Nice-Pont-Michel
+Gare de L'Ariane-la-Trinité
+Gare de La Trinité-Victor
+Gare de Drap-Cantaron
+Gare de Halte-De-Fontanil
+Gare de Peillon-Ste-Thècle
+Gare de Peille
+Gare de L'Escarène
+Gare de Touet-de-l'Escarène
+Gare de Sospel
+Gare de Breil-sur-Roya
+Gare de Fontan-Saorge
+Gare de St-Dalmas-de-Tende
+Gare de La Brigue
+Gare de Tende
+Gare de Breil-sur-Roya
+Gare de Fontan-Saorge
+Gare de St-Dalmas-de-Tende
+Gare de La Brigue
+Gare de Tende
+Gare de Nice-Ville
+Gare de Nice-Pont-Michel
+Gare de Sospel
+Gare de L'Ariane-la-Trinité
+Gare de La Trinité-Victor
+Gare de Drap-Cantaron
+Gare de Halte-De-Fontanil
+Gare de Peillon-Ste-Thècle
+Gare de Peille
+Gare de L'Escarène
+Gare de Touet-de-l'Escarène
+Gare de Annemasse
+Gare de Chêne-Bourg
+Gare de Genève Eaux-Vives
+Gare de Genève-Champel
+Gare de Lancy Bachet
+Gare de Lancy-Pont-Rouge
+Gare de Genève-Sécheron
+Gare de Chambésy
+Gare de Les Tuileries
+Gare de Genthod-Bellevue
+Gare de Creux-de-Genthod
+Gare de Versoix
+Gare de Pont-Céard
+Gare de Mies
+Gare de Tannay
+Gare de Coppet
+Gare de Annemasse
+Gare de Bons-en-Chablais
+Gare de Thonon-les-Bains
+Gare de Evian-les-Bains
+Gare de Machilly
+Gare de Bons-en-Chablais
+Gare de Perrignier
+Gare de Thonon-les-Bains
+Gare de Evian-les-Bains
+Gare de Cluses (Hte-Savoie)
+Gare de Sallanches-Comb.Megève
+Gare de St-Gervais-L-B-Le-Fayet
+Gare de Reignier
+Gare de La Roche-sur-Foron
+Gare de St-Pierre-en-Faucigny
+Gare de Bonneville
+Gare de Marignier
+Gare de Cluses (Hte-Savoie)
+Gare de Magland
+Gare de Sallanches-Comb.Megève
+Gare de Bonneville
+Gare de La Roche-sur-Foron
+Gare de Mesves-Bulcy
+Gare de La Marche
+Gare de Tronsanges
+Gare de Garchizy
+Gare de Vauzelles
+Gare de Les Perrières
+Gare de Nevers-Le-Banlay
+Gare de Les Perrières
+Gare de Nevers-Le-Banlay
+Gare de Béard
+Gare de Béard
+Gare de Vauzelles
+Gare de Fourchambault
+Gare de Garchizy
+Gare de Pougues-les-Eaux
+Gare de Tronsanges
+Gare de La Marche
+Gare de La-Charité-sur-Loire
+Gare de Mesves-Bulcy
+Gare de Pouilly-sur-Loire
+Gare de Tracy-Sancerre
+Gare de Pringy
+Gare de Groisy-Thorens-la-Caill
+Pringy-Gare-Arret-Sibra
+Gare de Annecy
+Gare de Bening
+Gare de Forbach
+Gare de Saarbrücken /Sarrebruck
+Gare de Forbach
+Gare de Saarbrücken /Sarrebruck
+Gare de Metz-Ville
+Gare de Rémilly
+Gare de Herny
+Gare de Faulquemont
+Gare de St-Avold
+Gare de Hombourg-Haut
+Gare de Bening
+Gare de Téting (Moselle)
+Gare de Metz-Ville
+Gare de Rémilly
+Gare de Faulquemont
+Gare de St-Avold
+Bitche
+Eguelshardt-(-Abri-)
+Bannstein
+Philippsbourg (Lieschb)
+Philippsbg-Falkenstein
+Niederbronn (Usine)
+Gare de Niederbronn
+Niederbronn-H.-de-Ville
+Niederbronn (Archéo)
+Gare de Reichshoffen-Ville
+Reichshoffen-Usines
+Gundershoffen (cygne)
+Gare de Gundershoffen
+Gare de Mertzwiller
+Mertzwiller (Moulin)
+Gare de Schweighouse (Bas-Rhin)
+Schweighouse-(Villa)
+Gare de Haguenau
+Bitche-Camp
+Bitche-Quartier-Driant
+Haguenau-(Statuette)
+Marienthal-(Basilique-N
+Gare de Marienthal
+Kaltenhouse-Rue-Bischwi
+Bischwiller-(Vestra).
+Gare de Bischwiller
+Bischwiller-Eglise
+Kurtzenhouse-(CMDP)
+Kurtzenhouse-(Mairie)
+Weyersheim-R-République
+Hoerdt-(Mairie)
+Hoerdt-(M.De-Retraite)
+Gare de Strasbourg
+Gare de Wissembourg
+Wissembourg-Altenstadt.
+Riedseltz-Centre
+Riedseltz-Chapelle
+Ingolsheim-(Centre).
+Schoenenbourg-Centre.
+Gare de Soultz-sous-Forêts
+Surbourg-St-Aboga.
+Walbourg-Séminaire.
+Bouxwiller-Babenhausen
+Gare de Obermodern
+Pfaffenhoffen-Républiqu
+Pfaffenhoffen-(Mairie).
+La-Walck-Monument
+Niedermodern/Uberach
+Bouxwiller-Schattenmann
+Bouxwiller-Centre-Ville
+Bouxwiller-Clos-des-S.
+Neubourg-(Eglise).
+Schweighouse-M.-Leclerc
+Schweighouse-Eglise-P.
+Haguenau-Moulin-Neuf.
+Dossenheim-(Mairie)
+Dossenheim-Lotissement
+Neuwiller-(Pharmacie)
+Neuwiller-R.-Bouxwiller
+Gare de Ingwiller
+Menchhoffen-(Abri)
+Gare de Saverne
+Uttwiller-R-Principale.
+Saverne-(Lycée-Verne)
+Saverne-(Pl.-Dragons)
+Saverne-(Ht-Barr)
+Gare de Fegersheim-Lipsheim
+Gare de Erstein
+Gare de Benfeld
+Gare de Sélestat
+Gare de Colmar
+Gare de Herrlisheim-près-Colmar
+Gare de Rouffach
+Rouffach-(CHS)
+Gare de Merxheim
+Merxheim-(Pl.-CDG)
+Gare de Raedersheim
+Buswiller-Eglise
+Ettendorf-(Angle-Pont)
+Ettendorf-Pl;-de-L'ecol
+Ettendorf-Gare-Routière
+Alteckendorf-Abri
+Alteckendorf-Mairie
+Alteckendorf-Eckendorf
+Minversheim-Rue-Princip
+Gare de Mommenheim
+Gare de Diemeringen
+Adamswiller-(Mairie).
+Adamswiller Lot. forêt.
+Gare de Tieffenbach-Struth
+Frohmuhl- (Lavoir)
+Col-De-Puberg
+Gare de Wingen-sur-Moder
+Wimmenau-(D919 R/Gar)
+Gare de Sarreguemines
+Gare de Oermingen
+Lichtenberg-(Eglise).
+Lichtenberg-(Picardie)
+Reipertswiller-SP.
+Wimmenau
+Wimmenau-(Centre).
+Gare de Dettwiller
+Wilwisheim-(Hte Montée)
+Gare de Hochfelden
+Schwindratzheim-Leclerc
+Brumath-(Mairie).
+Stephansfeld-(Hopital).
+Gare de Lutzelbourg
+Gare de Kruth
+Oderen-(La-Poste).
+Fellering-(Eglise).
+Gare de Wesserling
+Ranspach-Anc.-Fonderie.
+St-Amarin-Hotel-Cheval.
+Malmerspach-Rond-Point.
+Moosch-(Mairie).
+Willer-/-Thur-(Mairie).
+Bitschwiller-/-T-Mairie
+Gare de Thann-Saint-Jacques
+Gare de Thann
+Vieux-Thann-Park.-Gare.
+Cernay-(Eglise).
+Gare de Cernay (Haut-Rhin)
+Gare de Graffenwald
+Gare de Lutterbach (Haut-Rhin)
+Dornach-Incorporation
+Gare de Mulhouse
+Thann Arrêt La Poste
+Gare de Metzeral
+Muhlbach/Munster-Mairie
+Breitenbach-Breit's-Bar
+Luttenbach-(Fronzel).
+Luttenbach-R-Principale
+Gare de Munster
+Munster-D417-Badischhof
+Gunsbach-Restaurant.
+Wihr-Soultz-D-417.
+Walbach-La-Forge Abri
+Turckheim-P.-République
+Logelbach-Arrêt-Hirn
+Colmar-St-Jo-VSG
+Ingersheim-Arrêt-Centre
+Sewen-(Eglise)
+Sewen-(11-Gd-Rue)
+Dolleren-(Mairie)
+Oberbruck-(Rest.Ast)
+Wegscheid-(Numéro-64)
+Kirchberg-(Café-Rose)
+Kirchberg-(Lotissement)
+Niederbruck-Centre
+Sickert-(Abri)
+Masevaux-Off.-Tourisme
+Masevaux-(Pharmacie)
+Masevaux-Café-Sports
+Lauw-numéro-20
+Lauw-(Cimetère)
+Sentheim-Gge-Renault
+Sentheim-(Eglise)
+Sentheim-M.-de-Repos
+Guewenheim-Café-2-clés
+Burnhaupt-Ht- Café/Gare
+Burnhaupt-Ht-Gendarmeri
+Aspach-Bs-Malakov
+Aspach-le-Haut-(gare)
+Aspach-le-Haut-D103/34
+Cernay-(St André)
+Cernay-(Lycée)
+Rixheim-Arrêt-Barrière.
+Gare de Habsheim
+Sierentz-Rest.-Soleil.
+Bartenheim-(Pharmacie).
+Gare de St-Louis (Haut-Rhin)
+Gare de Basel-SBB
+Rosteig-Mon.-Aux-Morts
+Wingen-sur-Moder-Mairie
+Monswiller-(Rue-Haute)
+Monswiller-(Zornhoff)
+Steinbourg-Rte-Saverne
+Steinbourg-(Mairie)
+Steinbourg-Ernolsheiml
+Hattmatt-(Mairie)
+Hattmatt-S.-Polyvalente
+Saverne-(Lycée-Sources)
+Gare de Steinbourg
+Gare de Herrlisheim (Bas-Rhin)
+Gare de Gambsheim
+Gambsheim-(Poste).
+Gambsheim-Peugeot.
+Kilstett-Rue-de-la-Gare
+Gare de La Wantzenau
+Gare de Hoenheim-Tram
+Bischheim-Arrêt-CTS-R.G
+Gare de Lauterbourg
+Gare de Seltz
+Gare de Roeschwoog
+Gare de Barr
+Obernai-Passage-Niveau.
+Gare de Rosheim
+Gare de Molsheim
+Gare de Entzheim-Aéroport
+Scherwiller rue Gare
+Gare de Dambach-la-Ville
+Epfig-Eglise-/-RN.
+Eichhoffen-Gare.
+Gare de Gertwiller
+Gare de Goxwiller
+Gare de Bischoffsheim
+Rosheim-Maison-Enfance.
+Gare de Dorlisheim
+Gare de Duppigheim
+Gare de Duttlenheim-Ernolsheim-
+Gare de Dachstein
+Mutzig-Passage-A-Niveau
+Mutzig-Porte-Ctre.
+Gresswiller-(Abri).
+Gare de Heiligenberg-Mollkirch
+Gare de Urmatt
+Lutzelhouse-Abri-Eglise
+Wisches-(Abri-Eglise).
+Gare de Russ-Hersbach
+Gare de Schirmeck-la-Broque
+Gare de Rothau
+Gare de St-Blaise-Roche-Poutay
+Saales-(Mairie).
+Gare de Saales
+Gare de Altkirch
+Illfurth-Croisement-Gar
+Zillisheim-(Mohn)
+Gare de Petit-Croix
+Gare de Montreux-Vieux
+Gare de Dannemarie
+Kintzheim-(Cigoland)
+Kintzheim-Mairie
+Orschwiller-Chapelle
+St-Hippolyte-Hot-Munsch
+St-Hippolyte-Parc-Walte
+Rorschwihr-Mairie
+Bergheim-Porte-Haute
+Guémar-Rd-Point-Sony
+Ribeauville-Gare-Routiè
+Zellenberg-Route-du-Vin
+Riquewihr-Poste
+Liepvre-(-R.-GUTH-)
+Lièpvre-(Pharmacie)
+Lièpvre-(Rte-Vancelle)
+La-Vancelle-(Centre)
+La-Vancelle-(hurst)
+Châtenois-V.-Villé-Gare
+Châtenois-(Gare)
+Sélestat-R-S-Marie-/-Ms
+Sélestat-(Schweisguth)
+Selestat-(Koeberlé)
+Sèlestat-(Schwilgué)
+Gare de St-Dié-des-Vosges
+Saint-Die-Rue-D'Alsace
+Ste-Marguerite-(Cora)
+Ste-Marguerite-Village
+Remomeix-(Abri)
+Raves-(Ancienne-Gare)
+Ste-Marie-/-Ms-S.Techni
+Ste-Marie-/-Ms-(Musées)
+Ste-Marie-/-Mines-Maire
+Ste-Marie-/-Ms-Pl-.CdG
+Ste-Marie/-Ms-(-Théâtre
+Ste-Marie-/-Ms-(-Super-
+Ste-Croix/Mines-Sq-de-G
+Ste-Croix-Ms-Centre
+Ste-Croix/Mines-Stimbac
+Liepvre-(-Musloch-)
+Rombach-Le-F-(Pl-Fêtes)
+Rombach-Le-F-(Scierie)
+Lièpvre-R.-Vieux-Moulin
+Lièpvre-Bois-Abbesse-ZI
+Lièpvre-(Centre)
+Liepvre-(-Ecoles-)
+Urcay-Hotel-du-Lyon-d'O
+Meaulne-Place-Centrale
+La Grave-Carrefour
+Reugny
+Ville-Gozet-Henri-Dunan
+St-Florent-Sur-Cher-Gar
+Gare de Magnette
+Reugny-Rue-Bascule
+Gare de Clermont-Ferrand
+Laqueuille
+St-Sauves-Bourg
+La-Bourboule-Centre
+La Bourboule
+Le-Mont-Dore-Centre
+Le Mont Dore Ski
+Le-Mont-Dore-Gare
+Rochefort-Montagne
+Tauves
+Lanobre
+Bort-les-Orgues
+Bort-les-Orgues-Ville
+Quatre-Routes-de-Saigne
+Ydes
+Vendes
+Mauriac
+Mauriac-Lycée-Cortat
+Bourg-Lastice-Pl.-Poste
+Eygurande-Merlines
+Gare de Ussel
+Gare de Gannat
+Gannat-Lycée-Procule
+Gannat-Lycée-Eiffel
+Gare de Aigueperse
+Pontmort RN9/D17
+Gare de Riom-Châtel-Guyon
+Gare de Commentry
+Gare de Lapeyrouse(Puy-de-Dôme)
+Gare de Vichy
+Gare de St-Germain-des-Fossés
+MONTLUCON LEM
+Gare de St-Denis-près-Martel
+Gare de Puybrun
+Gare de Bretenoux-Biars
+Gare de Laroquebrou
+Gare de Aurillac
+Gare de Le Rouget
+Gare de Maurs
+Gare de Bagnac
+Gare de Figeac
+Gare de Capdenac
+Gare de Vertaizon
+Gare de Lezoux
+Gare de Pont-de-Dore
+Gare de Thiers
+Chabreloche-Pont-Bascul
+Noirétable
+Gare de Boën
+Gare de Montbrison
+Gare de Bonson
+Saint-Etienne-Chtx GR
+Gare de Aulnat-Aéroport
+Gare de Pont-du-Château
+Gare de Arvant
+Gare de Brioude
+Vieille-Brioude
+La Chomette
+Paulhaguet-Monument
+Gare de Langeac
+Le Treuil
+St-Eble
+St-George-d'Aurac-Bourg
+Sainte-Eugenie-de-Ville
+Fix-St-Geneys-RN102.
+Coubladour-Rond-Point
+Lanthénas
+Borne
+Puy-en-Velay-Hopital
+Le Puy-Lafayette
+Gare de Le Puy-en-Velay
+Brioude-Lycée-Lafayette
+Gare de St-Georges-d'Aurac
+Gare de Issoire
+Gare de Le Breuil-sur-Couze
+Jumeaux
+Gare de Brassac-les-Mines
+Gare de Paulhaguet
+Brassac-les-Mines-Ly-Ra
+St-Florine-Place-F-Mitt
+Ste-Florine-Lycée-C-fav
+Arrest-Usine-Mélius
+Le-Breuil-sur-Couze-Lyc
+Gare de Vic-le-Comte
+Gare de Parent-Coudes-Champeix
+Issoire-Lycée-Murat
+Issoire-Lycée-Deville
+Le Breuil/Couzes-S.-Fêt
+Gare de Massiac-Blesle
+Gare de Neussargues
+Gare de Murat (Cantal)
+Gare de Le Lioran
+Gare de Vic-sur-Cère
+Gare de Moulins-sur-Allier
+Gare de Varennes-sur-Allier
+Ancizes-St-Georges-Bour
+Ancizes-St-Georges-Usin
+St-Georges-Mons-Ecoles
+Paugnat-Eglise
+Moulet-Marcenat
+Gare de Volvic
+Clermont-Uni-T2C.
+Royat-T2C-Beausite.
+Durtol-squa-sabourin.
+Pontgibaud-Ville
+Le Vauriat
+St-Eloy
+St-Eloy-les-Mines-Lycée
+St-Gervais-Mairie
+St-Gervais-Ch-LPA.
+Chateauneuf-Lamontgie
+Manzat
+Chatel-Guyon-Tourisme
+Montaigut-en-Combraille
+Durdat-Larequille
+Neris les Bains Place
+Gare de St-Flour-Chaudes-Aigues
+St-Flour-les-Allées
+Talizat
+Roueyre
+Andelat
+Gare de St-Chély-d'Apcher
+Riom_Es_M_la_Poste.
+Riom-es-Montagne-Cliniq
+St-Amandin
+vely
+Feniers
+Marcenat
+Landeyrat
+Allanche
+Ste-Anastasie
+Gare de Lavoûte-sur-Loire
+Gare de St-Vincent-le-Château
+Gare de Vorey
+Gare de Chamalières
+Gare de Retournac
+Beauzac-Rue-des-Vivats
+Gare de Bas-Monistrol
+Gare de Aurec
+Gare de Firminy
+Lyon-Part-Dieu-Gare-Rou
+Gare de Givors-Ville
+Gare de Rive-de-Gier
+Gare de St-Chamond
+Ambert
+Ambert-Ville
+Marsac-en-Livradois
+Arlanc-Place-Eglise
+Dore-Eglise
+La Chaise-Dieu
+Sembadel
+Monlet
+Allègre
+Allegre-Maison-Retraite
+Serres-Hte-Loire
+Céaux-d'Allègre
+Gare de Darsac
+Darsac-Lotissement
+Freyssenet
+Coubladour
+Le Puy-en-Velay-Hermit.
+Le-Puy-en-Velay-Fayolle
+Saint-Paulien
+Abrest Mairie
+St-Yorre-Nouvel-Hotel
+St-Yorre-Croix-des-Vern
+Mariol
+Ris-Abris-Bus
+Puy-Guillaume-Ville
+Puy-Guillaume-Emmaüs
+La-Croix-St-Bonnet
+Chauprillade-(La)
+Thiers-Lycée
+Thiers-Ville-Mairie
+Thiers-le-Moutier
+Pont-de-Dore-le-Chambon
+Néronde
+Courpière
+Giroux
+Olliergues
+Vertolaye
+Nevers-Mouesse-ANPE
+Nevers-Petit-Canal
+St-Eloi-Eglise
+Imphy-Square-Lamartine
+Imphy-le-Grand-Vernay
+St-Ouen-le-Port-des-Boi
+St-Ouen-Arrêt-Cars
+Béard-Bourg
+Sougy-BIF-N81-D262
+St-Léger-Vignes-Valette
+St-Léger Vignes Mairie
+Decize-Ville
+Decize-Café-Bel-Aire
+Verneuil
+Fours
+Rémilly Le Charnay Pont
+Avrée
+Luzy-Ville
+Brion-Laisy-Mairie
+Gare de Brion-Laizy
+Gare de Saincaize
+Gare de St-Pierre-le-Moûtier
+Chantenay-Imbert-Bourg
+Gare de Chantenay-St-Imbert
+Villeneuve-/-Allier-Cen
+Montbeugny-Centre
+Thiel-Sur-Acolin-Bus
+Gare de Dompierre-Sept-Fons
+Diou-ville-Allier-(Bus)
+Gare de Gilly-sur-Loire
+Perrigny-sur-Loire
+Gare de St-Agnan
+Gare de Digoin
+Gare de Paray-le-Monial
+Digoin-Lycée
+Charolles
+Changy-Tourny-Monument
+Le-Guidon
+Dyo
+St-Symphorien-des-Bois
+Gare de La Clayette-Baudemont
+La Chapelle-sous-Dun
+Chauffailles-Gambetta
+Poule-Mairie
+Poule
+St-Nizier-d'Azergues
+Gare de Lamure-sur-Azergues
+Lamure-Collège
+Grandris-Folletière.
+Chambost-Allières.
+Chamelet-Centre.
+Letra-Gabodière
+Ternand
+Gare de Bois-d'Oingt-Légny
+Gare de Chessy (Rhône)
+Gare de Chatillon-d'Azergues
+Gare de Lozanne
+Gare de Seurre
+Gare de Mervans
+Gare de Louhans
+Gare de Bourg-en-Bresse
+Gare de Auxerre-St-Gervais
+Gare de Vincelles
+Accolay-Le-Pont
+Gare de Vermenton
+Lucy-Sur-Cure-RD-606
+Gare de Arcy-sur-Cure
+Voutenay-/-Cure-Mairie
+Gare de Sermizelles-Vézelay
+Gare de Avallon
+Gare de Cravant-Bazarnes
+Gare de Mailly-la-Ville
+Gare de Châtel-Censoir
+Gare de Coulanges-Sur-Yonne
+Gare de Clamecy
+Tannay-Place-Eglise
+Gare de Flez-Cuzy-Tannay
+Gare de Corbigny
+Gare de Quimperlé
+Gare de Lorient
+Châteaubriant
+Martigné-Ferchaud
+Gare de Retiers
+Gare de Le Theil-de-Bretagne
+Gare de Janzé
+Gare de Dol
+Plerguer
+Miniac
+Pleudihen
+La Hisse
+Gare de Dinan
+Gare de Valençay
+La Gauterie
+Luçay-le-Male
+Gare de Faubourg-d'Orléans
+Gare de Romorantin-Blanc-Argent
+Gare de Les Quatre-Roues
+Gare de Pruniers
+Gare de Gièvres
+Gare de Chabris
+Gare de Varennes-sur-Fouzon
+Gare de Salbris
+Gare de La Ferté-Imbault
+Gare de Selles-St-Denis
+Gare de Loreux
+Gare de Villeherviers
+Sedan-Place-Calonne
+Gare de Sedan
+Wadelincourt
+Pont-Maugis
+Remilly-Aillicourt
+Bazeilles
+Douzy
+Pouru-St-Rémy
+Sachy
+Wé
+Carignan Rue Paix
+Gare de Carignan
+Blagny
+Linay
+Fromy
+Margut-Fromy
+Margut Village
+La Ferté-sur-Chiers
+Gare de Châlons-en-Champagne
+Suippes-Ferme
+Suippes-Garage
+Suippes-Camp
+Ste-Ménéhould-Médiathèq
+Les-Islettes-Centre
+Clermont-En-Argonne-Cen
+Gare de Verdun
+Gare de Chaumont
+Chaumont-Gendarmerie
+Chaumont-Quartier-Foch
+Luzy-sur-Marne
+Foulain RN19
+Marnay-sur-Marne
+Vesaignes-sur-Marne
+Thivet
+Rolampont-Mairie
+Chanoy
+Humes RN19
+Langres-La-Maladière
+Langres-St-Gilles
+Gare de Langres
+Langres-Boulière
+Langres-Bel-Air
+Langres-Gendarmerie
+Gare de Joinville
+Rupt
+Fronville-Lotissement
+Gare de Donjeux
+Rouvroy-sur-Marne
+Gudmont-Centre
+Gare de Froncles
+Vignory Centre
+Vouécourt
+Soncourt
+Vraincourt-Vieville
+Vieville
+Roôcourt-la-Côte
+Bologne-Salle-des-Fêtes
+Chaumont-Hôpital
+Gare de St-Dizier
+Eurville-Mairie
+Bienville
+Bayard
+Gourzon
+Gare de Chevillon
+St-Dizier-Godard-Jeanso
+St-Dizier-St-Amand
+Marnaval-Eglise
+Rachecourt-sur-Marne
+Curel
+Chatonrupt
+Vecqueville
+Gare de Vitry-le-François
+Blesme-Haussignemont
+Blesme-Centre
+St-Eulien
+Villiers-en-Lieu
+Gare de Bar-sur-Aube
+Bar-sur-Aube (HV)
+Bar-sur-Aube(Hôpital)
+Bayel-Eglise
+Forges-de-Clairvaux(Les
+Clairvaux D12
+Ville-sous-La-Ferté
+Juvancourt
+Bricon(la Poste)
+Buxieres-les-Villiers
+Villiers-le-Sec(Mairie)
+Villiers-le-Sec(Poste)
+Gare de Troyes
+Troyes-Victor-Hugo
+Troyes(Bld 14 Juillet)
+Troyes-Quennedey
+St-Julien-Villas-Mairie
+Rouilly-St-Loup-Guérade
+Rouilly-St-Loup-D21
+Daudes
+Montaulin-Mairie
+Montaulin-vallée-Verte
+Lusigny-sur-Barse RN19
+Lusigny-sur-Barse Centr
+Le Ménilot
+Montiéramey-Eglise
+La Villeneuve-Ch.RN19
+Vendeuvre-Centre
+Gare de Vendeuvre (Aube)
+Magny-Fouchard
+Vauchonvilliers-Mairie
+Jessains-Eglise
+Trannes
+Bossancourt
+Arsonval
+Ailleville
+Bar-sur-Aube(Piscine)
+Longchamp-sur-Aujon
+Maranville-la-Poste
+Cirfontaines-en-Azois
+Pont-la-Ville
+Orges
+Brienon Mairie
+St-Florentin-Ville
+Neuvy-Sautour-RN
+Neuvy-Sautour
+Coursan-en-Othe
+Villeneuve-au-Chemin
+Montfey
+Ervy-le-Châtel-Halle
+Ervy-le-Châtel-Gare
+Auxon Eglise
+Montigny-les-Monts-Mair
+Chamoy-Carrefour D1/D23
+St Phal (Mon. Morts)
+Fays-La-Chapelle
+Jeugny (Eglise)
+Machy
+Longeville-Sur-Mogne-Ma
+Lirey-La-Chapelle
+St Jean Bonneval (Egl.)
+Villery
+Bouilly (Mairie)
+Troyes-Lombards
+Troyes-Chambre-Commerce
+Auxon-Route-Nationale
+Le Cheminot
+Roncenay
+Moussey
+St-Léger
+Rosières
+Payns Abri Savières
+Payns Mairie
+Payns Église
+Saint-Lyé Régales
+Saint Lyé Gravières
+Saint-Lyé Église
+Saint-Lyé Mantenay
+St-Lyé Maisons Brûlées
+Barberey-Route-de-Méry
+Barberey-Centre-Comm
+Troyes Pont Vert
+Troyes Théâtre Champ.
+Gare de Romilly-sur-Seine
+Maizières-Gde-P. Tabac
+Maizières-la-Gde-P. Égl
+Maizières Clairvaux
+Châtres S. Polyvalente
+Méry-sur-Seine HdV
+Mesgrigny Mairie
+Vallan-St-George Mairie
+Saint-Mesmin Courlanges
+Saint-Mesmin Monument
+Saint-Mesmin Gare SNCF
+Fontaine L. Grés Mairie
+Savières Rue St-Gilles
+Savière Impasse St-Phal
+Savières Arbre Liberté
+Gare de Nogent-sur-Seine
+Nogent-sur-Seine-Théât.
+Nogent-S/S De Gaulle
+Marnay-sur-Seine
+Pont-sur-Seine S.Martin
+Pont-S/S Fleming
+Crancey RN
+St-Hilaire-sous-Romilly
+Romilly-S/S Hôpital
+Romilly-S/S SNCF
+Gare de Hirson
+Gare de Charleville-Mézières
+Gare de Fismes
+Gare de Magneux-Courlandon
+Gare de Breuil-Romain
+Gare de Jonchery-sur-Vesle
+Gare de Muizon (PN32)
+Gare de Reims
+Gare de Aillevillers
+St-Loup-sur-Semouse
+Gare de Luxeuil-les-Bains
+Gare de Lure
+Gare de Ronchamp
+Gare de Champagney
+Gare de Andelot
+Gare de Champagnole
+Gare de La Chaux-des-Crotenay
+Gare de St-Laurent-en-Grandvaux
+Gare de Morbier
+Gare de Morez
+Gare de Saint-Claude
+Gare de La Chaumusse-Fort-du-Pl
+Gare de Dole-Ville
+Gare de Mouchard
+Gare de Champagnole-PE-Victor
+Gare de Arc-et-Senans
+Gare de Montbarrey
+Gare de Arbois (Jura)
+Buvilly-Halte-Routiere.
+Gare de Poligny
+Gare de St-Lothain
+Passenans
+Domblans-Halte-Routier.
+Voiteur-Halte-Routiere.
+Montain-Lavigny
+Gare de Lons-le-Saunier
+Gare de Liesle
+Gare de Byans
+Dompierre-Halte-Rout.
+Bouverans-Halte-Routier
+Gare de La Rivière
+Les Granges-Narboz
+Gare de Ste-Colombe
+Bonnevaux
+Vaux-et-Chantegrue
+Les Granges-Ste-Marie
+Malbuisson
+Gare de Labergement-Ste-Marie
+Les Longevilles-Rochej.
+St-Antoine
+Métabief
+Les Hôpitaux-Neufs
+Jougne
+Les-Tavins
+Gare de Alès
+Gare de Nîmes
+Gare de Langogne
+Gare de Luc (Lozère)
+Gare de La Bastide-St-Laurent
+Gare de Mende
+Gare de Bagnols-Chadenet
+Gare de Allenc
+Gare de Belvezet
+Gare de Chasserades
+Marvejols Place Chayla
+Gare de Marvejols
+Gare de Banassac-la-Canourgue
+Gare de Sévérac-le-Château
+Gare de Millau
+Gare de Aumont-Aubrac
+Costaros
+Pradelles
+L'Habitarelle
+Chirac-Ville
+Le-Monastier-Ville
+Les-Salelles-RN88
+Gare de Chanac
+Le-Bruel-RN88
+Gare de Barjac
+Balsieges-Arrêt-RN88
+Gare de Le Monastier
+Gare de Carcassonne
+Pomas-Lavoir
+Gare de Limoux-Flassian
+Gare de Limoux
+Alet-les-Bains
+Couiza-Ste-Anne
+Couiza-Montazels
+Esperaza
+Campagne-sur-Aude-Pont
+Quillan
+Gare de Bédarieux
+Gare de Magalas
+Gare de Béziers
+Gouzon-Champ-de-Foire
+Gare de Parsac-Gouzon
+Ajain
+Gare de Guéret
+Gare de Egletons
+Gare de Tulle
+Ussel-Place-Henri-Queui
+St-Angel
+Gare de Meymac
+Meymac-Bourg
+Maussac Pl de la Poste
+Maussac-le-Poteau
+Egletons-ville
+Rosiers-d'Egletons
+Gare de Montaignac-St-Hippolyte
+Eyrein
+Gare de Corrèze
+Gare de Cornil
+Gare de Aubazine-St-Hilaire
+Gare de Brive-la-Gaillarde
+Mirecourt
+Mirecourt (Lycée Agric)
+Mattaincourt-la-Poste
+Hymont-Mairie
+Gare de Vittel
+Gare de Contrexéville
+Gare de Nancy-Ville
+Ceintrey Eglise
+Gare de Pont-St-Vincent
+Ceintrey-Grp-Scolaire
+Vézelise Beauregard
+Tantonville-Ligneville
+Praye-sous-Vaudemont PN
+Diarville-Place-Midon
+Haréville-ss-Montf. Cte
+Martigny-les-Bains
+Lamarche-Centre-Arrêt
+Lamarche (Vosges)
+Rozières-sur-Mouzon
+Damblain Eglise
+Vézelise-J.-Leclerc
+Sion Saxon Basilique
+Praye-sous-Vaudémont
+Rémoncourt Pl. Fêtes
+Martigny-les-B-Thiebaut
+Cocheren (Village)
+Farébersviller (Moulin)
+Farébersviller (Cité)
+Théding
+Ebring Croisement
+Diebling-Forestière
+Diebling-Centre.
+Metzing
+Gare de Hundling
+Ippling
+Welferding Rue D France
+Sarreguemines (Poste)
+Welferding Cimetière-
+Farschviller (Centre)
+Gare de Charmes (Vosges)
+Igney (Centre)
+Gare de Igney-Avricourt
+Avricourt (Café St Nic)
+Avricourt (Rue de Lorr)
+Nouvel-Avricourt
+Réchicourt-le-Château
+Réchicourt-le-Chateau c
+Gondrexange D. Ketzing
+Gondrexange (Centre)
+Hertzing
+Héming-Mairie
+Bébing
+Sarrebourg (Verreries)
+Gare de Sarrebourg
+Sarrebourg-LP-Messmer
+Gare de Longuyon
+Longuyon (Pont-2-Eaux)
+Longuyon (La Machine)
+Viviers-sur-Chiers
+La Roche-sous-Montigny
+Montigny-sur-Chiers
+Cons-la-Grandville
+Cons-la-Grandville (Mo)
+Ugny-Meurthe-et-Moselle
+Cons-la-Grandville Lot.
+Lexy
+Lexy (Rue du Square)
+Lexy (Providence-Usine)
+Rehon-Poste
+Rehon
+Longwy-Route-de-Metz
+Longwy-Espace-Bus
+Gare de Longwy
+Gare de Montmédy
+Montmédy (Centre)
+Ire-le-Sec
+Marville Pl de l'Eglise
+Jean-les-Longuyon (St)
+Villers-le-Rond
+Vezin-Carrefour
+Charency-Carrefour
+Vilette-Centre
+Flabeuville (Carrefour)
+Colmey-Flabeuville
+Epiez-sur-Chiers
+Longuyon (Collège)
+Berthelming-Mairie
+Berthelming-Principale
+Bettborn-Grand-Rue
+Oberstinzel-Rue-Princip
+Sarraltroff R. la Forêt
+Sarraltroff (Mairie)
+Sarraltroff-Gare-SNCF
+Sarrebourg-Abri-Phalsbo
+Fénétrange (Gendarm.)
+Romelfing-Eglise
+Gosselming-Mairie
+Gosselming (Poste)
+Dolving-Rue-Sarrebourg
+Sarrebourg-Mairie
+Loudrefing
+Mittersheim (L'Escale)
+Mittersheim
+Fénétrange Carrefour Et
+Fenetrange-Mairie
+Romelfing-Rue-Europe
+Sarrebourg (Place Math)
+Gare de Morhange
+Morhange (Pl. Républiq)
+Morhange Jeanne d'Arc
+Racrange
+Bermering
+Bénestroff (Centre)
+Vahl-lès-Bénestroff
+Nébing
+Marimont-lès-Bénestroff
+Bassing
+Domnon-les-Dieuze
+Cutting
+Gare de Berthelming
+Sarrebourg-Méphisto
+St-Jean-de-Bassel-Eglis
+Sarraltroff-Fénétrange
+Sarrebourg-Hôpital
+Remilly-Place-du-11-Nov
+Aubecourt
+Han-sur-Nied
+Vatimont-Mairie
+Baudrecourt
+Lucy
+Chenois
+Lesse
+Holacourt
+Arraincourt
+Brulange
+Destry
+Baronville
+Allamps-Esat
+Barisey-la-Côte
+Barisey-la-Côte Mairie
+Bulligny-Centre
+Blénod-lès-Toul-Les-Nau
+Toul-Gare-Routière
+Gare de Toul
+Neufchateau-Lp
+Gare de Neufchâteau
+Neufchâteau Hôpital
+Soulosse-Route-National
+Martigny-les-Ger. Ctre
+Autreville
+Gare de Liverdun
+Gare de Thionville
+Yutz-St-Vitus
+Yutz
+Kuntzig (Place liberté)
+Kuntzig (Bibiche)
+Distroff (Eglise)
+Metzervisse (Eglise)
+Metzervisse (Centre)
+Metzeresche
+Kédange
+Kédange (Eglise)
+Hombourg (Tilleuls)
+Hombourg (Chapelle)
+Budange
+Aboncourt
+Ebersviller (Centre)
+Hestroff
+Anzeling
+Anzeling (Carrefour)
+Freistroff
+Remelfang
+Vaudreching
+Bouzonville
+Bouzonville (Alzing)
+Alzing
+Brettnach
+Téterchen
+Hargarten-aux-Mines
+Hargarten-Falck
+Falck (Rue principale)
+Merten-République
+Merten
+Creutzwald G.R.
+Bruyères (Vosges)
+Lépanges/Vologne Poste
+Lépanges
+Docelles-Cheniménil
+Gare de Arches
+Gare de Epinal
+Bruyères Chanzy Gare
+Corcieux Le Conti
+La Houssière Vanémont Centre
+Biffontaine Mairie
+Laveline-d-Bruy. Mairie
+Saint-Léonard Centre
+Basse-Ham Stade
+Koenigsmacker-Centre
+KÅ“nigsmacker Ecole
+Sierck-Pl-Morbach
+Apach-Eglise
+Perl Gare DB
+Herbitzheim Mairie
+Herbitzheim MSP
+Keskastel R. Libération
+Keskastel
+Sarre-Union
+Herbitzheim R. Hambach
+Remelfing-Centre
+Sarreinsming-Pont
+Zetting-Salle-des-Fêtes
+Wittring-Pont
+Gare de Kalhausen
+Sarralbe Centre
+Sarralbe
+Schopperten
+Sarrewerden-Eglise
+Sarrewerden Lotissement
+Bischtroff-Mairie
+Wolfskirchen-Moulin
+Diedendorf-Rond-Point
+Niederstinzel-Princi
+Fénétrange-Val-Fleuri
+Gare de Ars-sur-Moselle
+Gare de Ancy-sur-Moselle
+Gare de Novéant
+Gare de Pagny-sur-Moselle
+Gare de Vandières
+Gare de Pont-à-Mousson
+Gare de Champigneulles
+Gare de Frouard
+Gare de Pompey
+Gare de Marbache
+Gare de Belleville
+Gare de Dieulouard
+Gare de Bar-le-Duc
+Gare de Revigny
+Gare de Châtel-Nomexy
+Gare de Thaon
+Gare de Onville
+Gare de Conflans-Jarny
+Gare de Gramat
+L'Hôpital-Village
+Thémines
+Rudelle-Mairie
+Bourg (le)
+Assier-Ville
+Gare de Assier
+Livernon-Gendarmerie
+Cambes-Village
+Ceint-d'Eau-Village
+Figeac-Lycée-Champollio
+Gare de Toulouse-Matabiau
+Montastruc-Conseill-N88
+Gare de St-Sulpice (Tarn)
+Gare de Lavaur
+Lavaur-Centre
+St-Paul-Cap-Joux-Centre
+Gare de Vielmur-sur-Agout
+Gare de Castres
+Labruguière-Abri-Bus
+Gare de Mazamet
+Gare de Longages-Noé
+Capens-la-Girouette
+Capens
+St-Sulpice-sur-Lèze
+Gare de Montréjeau-Gourdan-Pol.
+Gourdan-Polignan-Lycée
+Seilhan-Le-Bazert
+Labroq.-St-Bert.-de-Com
+Loures-Barousse
+Loures-Barbazan
+Luscan-Pont
+Bertren-Nord
+Bertren-Abri
+Bertren-Sud
+Galié
+Bagiry
+Siradan
+Saléchan-Siradan
+Salechan-Emb
+Estenos
+Chaum-Pont
+Le-Rouziet-ParcAventure
+Marignac-St-Béat
+Cierp
+Gaud
+Muna-Burgalays
+Anos-31
+PONT DE GURAN
+Lège
+Cazaux-Layrisse
+Cier-de-Luchon
+Pratviel-la-Ferme
+Gouaux-de-Luchon
+Antignac (Hte-Garonne)
+Moustajon
+Luchon
+Luchon-Richelieu
+Gare de Muret
+Gare de St-Gaudens
+Gare de Tarbes
+Gare de Lourdes
+Gare de Pau
+Gare de Agen
+Gare de Valence-d'Agen
+Gare de Moissac
+Gare de Castelsarrasin
+Gare de Ax-les-Thermes
+Mérens-les-Vals-Village
+Gare de Andorre-L'Hospitalet
+Gare de Porte-Puymorens
+Latour de Carol
+Gare de Foix
+Tarascon-Ariège-Mitter.
+Gare de Tarascon-sur-Ariège
+Ussat-les-Bains-Centre
+Les-cabannes-09-Centre
+Vèbre-La-Remise
+Gare de Luzenac-Garanou
+Gare de Pamiers
+Pamiers-Centre
+Varilhes-Centre
+Gare de Varilhes
+Gare de St-Jean-de-Verges
+Montgaillard (Ariège)
+St-Paul-St-Antoine
+Mercus-Garrabet-Centre
+Gare de Venerque-le-Vernet
+Gare de Auterive
+Cintegabelle-Rond-Point
+Gare de Saverdun
+Vernet-Ariège-Abri-Bus
+Gare de Vernet-d'Ariège
+Gare de Cintegabelle
+Gare de Pins Justaret
+Gare de Portet-St-Simon
+Gare de Souillac
+Souillac-Renaissance
+Le Pigeon
+Le Baladou
+Martel
+Martel-M.-Retraite
+Gare de Albi-Ville
+Gare de Gaillac
+Gare de Lisle-sur-Tarn
+Gare de Lille Flandres
+Quesnoy sur Deule
+Ste Marguerite
+Comines (France)
+Marquette
+Wambrechies
+Gare de Boulogne Ville
+Gare de Etaples Le Touquet
+Gare de Rang du Fl. Verton Ber.
+Gare de Abbeville
+Gare de Rue
+Gare de Noyelles-sur-Mer
+Gare de Lens
+Gare de Billy Montigny
+Gare de Hénin Beaumont
+Gare de Dourges
+Gare de Libercourt
+Gare de Seclin
+Gare de Aulnoye Aymeries
+Gare de Avesnes
+Gare de Sains du Nord
+Gare de Fourmies
+Gare de Anor
+Gare de Hirson-Ecoles
+Gare de Lesquin
+Gare de Fretin (Nord)
+Gare de Templeuve
+Gare de Orchies
+Gare de Landas
+Gare de Rosult
+Gare de St-Amand-les-Eaux
+Gare de Valenciennes
+Gare de Dompierre (Nord)
+Gare de Arras
+Gare de Roeux (Pas de Calais)
+Gare de Biache St Vaast
+Gare de Vitry en Artois
+Gare de Brebières Sud
+Gare de Corbehem
+Gare de Douai
+Gare de Pont de la Deule
+Gare de Leforest
+Gare de Ostricourt
+Gare de Phalempin
+Gare de Wattignies Templemars
+Gare de Ronchin
+Gare de Armentières
+Gare de Bailleul (Nord)
+Gare de Hazebrouck
+Gare de Cassel
+Gare de Arnèke
+Gare de Esquelbecq
+Gare de Bergues
+Gare de Dunkerque
+Gare de Pérenchies
+Gare de Nieppe
+Gare de Steenwerck
+Gare de Strazeele
+Gare de St Quentin
+Gare de Busigny
+Gare de Caudry
+Gare de Cambrai Ville
+Gare de Bohain
+Gare de Fresnoy-le-Grand
+Gare de Calais Fréthun
+Gare de Calais Ville
+Gare de Marquise Rinxent
+Gare de Boulogne Tintelleries
+Gare de Bretteville-Norrey
+Gare de Audrieu
+Gare de Le Molay-Littry
+Gare de St-Lô
+Gare de Coutances
+Gare de Coutances
+Gare de Granville
+Gare de Folligny
+Gare de Avranches
+Gare de Pontorson-Mt-St-Michel
+Gare de St-Lô
+Gare de Rennes
+Rennes Beaulieu Tourne.
+Gare de Avranches
+Gare de Pontorson-Mt-St-Michel
+Gare de Dol
+Gare de Pontchaillou
+Gare de Rennes
+La Ferté-Macé
+La Ferté-Macé Pl. Neust
+Bagnoles-de-l'Orne O.T.
+Bagnoles- Orne Egl.Mad.
+Ecouche-Centre
+Fromentel-Embt.
+Gare de Briouze
+Bellou-en-Houlme (Ctre)
+Messei-Centre
+Gare de Flers
+Lonlay-le-Tesson
+Vire-Centre
+Gare de Vire
+St-Sever (Centre)
+Villedieu (Centre)
+St-Planchers
+Gare de L'Aigle
+Aube-Centre RN 26
+Gare de Ste-Gauburge
+Le Merlerault-Centre
+Nonant-Centre
+Gare de Verneuil-sur-Avre
+Gare de Dreux
+Gare de Lisieux
+Gare de Le Grand-Jardin
+Gare de Pont-l'Evêque
+Gare de Trouville-Deauville
+Gare de Le Grand-Jardin
+Blonville Centre
+Villiers Centre
+Houlgate Centre
+Gare de Dives-Cabourg
+Gare de Blonville-Bénerville
+Gare de Villers-sur-Mer
+Gare de Houlgate
+Gare de Dives-sur-Mer-Port-Guil
+Gare de Dives-Cabourg
+Gare de Serquigny
+Gare de Brionne (Eure)
+Gare de Bourgthéroulde-T.h.
+Gare de Elbeuf-St-Aubin
+Gare de La Bonneville-sur-Iton
+Gare de Conches
+Gare de Romilly-la-Puthenaye
+Gare de Beaumont-le-Roger
+Gare de Bréval
+Gare de Bueil
+Gare de Bréval
+Gare de Bueil
+Gare de Evreux - Normandie
+Gare de Serquigny
+Gare de Bréauté-Beuzeville
+Goderville
+Gare de Fécamp
+Rouen-Gare-Routière
+Rouen Saint-Sever
+Stade-Diochon
+Zénith Parc Expo
+Lycée-Fernand-Léger
+La-Maison-Brulée-D-675
+St-Ouen-Thoub. Chouque
+St-Ouen-Thouberv. D675
+La-Trinité-Thouberville
+Bosgouet-D-675
+Bourg-Achard Champ de F
+Bouquetot-Village
+Routot-Place-de-mairie
+Rougemontie-RD144
+La-Chapelle-Brestot
+Cauverville-en-Roumois
+Corneville/Risle-D-675
+Pont-Audemer-Les-Baquet
+Pont-Audemer-Gare-SNCF
+Gare de Nantes
+Ste-Pazanne-Rue-Vigneau
+Gare de Machecoul
+Gare de Challans
+St-Hilaire-Riez (Cent.)
+Gare de St-Hilaire-de-Riez SNCF
+Gare de St-Gilles-Croix-de-Vie
+Nantes-Pirmil
+Gare de Clisson
+Gare de Boussay-la-Bruffière
+Gare de Torfou-Tiffauges
+Cholet-les-Halles
+Gare de Cholet
+Gare de Albert
+Gare de Corbie
+Gare de Longueau
+Gare de Amiens
+Gare de Creil
+Gare de Montataire
+Gare de Cires-lès-Mello
+Gare de Balagny-St-Epin
+Gare de Mouy-Bury
+Gare de Hermes-Berthecourt
+Gare de Beauvais-Gare-SNCF
+Laon-Gare-Routière-Poma
+Gare de Barenton-Bugny
+Gare de Verneuil-sur-Serre
+Gare de Dercy-Froidmont
+Gare de Voyenne
+Gare de Marle-sur-Serre
+Gare de Vervins
+Gare de La Bouteille
+Gare de Origny-en-Thiérache
+Lugny
+Barenton-sur-Serre
+BarentonÂ Cel
+Gare de Compiègne
+Gare de Longueil-Annel
+Gare de Thourotte
+Gare de Ribécourt
+Gare de Noyon
+Gare de Chauny
+Gare de Tergnier
+Gare de Abancourt
+Aumale
+Blangy-sur-Bresle
+Longroy-Gamaches
+Eu
+Le Tréport-Mers-Les-B
+Gare de Chatellerault
+Gare de Nerpuy
+Gare de Naintré-les-Barres
+Gare de La Tricherie
+Gare de Dissay (Vienne)
+Gare de Jaunay-Clan
+Gare de Futuroscope
+Gare de Chasseneuil (Vienne)
+Gare de Poitiers
+Gare de Poitiers
+Gare de Jaunay-Clan
+Gare de La Tricherie
+Gare de Naintré-les-Barres
+Gare de Chatellerault
+Gare de Niort
+Gare de Prin-Deyrançon
+Gare de Mauzé
+Gare de Lusignan
+Gare de Rouillé
+Gare de Pamproux
+Gare de La Mothe-St-Héray
+Gare de St-Maixent (Deux-Sèvr.)
+Gare de La Crèche
+Gare de Niort
+Gare de Prin-Deyrançon
+Gare de Mauzé
+Gare de Surgères
+Gare de Aigrefeuille-le-Thou
+Gare de La-Jarrie
+Gare de La Rochelle-Ville
+Gare de Fors
+Gare de Marigny (Deux-Sèvres)
+Gare de Beauvoir-sur-Niort
+Gare de Prissé-la-Charrière
+Gare de St-Jean-d'Angély
+Gare de Saintes
+Gare de Saujon
+Gare de Royan
+Gare de Fors
+Gare de Marigny (Deux-Sèvres)
+Gare de Beauvoir-sur-Niort
+Gare de Prissé-la-Charrière
+Gare de Villeneuve-la-Comtesse
+Gare de Loulay
+Gare de St-Jean-d'Angély
+Gare de Saintes
+Gare de Saujon
+Gare de Royan
+Gare de St-Hilaire-Brizambourg
+Gare de Saumur
+Gare de Montreuil-Bellay
+Brion-près-Thouet
+Gare de Thouars
+Ste Gemme
+Noirterre
+Gare de Bressuire
+Gare de Cerizay
+St-Mesmin-le-Vieux
+Pouzauges (centre)
+Gare de Chantonnay
+Gare de La Roche-sur-Yon
+Gare de Bourgoin-Jallieu
+Gare de La Tour-du-Pin
+Gare de Chambéry-Chal.-les-Eaux
+Gare de St-André-le-Gaz
+Gare de Les Abrets-Fitilieu
+Les-Abrets-Rue-Italie
+Gare de Pont-de-Beauvoisin
+Domessin-le-Bonnard
+Gare de St-Béron-la-Bridoire
+La Bridoire
+La-Bridoire-Abris-Bus
+Gare de Lépin-le-Lac-la-Bauche
+Aiguebelette-Centre
+Gare de Aix-les-Bains-le-Revard
+Gare de Albens
+Gare de Rumilly
+Grésy-S/Aix-Ondea
+Gare de Viviers-du-Lac
+Grenoble-Gare-Routière
+Gare de St-Marcellin
+Gare de Valence-TGV
+Valence-Gare-Routière
+Gare de Lancey
+Gare de Brignoud
+Gare de Goncelin
+Gare de Pontcharra-sur-Bréda
+Gare de Montmélian
+Gare de Grenoble U.-Gières
+Gare de La Verpillière
+Gare de Voiron
+Gare de Rives
+Gare de Le Grand-Lemps
+Gare de Chabons
+Gare de Virieu-sur-Bourbre
+Gare de L'Isle-d'Abeau
+Gare de St-Quentin-Fallavier
+Gare de Vénissieux
+Lyon-Perrache-Gare-Rout
+Civrieux-d'Azergues D 385
+Dommartin La Chicotière
+Gare de Dardilly-Le-Jubin
+Gare de Dardilly-Les-Mouilles
+Ecully TCL Vaudoin
+Gare de Lyon-Gorge-de-Loup
+Lyon-St-Paul-Quai-Bondy
+Roanne-Gare-Routière
+Gare de Le Coteau
+Gare de Régny
+Gare de St-Victor-Thizy
+Gare de Amplepuis
+Gare de Tarare
+Gare de Pontcharra-St-Forgeux
+Gare de St-Romain-de-Popey
+Gare de L'Arbresle
+Bois-d'Oingt-Centre
+Le Breuil (Rhône)
+Grandris-Centre
+Gare de Chamelet
+Gare de Chauffailles
+Gare de St-Romain-le-Puy
+Gare de Sury-le-Comtal
+Gare de Andrézieux
+Gare de St-Etienne-la-Terrasse
+Gare de Crest
+Gare de Saillans
+Gare de Die
+Gare de Luc-en-Diois
+Gare de Veynes-Dévoluy
+Grenoble-Victor-Hugo
+Grenoble-Eugène-Chavant
+St-Martin-d'Hères
+Gare de St-Julien-en-Genevois
+Vienne-Gare-Routière
+Gare de Chamonix-Mont-Blanc
+Gare de Aiguebelle
+Gare de St-Avre-la-Chambre
+Gare de St-Jean-de-Maurienne-A.
+Gare de St-Michel-Valloire
+Gare de Modane
+Romans-Gare-Routière
+Gare de Tain
+Tournon-Centre
+Annonay-Gare-Route
+Gare de Albertville
+Ugine-Place-Val-d'Arly
+Flumet-Office-Tourisme
+Praz-sur-Arly-O.T.
+Megève-Autogare
+Montélimar-G-Routière
+Le-Teil-Sablons
+Alba-Ruines-Romaines
+St-Jean-Centenier-Ctr
+Villeneuve-de-Berg-Cent
+Gare de Lavilledieu
+Aubenas-Gare-Routière
+Aubenas-Pl.-de-la-Paix
+Charmes-sur-Rhône-centr
+La Voulte-Mairie
+Le Pouzin Pl Maréchal L
+St-Julien-en-St-Alban-C
+Flaviac-Place-René-Cass
+Coux-centre
+Privas-Cours-du-Palais
+Lavilledieu-Centre
+Grenoble-Champollion
+Gare de Moûtiers-Salins-Brides
+Gare de Bourg-St-Maurice
+Gare de Aime-la-Plagne
+Le-Bourget-du-Lac-STAC
+Chamberry-Jacob
+Bourg-en-Bresse Gare R
+Gare de Pont-d'Ain
+Gare de Ambérieu-en-Bugey
+Gare de St-Rambert-en-Bugey
+Gare de Tenay-Hauteville
+Gare de Virieu-le-Grand-Belley
+Gare de Culoz
+Gare de Chindrieux
+Gare de Vions-Chanaz
+Gare de Brion-Montréal-la-Cluse
+Bellignat Lycée
+Gare de Oyonnax
+Molinges
+Morez Lycée
+La Bathie
+Cévins-échangeur
+St-Paul-College
+Gare de Notre-Dame-de-Briançon
+Petit-Coeur-la-Léchère
+Aigueblanche-Centre
+Moutiers-Lycée
+Gare de St-Pierre-d'Albigny
+Gare de Grésy-sur-Isère
+Gare de Frontenex
+Gare de Landry
+Gare de Mâcon-Ville
+Gare de Belleville-sur-Saône
+Sarre-Union R des Roses
+Domfessel Abri R. prin.
+Lorentzen R. principale
+Gare de Corseul-Languenan
+Gare de Plancoet
+Gare de Landébia
+Gare de Lamballe
+Gare de St-Brieuc
+Gare de Franois
+Gare de Dannemarie-Velesmes
+Gare de St-Vit
+Gare de Auxonne
+Gare de Villers-les-Pots
+Gare de Neuilly-lès-Dijon
+Gare de Dijon-Ville
+Gare de Servoz
+Gare de Les Houches
+Gare de Les Moussoux
+Gare de Les Pèlerins
+Gare de Les Bossons
+Gare de Taconnaz
+Gare de Bellegarde-s-V. Gare
+Gare de Valleiry
+Miribel-RD1084-Élysée
+St-Maurice Beyn Rd 1084
+Beynost-RD1084-Gare
+Gare de Montluel
+Gare de La Valbonne
+Gare de Meximieux-Pérouges
+Gare de St-Paul-de-Varax
+Gare de Villars-les-Dombes
+Gare de St-André-de-Corcy
+Gare de Pont-de-Veyle
+St-Jean-sur-Veyle
+Gare de Vonnas
+Gare de Mézériat
+Polliat-Mairie
+Bourg-en-Bresse-Charité
+Gare de Mâcon-Loché-TGV
+Gare de Clelles-Mens
+Lus-La-Croix-Haute-1075
+Gare de Aspres-sur-Buech
+Gare de Gap
+Pont-Claix-TAG-Marcelli
+Gare de Jarrie-Vizille
+Gare de St-Georges-de-Commiers
+Gare de Vif
+Monestier-Centre
+Gare de Monestier-de-Clermont
+Clelles-Mairie
+Gare de Lus-la-Croix-Haute
+Gare de Sain-Bel
+Fleurieux-RN7
+Gare de Lentilly
+Gare de Lentilly-Charpenay
+La Tour-de-Salvagny Ctr
+Tour-de-Salvagny-Hyppo
+Gare de Casino-Lacroix-Laval
+Gare de Charbonnières-les-Bains
+Gare de Le Méridien
+Tassin-le-Baraillon
+Lyon-St-Paul-la-Feuilée
+Feyzin-TCL-Gare
+Gare de Sérézin
+Gare de Chasse-sur-Rhône
+Gare de Villefranche-sur-Saône
+Anse-(Monument)
+Gare de Quincieux
+Gare de St-Germain-au-Mont-d'Or
+Albigny-Neuville-Arret
+Couzon-Au-Mont-D'or-Arr
+Collonges-F.-Tcl-Gar
+Lyon-Vaise-Gare-Routièr
+Bourg-En-Bresse-Archive
+La-Vavrette-Tossiat
+St-Martin-Du-Mont-Le-Fa
+Ambronay-Priay-Rd-1075
+Aiton-Salle-Polyvalente
+Argentine-Gemelly
+Argentine
+Gare de Epierre-St-Léger
+Les Chavannes-St-Rémy
+La-Chambre
+Saint-Étienne-de-Cuines
+Pontamafrey
+Gare de Chamousset
+Argentine-La-Combe
+Gare de St-Priest
+St-Pierre-de-Chandieu-R
+Gare de Veauche St Galmier
+Gare de Montrond-les-Bains
+Gare de Feurs
+Ternay-Chemin-de-gare
+Ternay-Centre
+Ternay-Boucherrates
+Communay-les-Brosses
+Communay-les-Bonnières
+Communay-la-Guicharde
+Communay-Stade
+Ternay-Croix-du-Morze
+Ternay-Chassagne-GC
+Ternay-Barbières
+Gare de Joué-lès-Tours
+Gare de Ballan
+Azay-le-Rideau(Mairie)
+Gare de Azay-le-Rideau
+St-Benoit-La-Foret-Hopi
+Gare de Chinon
+Chinon-LEP-Cugnot
+Chinon-Lycée-Rabelais
+Gare de St-Pierre-des-Corps
+St Christophe / Nais C.
+Gare de St-Paterne
+Gare de Neuillé-Pont-Pierre
+Neuille (Gendarmerie)
+Gare de St-Antoine-du-Rocher
+Gare de Brou
+Gare de Arrou
+Arrou-Place-De-L'eglise
+Courtalain-Centre
+St-Pellerin-Mairie
+Gare de Courtalain-St-Pellerin
+Droué (Centre)
+Gare de Chartres
+Fontenay-Pt-Tranchefêtu
+Gare de La Taye
+Gare de Bailleau-le-Pin
+Gare de Illiers-Combray
+Brou-Centre
+Chartres-Gare-Routière
+Gare de Vendôme
+Gare de Vendôme-Villiers-s-Loir
+Epuisay-Eglise
+Savigny/Braye (Centre)
+Sargé/Braye (Centre)
+Cormenon-Centre
+Mondoubleau-Station-Tot
+Mondoubleau-Rue-Leroy
+Gien-Hôpital
+Gien Puy de Dôme
+Gien-Rte-De-Bourges
+Coullons
+Argent-sur-Sauldre
+Aubigny-sur-Nere-Mail
+Gien Rue Thiers
+Montargis-OT
+Gare de Montargis
+Gare de Nogent-sur-Vernisson
+Cosne-sur-Loire-Sud
+Bannay-Hautes-De-Bussy
+Bannay-Bourg
+St-Satur-Place-du-Marc.
+St-Satur-Fontenay
+Sancerre-Hôtel-du-Remp.
+Sancerre-Porte-Cesar
+Bourges-Gare-Routière
+Bruere-Allichamp-Mairie
+
+Bourges-Place-Nation
+Bourges-Aéroport
+Subdray-Lycée-Agricole
+St-Florent-sur-Cher-M.
+Civray-Grand-Entrevin
+Charost-Pont
+Charost-café-du-Centre
+Avail
+Avail-Halte
+Issoudun-Jardin
+Issoudun-Place-de-la-G.
+Gare de Neuvy-Pailloux
+Neuvy-Pailloux-4-Routes
+Montierchaume-Crevant
+Montierchaume-Couturier
+Montierchaume-Rosiers
+Deols
+Châteauroux Gare Rout.
+Mereau
+Chéry-Centre
+Lury-sur-Arnon
+Gare de Reuilly (Indre)
+Diou (Indre)
+Gare de Ste-Lizaigne
+Issoudun-CHU
+Gare de Issoudun
+St-Gaultier-Gendarmerie
+Le-Blanc-Pl-du-Bateau
+St-Savin
+Chauvigny
+Poitiers-Gare-Routière
+Gare de Lamotte-Beuvron
+Chaumont-sur-Tharonne
+Romorantin-Lycée-de-F
+Romorantin-BA-G.R.
+Gare de Nouan-le-Fuzelier
+Gare de Argenton-sur-Creuse
+Châteauroux-Ly-B-Pascal
+Châteauroux-Charmilles
+St-Marcel-Prieure
+Châteauroux-Médiathèque
+Châteauroux-P-M-Curie
+Châteauroux-Lycée-Agric
+Gare de Eguzon
+Argenton-sur-Creuse-LEP
+Gare de Selles-sur-Cher
+Gare de St-Aignan-Noyers
+St-Aignan-Quai-Delorme
+St-Aignan-Pl-Wilson
+St-Aignan-Lep
+Noyers-S-Cher-Pl-Guerri
+Gare de Thesee
+Gare de Cormery
+Gare de Courcay-Tauxigny
+Courcay-Eglise
+Reignac-Bourg-Du-Fau
+Reignac-Jonquilles
+Azay-sur-Indre-Le Parad
+Azay-Rivieres
+Chambourg-Chopin
+Loches-St-Jacques
+Gare de Loches
+Gare de Esvres
+Esvres-Vauguinier
+Truyes-Chapelle
+Cormery-Pl-du-Croissant
+Courcay-Rouvre
+Gare de La Douzillère
+Gare de Montbazon
+Gare de Veigné
+Loches-LEP
+TOURS LYCEE GRANDMONT
+Chambray-CHR-Trousseau
+Chambray-Lycée-Agricole
+Esvres-Chene-Pendu
+Esvres-St-Malo
+Esvres-Les-Recais
+Esvres-Champgault
+Chambray-Trousseau
+Tauxigny-Node-Park
+Gare de Reignac
+Truyes-St-Blaise
+Truyes-Pl-Du-Souvenir
+Reignac-Café-Brulé
+Loches-Lycee-St-Denis
+Veigné-la-Croix
+Veigné-Bourg
+Buzançais
+Villedieu-8-mai-1945
+Surins-Carref-RN143
+Chatillon-Mail
+Chatillon-Hôtel
+Clion-sur-Indre
+Le Tranger
+Palluau-Mairie
+Palluau-Onzay
+St-Genou-Ecole
+St-Genou-ZI
+Mehun-sur-Indre
+Niherne Les Roches
+Niherne-Centre
+Loches-Agnès-Sorel
+Perrusson
+St-Jean-St-Germain-Hote
+Verneuil-Laiterie
+Bridore-St-Martin
+Bridoré-Carrefour-943
+Flere-La-Rivière-Mairie
+St-Genou-Brisepaille
+Buzancais-Sapin-Vert
+St-Lactensin-Tesseau
+Villedieu-Le-Pouillou
+Villedieu-Chambon
+Villedieu-Golf
+Châteauroux-Préfecture
+Châteauroux-Crx-Perrine
+Saint-Genou
+Châteauroux-L-Giraudoux
+Romorantin-Villefranche
+Romorantin-Plaisance
+Villefranche-Aubrier
+Villefranche / Cher G.R
+Gare de Villefranche-sur-Cher
+Villefranche-La-Croix-F
+Langon (Loir-et-Cher)
+Gare de Mennetou-sur-Cher
+Chatres-Zelie-Fouquet
+Chatres (Loir-et-Cher)
+Thénioux
+Thenioux-Les-Forges
+Mery-sur-Cher
+Vierzon-Hôpital
+Vierzon-Médiathèque
+Gare de Blois-Chambord
+Gare de Chouzy
+Chouzy-Mairie
+Gare de Veuves-Monteaux
+Gare de Limeray
+Gare de Dourdan
+Auneau-Piscine
+Auneau-Texier-Gallas
+Gare de Auneau
+Gare de Voves
+Gare de Bonneval
+Gare de Châteaudun
+Châteaudun-LEP-Paulsen
+Auneau-Résistance
+Gare de Cloyes
+Cloyes-Médiathèque
+Gare de Château-Renault
+Monnaie-Jean-Baptiste-M
+St-Hilaire-La-Gravelle
+Morée-Centre
+Gare de Fréteval-Morée
+Gare de Pézou
+St-Amand-Longpré
+Chateau-Renault-ZI
+Château-Renault-Pl.J.J.
+Château-Renault-La-Tann
+Dompaire-Centre
+Uxegney-Bois-L'-Abbé
+Uxegney-La-Ménère
+Uxegney
+Darnieulles (Stat. Sce)
+Darnieulles-Mairie
+Lamerey
+Dompaire Rte Mirecourt
+Racécourt
+Velotte-et-Tatignécourt
+Mattaincourt
+Mattaincourt De Gaulle
+Mirecourt Hôpital
+Mirecourt Hôtel Le Luth
+Ramecourt
+Dombasle-en-Xaintois
+Ménil-en-Xaint. Mairie
+Chatenois Foyer
+Hymont-Mattaincourt
+Mattaincourt (MVM)
+Bocquegney
+Luneville-LP
+Lunéville (Cité Scolai)
+Gare de Lunéville
+Rehainviller Centre
+Mont-sur-Meurthe (Mont)
+Xermaménil
+Gerbeviller-Foch
+Gerbeviller-Barbe
+Gerbéviller
+Haudonville
+Gerbéviller (Rue Gambet
+Moyen
+Vallois (Centre)
+Magnières (Lotissement)
+Magnières
+St-Pierremont
+Deinvillers-Carrefour
+Roville-aux-Chênes Ctre
+Rambervillers (Lunev.)
+Rambervillers (Boucher)
+Rambervillers
+Rambervillers (11 Nov)
+Blanchifontaine
+Jeanménil
+Autrey
+Frémifontaine
+Brouvelieures (Forges)
+Brouvelieures Hôtel Vil
+Bruyères (Cameroun)
+Gare de Mont-sur-Meurthe
+Roville-aux-Chènes Lyc.
+Gare de Remiremont
+Remiremont-Pont
+Dommartin (Vosges)
+Dommartin (Franould)
+Peccavillers
+St-Amé
+Le Syndicat
+Cremanvillers
+Vagney
+Zainvillers
+Thiéfosse
+Saulxures-sur-Moselotte
+Saulxures/M av. J Ferry
+Saulxures/M (Pl Claude)
+Cornimont (Perception)
+Cornimont
+Cornimont (Hôp. Rural)
+Cornimont (Lansauchamp)
+La-Bresse (Pl Champtel)
+Bresse-Claudel (la)
+Gérardmer Les Bas Rupt
+Gérardmer La Mauselaine
+La Bresse Honeck
+La Bresse Le Lispach
+Remiremont (Cora)
+Vecoux
+Hielle (Rupt)
+Hielle (Lépange)
+Maxonchamp
+Rupt/Moselle Pont Rupt
+Rupt-sur-Moselle
+Rupt/Moselle-La-Roche
+Rupt/Moselle (Saulx)
+Ferdrupt
+Remanvillers
+Ramonchamp
+Le Thillot Rue Verdun
+Le-Thillot-République
+Fresse-Centre
+Fresse (La Hardoye)
+St-Maurice-sur-Moselle
+St-Maurice/M. (Mairie)
+Bussang (Gare SNCF)
+Gare de Audun-le-Roman
+Audun-le-Roman (H. V).
+Audun-le-Roman-JJ.
+Fontoy
+Knutange-Nilvange-Place
+Gare de Hayange
+Woelfling-Sarreguemines
+Gros-Rederching-Rue-Pri
+Rohrbach R. Sarreg.
+Rohrbach R. Alliés
+Petit-Rederching
+Enchenberg (Mairie)
+Lemberg-Mairie
+Lemberg Grand-Rue
+Schwangerbach
+Bitche (Rue de la Paix)
+HOMMARTING-BELLEVUE
+Hommarting-Tilleuls
+Guntzviller-Rue-du-Réht
+Arzviller-rue-du-Plan-I
+Arzviller-Ecole
+St-Louis-57-Eglise
+St-Louis-57-Incliné
+Verdun-la-Tour-du-Champ
+Etain-Centre
+Gare de Etain
+Buzy-Village
+Gare de Maroeuil
+Gare de Frévin Capelle
+Gare de Aubigny en Artois
+Gare de Savy-Berlette
+Gare de Tincques
+Gare de St Pol sur Ternoise
+Gare de Mohon
+Gare de Lumes-Halte
+Gare de Nouvion-sur-Meuse
+Gare de Vrigne-Meuse
+Gare de Donchery
+Gare de Bazancourt
+Gare de Rethel
+Gare de Amagne-Lucquy
+Gare de Poix-Terron
+Gare de Lauterbourg
+Gare de Mothern
+Gare de Munchhausen
+Gare de Seltz
+Gare de Beinheim-Roppenheim
+Gare de Roeschwoog
+Gare de Rountzenheim
+Gare de Sessenheim
+Gare de Drusenheim
+Gare de Herrlisheim (Bas-Rhin)
+Gare de Gambsheim
+Gare de Kilstett
+Gare de La Wantzenau
+Gare de Hoenheim-Tram
+Gare de Bischheim
+Gare de WOERTH RHEIN
+Gare de Maximiliansau Im Rüsten
+Gare de Hagenbach
+Gare de Neuburg (Rhein)
+Gare de Berg (Pfalz)
+Gare de Neustadt (Weinstr) Hbf
+Gare de Landau-Pfalz-Hbf
+Gare de WINDEN PFALZ
+Gare de Wissembourg
+Gare de Golfe-Juan-Vallauris
+Gare de Biot
+Gare de Villeneuve-Loubet-Plage
+Gare de Cros-de-Cagnes
+Gare de Eze
+Gare de Cap-d'Ail
+Gare de Cap-Martin-Roquebrune
+Gare de Menton-Garavan
+Gare de Ventimiglia-Stazione
+Gare de Grasse
+Gare de Mouans Sartoux
+Gare de Ranguin
+Gare de Frayère (la)
+Gare de Le Bosquet
+Gare de Grasse
+Gare de Mouans Sartoux
+Gare de Cannes
+Gare de Boulouris-sur-Mer
+Gare de Le Dramont
+Gare de Agay
+Gare de Anthéor-Cap-Roux
+Gare de Le Trayas
+Gare de Théoule-sur-Mer
+Gare de Diemeringen
+Gare de Tieffenbach-Struth
+Gare de Wingen-sur-Moder
+Gare de Ingwiller
+Gare de Obermodern
+Gare de Mommenheim
+Gare de Sarreguemines
+Gare de Kalhausen
+Gare de Oermingen
+Gare de Krimmeri-Meinau
+Gare de Thionville
+Gare de Basse-Ham
+Gare de Koenigsmacker
+Gare de Malling
+Gare de Sierck-les-Bains
+Gare de Apach (Moselle)
+Gare de Perl
+Gare de Konz-Mitte
+Gare de Trier-Hbf (Trèves)
+Gare de Baroncourt
+Gare de Longwy
+Gare de Rodange
+Gare de Petange
+Gare de Bascharage-Sanem
+Gare de Dippach-Reckange
+Gare de Hollerich
+Gare de Luxembourg
+Gare de Rodange
+Gare de Nancy-Ville
+Gare de Pont-à-Mousson
+Gare de Onville
+Gare de Conflans-Jarny
+Gare de Baroncourt
+Gare de Longuyon
+Gare de Tarascon-sur-Rhône
+Gare de Beaucaire
+Gare de Nîmes Pont-du-Gard
+Gare de Nîmes
+Gare de Vergèze-Codognan
+Gare de Lunel
+Gare de Baillargues
+Gare de Montpellier-Saint-Roch
+Gare de Frontignan
+Gare de Sète
+Gare de Agde
+Gare de Béziers
+Gare de Narbonne
+Gare de Port-la-Nouvelle
+Gare de Leucate-la-Franqui
+Gare de Salses
+Gare de Rivesaltes
+Gare de Perpignan
+Gare de Elne
+Gare de Argelès-sur-Mer
+Gare de Collioure
+Gare de Port-Vendres
+Gare de Banyuls-sur-Mer
+Gare de Cerbère
+Gare de St-Césaire
+Gare de Milhaud
+Gare de Uchaud
+Gare de Gallargues
+Gare de Lunel-Viel
+Gare de Valergues-Lansargues
+Gare de St-Aunès
+Gare de Villeneuve-les-Maguel.
+Gare de Vic-Mireval
+Gare de Marseillan-Plage
+Gare de Vias
+Gare de Coursan
+Gare de Port-Bou
+Gare de Perpignan
+Gare de Elne
+Gare de Argelès-sur-Mer
+Gare de Collioure
+Gare de Port-Vendres
+Gare de Banyuls-sur-Mer
+Gare de Cerbère
+Gare de Toulouse-Matabiau
+Gare de Montaudran
+Gare de Labège-Innopole
+Gare de Escalquens
+Gare de Baziège
+Gare de Villenouvelle
+Gare de Villefranche-Lauragais
+Gare de Avignonet
+Gare de Castelnaudary
+Gare de Bram
+Gare de Carcassonne
+Gare de Lézignan-Corbières
+Gare de Saarbrücken /Sarrebruck
+Gare de Sarreguemines
+Gare de Kehl
+Gare de Kork
+Gare de Legelshurst
+Gare de Appenweier
+Gare de Offenburg
+Gare de Bantzenheim
+Gare de NEUENBURG BADEN
+Gare de Mullheim-Baden-Bf
+Gare de Freiburg-Breisgau
+Gare de Pagny-sur-Moselle
+Gare de Walygator-Parc
+Gare de Hagondange
+Gare de Uckange
+Gare de Hettange-Grande
+Gare de Bettembourg
+Gare de Howald
+Gare de Maizières-lès-Metz
+Gare de Woippy
+Gare de Metz-Nord
+Gare de Luxembourg
+Gare de Bettembourg
+Gare de Hettange-Grande
+Gare de Uckange
+Gare de Hagondange
+Gare de Maizières-lès-Metz
+Gare de Woippy
+Gare de Champigneulles
+Gare de Frouard
+Gare de Pompey
+Gare de Marbache
+Gare de Belleville
+Gare de Dieulouard
+Gare de Vandières
+Gare de Novéant
+Gare de Ancy-sur-Moselle
+Gare de Ars-sur-Moselle
+Gare de Rixheim
+Gare de Habsheim
+Gare de Sierentz
+Gare de Bartenheim
+Gare de St-Louis-la-Chaussée
+Gare de Bâle-St-Jean
+Gare de Erstein
+Gare de Benfeld
+Gare de Rouffach
+Gare de Bollwiller
+Gare de Mulhouse-Dornach
+Gare de Geispolsheim
+Gare de Fegersheim-Lipsheim
+Gare de Merxheim
+Gare de Raedersheim
+Gare de Staffelfelden
+Gare de Herrlisheim-près-Colmar
+Gare de Virieu-le-Grand-Belley
+Gare de Tenay-Hauteville
+Gare de Meximieux-Pérouges
+Gare de Valleiry
+Gare de St-Julien-en-Genevois
+Gare de Pougny-Chancy
+Gare de Russin
+Gare de Satigny
+Gare de Zimeysa
+Gare de Vernier-Meyrin
+Gare de Vernier
+Gare de Genève
+Gare de La Plaine
+Gare de St-Pierre-des-Corps
+Gare de Tours
+Gare de Rountzenheim
+Gare de Sessenheim
+Gare de Drusenheim
+Gare de Kilstett
+Gare de Beinheim-Roppenheim
+Gare de Riedseltz
+Gare de Hoffen
+Gare de Hoelschloch-Surbourg
+Gare de Walbourg
+Gare de St-Gilles-L (Haut-Rhin)
+Ingersheim-Lycée.
+Gare de Colmar-Mésanges
+Gare de Kehl
+Gare de Mullerhof
+Devant-Fouday-RN-420.
+Bourg-Bruche-Eglise.
+Gare de Provenchères-sur-Fave
+Gare de Graffenstaden
+Geispolsheim Cts Gare
+Gare de Limersheim
+Matzenheim Rue Gare/Éch
+Gare de Kogenheim
+Gare de Ebersheim
+Gare de Strasbourg-Roethig
+Gare de Lingolsheim
+Dachstein-R.-Gare.
+Gare de Peltre
+Gare de Courcelles-sur-Nied
+Gare de Sanry-sur-Nied
+Gare de Morhange
+Gare de Bénestroff
+Gare de Berthelming
+Gare de Sarrebourg
+Gare de Reding
+Gare de Lutzelbourg
+Gare de Saverne
+Gare de Dettwiller
+Gare de Hochfelden
+Gare de Brumath
+Gare de Offenburg
+Gare de Pau
+Gare de Artix
+Gare de Orthez
+Gare de Puyoô
+Gare de Peyrehorade
+Gare de Urt
+Gare de Bayonne
+Gare de Puyoô
+Gare de Peyrehorade
+Gare de Urt
+Gare de Bayonne
+Gare de Tarbes
+Gare de Ossun
+Gare de Lourdes
+Gare de St-Pé (Htes-Pyrénées)
+Gare de Montaut-Bétharram
+Gare de Coarraze-Nay
+Gare de Assat
+Gare de Orthez
+Gare de Artix
+Gare de Bordeaux-St-Jean
+Gare de Pessac
+Gare de Alouette-France
+Gare de Gazinet-Cestas
+Gare de Marcheprime
+Gare de Biganos-Facture
+Gare de Ychoux
+Gare de Labouheyre
+Gare de Morcenx
+Gare de Arengosse
+Gare de Ygos
+Gare de St-Martin-d'Oney
+Gare de Mont-de-Marsan
+Gare de Morcenx
+Gare de Ygos
+Gare de Mont-de-Marsan
+Gare de Labouheyre
+Gare de Ychoux
+Gare de Biganos-Facture
+Gare de Bordeaux-St-Jean
+Gare de Mérignac-Arlac
+Gare de Caudéran-Mérignac
+Gare de Bruges
+Gare de Blanquefort
+Gare de Parempuyre
+Gare de Ludon
+Gare de Macau
+Gare de Margaux
+Gare de Moulis-Listrac
+Gare de Pauillac
+Gare de Lesparre
+Gare de Soulac-sur-Mer
+Gare de Le-Verdon
+Gare de Mérignac-Arlac
+Gare de Caudéran-Mérignac
+Gare de Bruges
+Gare de Blanquefort
+Gare de Parempuyre
+Gare de Ludon
+Gare de Macau
+Gare de Margaux
+Gare de Moulis-Listrac
+Gare de Pauillac
+Gare de Lesparre
+Gare de Soulac-sur-Mer
+Gare de Le-Verdon
+Gare de Dax
+Gare de Coarraze-Nay
+Gare de Dax
+Gare de Le Teich
+Gare de Gujan-Mestras
+Gare de La Hume
+Gare de La Teste
+Gare de Arcachon
+Gare de Le Teich
+Gare de Gujan-Mestras
+Gare de La Hume
+Gare de La Teste
+Gare de Arcachon
+Gare de Condat-le-Lardin
+Gare de Terrasson
+Gare de La Rivière-de-Mansac
+Gare de Larche
+Gare de Périgueux
+Gare de Niversac
+Gare de Thenon
+Gare de Périgueux
+Gare de Niversac
+Gare de St-Pierre-de-Chignac
+Gare de Milhac-d'Auberoche
+Gare de Limeyrat
+Gare de Thenon
+Gare de La Bachellerie
+Gare de Condat-le-Lardin
+Gare de Terrasson
+Gare de La Rivière-de-Mansac
+Gare de Larche
+Gare de Cenon
+Gare de Libourne
+Gare de Coutras
+Gare de St-Médard-de-Guizières
+Gare de St-Seurin-sur-l'Isle
+Gare de Montpon-Ménestérol
+Gare de Mussidan
+Gare de Neuvic (Dordogne)
+Gare de St-Léon-de-L'Isle
+Gare de St-Astier
+Gare de Razac
+Gare de Cornil
+Gare de Croix-du-Prince
+Gare de Gan
+Gare de Buzy-en-Béarn
+Gare de Ogeu-les-Bains
+Gare de Oloron-Ste-Marie
+Gare de Bidos
+Gare de Lurbe-St-Christau
+Gare de Sarrance
+Gare de Bedous
+Gare de Croix-du-Prince
+Gare de Gan
+Gare de Buzy-en-Béarn
+Gare de Ogeu-les-Bains
+Gare de Oloron-Ste-Marie
+Gare de Bidos
+Gare de Lurbe-St-Christau
+Gare de Sarrance
+Gare de Bedous
+Gare de Villefranque (Pyr.-Atl)
+Gare de Ustaritz
+Gare de Halsou-Larressore
+Gare de Cambo-les-Bains
+Gare de Villefranque (Pyr.-Atl)
+Gare de Ustaritz
+Gare de Halsou-Larressore
+Gare de Cambo-les-Bains
+Gare de Bidarray-Pont-Noblia
+Gare de Ossès-St-Mart-d'Arrossa
+Gare de St-Jean-Pied-de-Port
+Gare de Bidarray-Pont-Noblia
+Gare de Ossès-St-Mart-d'Arrossa
+Gare de St-Jean-Pied-de-Port
+Gare de Saubusse-les-Bains
+Gare de St-Geours-de-Maremne
+Gare de St-Vincent-de-Tyrosse
+Gare de Bénesse-Maremne
+Gare de Labenne
+Gare de Ondres
+Gare de Boucau
+Gare de Biarritz
+Gare de Guéthary
+Gare de St-Jean-de-Luz-Ciboure
+Gare de Les Deux-Jumeaux (64)
+Gare de Hendaye
+Gare de St-Geours-de-Maremne
+Gare de St-Vincent-de-Tyrosse
+Gare de Bénesse-Maremne
+Gare de Labenne
+Gare de Ondres
+Gare de Boucau
+Gare de Biarritz
+Gare de Guéthary
+Gare de St-Jean-de-Luz-Ciboure
+Gare de Les Deux-Jumeaux (64)
+Gare de Hendaye
+Gare de Bergerac
+Gare de Lamonzie-St-Martin
+Gare de Gardonne
+Gare de Ste-Foy-la-Grande
+Gare de St-Antoine-de-Breuilh
+Gare de Velines
+Gare de Lamothe-Montravel
+Gare de Castillon
+Gare de St-Emilion
+Gare de Bergerac
+Gare de Lamonzie-St-Martin
+Gare de Gardonne
+Gare de Ste-Foy-la-Grande
+Gare de St-Antoine-de-Breuilh
+Gare de Velines
+Gare de Lamothe-Montravel
+Gare de Castillon
+Gare de St-Emilion
+Gare de Libourne
+Gare de Sarlat
+Gare de St-Cyprien (24)
+Gare de Siorac-en-Périgord
+Gare de Le Buisson
+Gare de Lalinde
+Gare de Couze
+Gare de Lalinde
+Gare de Mauzac
+Gare de Trémolat
+Gare de Le Buisson
+Gare de Siorac-en-Périgord
+Gare de St-Cyprien (24)
+Gare de Sarlat
+Gare de Langon
+Gare de La Réole
+Gare de Marmande
+Gare de Tonneins
+Gare de Aiguillon (Lot et Gar)
+Gare de Port-Ste-Marie
+Gare de Beautiran
+Gare de Cérons
+Gare de Langon
+Gare de St-Macaire
+Gare de St-Pierre-d'Aurillac
+Gare de Caudrot
+Gare de Gironde
+Gare de La Réole
+Gare de Lamothe-Landerron
+Gare de Ste-Bazeille
+Gare de Marmande
+Gare de Tonneins
+Gare de Aiguillon (Lot et Gar)
+Gare de Port-Ste-Marie
+Gare de Agen
+Gare de St-Médard-d'Eyrans
+Gare de Beautiran
+Gare de Portets
+Gare de Podensac
+Gare de Cérons
+Gare de Preignac
+Gare de Barsac
+Gare de Arbanats
+Gare de Cadaujac
+Gare de Villenave-d'Ornon
+Gare de Monsempron-Libos
+Gare de Trentels-Ladignac
+Gare de Penne (Lot-et-Garonne)
+Gare de Laroque
+Gare de Pont-du-Casse
+Gare de Monsempron-Libos
+Gare de Trentels-Ladignac
+Gare de Penne (Lot-et-Garonne)
+Gare de Laroque
+Gare de Pont-du-Casse
+Gare de Les Eyzies
+Gare de Le Bugue
+Gare de Belvès
+Gare de Villefranche-Périgord
+Gare de Sauveterre-la-Lémance
+Gare de Les Versannes
+Gare de Mauzens-Miremont
+Gare de Les Eyzies
+Gare de Le Bugue
+Gare de Belvès
+Gare de Villefranche-Périgord
+Gare de Sauveterre-la-Lémance
+Gare de St-Denis-de-Pile
+Gare de Commentry
+Gare de Montluçon-Rimard
+Gare de Gannat
+Gare de Aigueperse
+Gare de Aubiat
+Gare de Pontmort
+Gare de Riom-Châtel-Guyon
+Gare de Gerzat
+Gare de Clermont-Ferrand
+Gare de St-Bonnet-de-Rochefort
+Gare de Bellenaves
+Gare de Louroux-de-Bouble
+Gare de Lapeyrouse(Puy-de-Dôme)
+Gare de Aulnat-Aéroport
+Gare de Pont-du-Château
+Gare de Vertaizon
+Gare de Lezoux
+Gare de Pont-de-Dore
+Gare de Thiers
+
+Gare de Clermont-la-Pardieu
+Gare de Sarliève-Cournon
+Gare de Le Cendre-Orcet
+Gare de Les Martres-de-Veyre
+Gare de Vic-le-Comte
+Gare de Parent-Coudes-Champeix
+Gare de Issoire
+Gare de Le Breuil-sur-Couze
+Gare de Brassac-les-Mines
+Gare de Arvant
+Gare de Brioude
+Gare de Bessay
+Gare de Varennes-sur-Allier
+Gare de St-Germain-des-Fossés
+Gare de Vichy
+Gare de St-Pierre-le-Moûtier
+Gare de Alès
+Gare de St-Geniès-de-Malgoirès
+Gare de Villefort
+Gare de Génolhac
+Gare de Chamborigaud
+Gare de Grand-Combe-la-Pise
+Gare de St-Geniès-de-Malgoirès
+Gare de St-Georges-d'Aurac
+Gare de Langeac
+Gare de Monistrol-d'Allier
+Gare de Alleyras
+Gare de Chapeauroux
+Gare de Langogne
+Gare de Luc (Lozère)
+Gare de La Bastide-St-Laurent
+Gare de Villefort
+Gare de Génolhac
+Gare de Chamborigaud
+Gare de Grand-Combe-la-Pise
+Gare de Paulhaguet
+Gare de Lachaud-Curmilhac
+Gare de Darsac
+Gare de Le Puy-en-Velay
+Gare de Massiac-Blesle
+Gare de Neussargues
+Gare de Murat (Cantal)
+Gare de Le Lioran
+Gare de Vic-sur-Cère
+Gare de Aurillac
+Gare de Ytrac
+Gare de La Capelle-Viescamp
+Gare de Pers
+Gare de Le Rouget
+Gare de Boisset (Cantal)
+Gare de Maurs
+Gare de Bagnac
+Gare de Figeac
+Gare de Les Quatre-Routes
+Gare de Turenne
+Gare de Turenne
+Gare de Les Quatre-Routes
+Gare de St-Denis-près-Martel
+Gare de Puybrun
+Gare de Bretenoux-Biars
+Gare de Laval-de-Cère
+Gare de Laroquebrou
+Lavoute-Arrêt-CG.
+Chamalières-park-mun.
+Gare de Montereau
+Gare de Villeneuve-la-Guyard
+Gare de Pont-sur-Yonne
+Gare de Sens
+Gare de Etigny-Véron
+Gare de Villeneuve-sur-Yonne
+Gare de St-Julien-du-Sault
+Gare de Joigny
+Gare de Montereau
+Gare de Villeneuve-la-Guyard
+Gare de Champigny-sur-Yonne
+Gare de Pont-sur-Yonne
+Gare de Melun
+Gare de Bois-le-Roi
+Gare de Fontainebleau-Avon
+Gare de Moret-Veneux-les-Sabl.
+Gare de St-Mammès
+Gare de Champagne-sur-Seine
+Gare de Champs-St-Bris
+Gare de Chemilly-Appoigny
+Gare de Monéteau-Gurgy
+Gare de Chemilly-Appoigny
+Gare de Monéteau-Gurgy
+Gare de Auxerre-St-Gervais
+Gare de Vincelles
+Gare de Cravant-Bazarnes
+Gare de Vermenton
+Gare de Arcy-sur-Cure
+Gare de Sermizelles-Vézelay
+Gare de Avallon
+Gare de Champs-St-Bris
+Gare de Mailly-la-Ville
+Gare de Châtel-Censoir
+Gare de Coulanges-Sur-Yonne
+Gare de Clamecy
+Gare de Flez-Cuzy-Tannay
+Gare de Corbigny
+Gare de Dijon-Porte-Neuve
+Gare de Is-sur-Tille
+Gare de Ruffey
+Gare de Brétigny-Norges
+Gare de St-Julien-Clenay
+Gare de Gemeaux
+Gare de Dijon-Porte-Neuve
+Gare de Ruffey
+Gare de Brétigny-Norges
+Gare de St-Julien-Clenay
+Gare de Gemeaux
+Gare de Is-sur-Tille
+Gare de Thenissey
+Gare de Verrey
+Gare de Blaisy-Bas
+Gare de Malain
+Gare de Lantenay
+Gare de Velars
+Gare de Thenissey
+Gare de Verrey
+Gare de Blaisy-Bas
+Gare de Malain
+Gare de Lantenay
+Gare de Velars
+Gare de Ouges
+Gare de Saulon
+Gare de Longecourt-en-Plaine
+Gare de Aiserey
+Gare de Brazey-en-Plaine
+Gare de St-Jean-de-Losne
+Gare de Chaugey
+Gare de Pagny (Côte-d'Or)
+Gare de Seurre
+Gare de Mervans
+Gare de Louhans
+Gare de St-Amour
+Gare de Ouges
+Gare de Saulon
+Gare de Aiserey
+Gare de Brazey-en-Plaine
+Gare de St-Jean-de-Losne
+Gare de Pagny (Côte-d'Or)
+Gare de Genlis
+Gare de Auxonne
+Gare de St-Vit
+Gare de Genlis
+Gare de Collonges (Côte-d'Or)
+Gare de Auxonne
+Gare de Orchamps
+Gare de Ranchot
+Gare de St-Vit
+Gare de Dannemarie-Velesmes
+Gare de St-Léger-sur-Dheune
+Gare de Cheilly-les-Maranges
+Gare de Santenay-les-Bains
+Gare de Chagny
+Gare de Chamelet
+Gare de Chessy (Rhône)
+Gare de Chatillon-d'Azergues
+Gare de Lyon-Vaise
+Gare de Lyon-Perrache
+Gare de Epinal
+Gare de Xertigny
+Gare de Bains-les-Bains
+Gare de Aillevillers
+Gare de Luxeuil-les-Bains
+Gare de Lure
+Gare de Ronchamp
+Gare de Champagney
+Gare de Bas-Evette
+Gare de Trois-Chênes
+Gare de Vesoul
+Gare de Bas-Evette
+Gare de Trois-Chênes
+Gare de Vesoul
+Gare de Brion-Laizy
+Gare de Autun
+Gare de St-Amour
+Gare de Héricourt
+Gare de Montbéliard-Ville
+Gare de L'Isle-sur-le-Doubs
+Gare de Clerval
+Gare de Baume-les-Dames
+Gare de Arbois (Jura)
+Gare de Poligny
+Gare de Lons-le-Saunier
+Gare de Cousance
+Gare de Voujeaucourt
+Gare de Colombier-Fontaine
+Gare de Byans
+Gare de Domblans-Voiteur
+Gare de Montferrand-Thoraise
+Gare de Torpes-Boussières
+Gare de Liesle
+Gare de St-Lothain
+Gare de Besançon-Franche-Comté
+Gare de Ecole-Valentin
+Gare de Besançon-Franche-Comté
+Gare de Ecole-Valentin
+Gare de Laval
+Gare de Le Genest
+Gare de Port-Brillet
+Gare de St-Pierre-la-Cour
+Gare de Vitré
+Gare de Châteaubourg
+Gare de Servon
+Gare de Noyal-Acigné
+Gare de Cesson-Sévigné
+Gare de Vitré
+Gare de Châteaubourg
+Gare de Les Lacs
+Gare de L'Hermitage-Mordelles
+Gare de Breteil
+Gare de Montfort-sur-Meu
+Gare de Montauban-de-Bretagne
+Gare de La Brohinière
+Gare de Montfort-sur-Meu
+Gare de Montauban-de-Bretagne
+Gare de Caulnes
+Gare de Broons
+Gare de Yffiniac
+Gare de Quédillac
+Gare de Caulnes
+Gare de Broons
+Gare de Plenée-Jugon
+Gare de Plestan
+Gare de Lamballe
+Gare de Yffiniac
+Gare de St-Brieuc
+Gare de Messac-Guipry
+Gare de Redon
+Gare de Malansac
+Gare de Questembert
+Gare de Vannes
+Gare de Bruz
+Gare de Ker Lann
+Gare de Guichen-Bourg-des-Comp.
+Gare de St-Jacques-de-la-Lande
+Gare de Ker Lann
+Gare de Bruz
+Gare de Laillé
+Gare de Guichen-Bourg-des-Comp.
+Gare de St-Senoux-Pléchatel
+Gare de Pléchatel
+Gare de Messac-Guipry
+Gare de Beslé
+Gare de Massérac
+Gare de Redon
+Gare de Fougeray-Langon
+Gare de Malansac
+Gare de Questembert
+Gare de Vannes
+Gare de Massérac
+Gare de Beslé
+Gare de Fougeray-Langon
+Gare de Nantes
+Gare de Auray
+Gare de Hennebont
+Gare de Lorient
+Gare de Quimperlé
+Gare de Rosporden
+Gare de Quimper
+Gare de Bannalec
+Gare de Rosporden
+Gare de Quimper
+Gare de Gestel
+Gare de Bannalec
+Gare de Ste-Anne (Morbihan)
+Gare de Auray
+Gare de Landaul-Mendon
+Gare de Landevant
+Gare de Hennebont
+Gare de Ste-Anne (Morbihan)
+Gare de Landaul-Mendon
+Gare de Landevant
+Gare de Branderion
+Gare de Brest
+Gare de Savenay
+Gare de Pontchâteau
+Gare de Sévérac
+Gare de St-Gildas-des-Bois
+Gare de Dreffeac
+Gare de Dinan
+Gare de Corseul-Languenan
+Gare de Plancoet
+Gare de Landébia
+Gare de La Forest
+Gare de Kerhuon
+Gare de Brest
+Gare de Landerneau
+Gare de Landerneau
+Gare de La Forest
+Gare de Kerhuon
+Gare de Morlaix
+Gare de Landivisiau
+Gare de Morlaix
+Gare de Pleyber-Christ
+Gare de St-Thégonnec
+Gare de Guimiliau
+Gare de Landivisiau
+Gare de La Roche (Maurice)
+Gare de Châteaulin-Emb.
+Gare de Pont-de-Buis
+Gare de Dirinon
+Gare de Châteaulin-Emb.
+Gare de Pont-de-Buis
+Gare de Dirinon
+Gare de Plouaret-Trégor
+Gare de Lannion
+Gare de Plouaret-Trégor
+Gare de Lannion
+Gare de Chatelaudren-Plouagat
+Gare de La Méaugon
+Gare de Plouvara-Plerneuf
+Gare de Chatelaudren-Plouagat
+Gare de Belle-Isle-Bégard
+Gare de Janzé
+Gare de Corps-Nuds
+Gare de St-Armel
+Gare de Vern
+Gare de La Poterie
+Gare de Retiers
+Gare de Le Theil-de-Bretagne
+Gare de Monts (Indre-et-Loire)
+Gare de Villeperdue
+Gare de Ste-Maure-Noyant
+Gare de Maillé
+Gare de Port-de-Piles
+Gare de Les Ormes-sur-Vienne
+Gare de Dangé
+Gare de Ingrandes-sur-Vienne
+Gare de Monts (Indre-et-Loire)
+Gare de Ste-Maure-Noyant
+Gare de Port-de-Piles
+Gare de Druye
+Gare de Rivarennes
+Gare de Joué-lès-Tours
+Gare de Ballan
+Gare de Druye
+Gare de Azay-le-Rideau
+Gare de Rivarennes
+Gare de Chinon
+Gare de Châteauroux
+Gare de Etampes
+Gare de Guillerval
+Gare de Monnerville
+Gare de Angerville
+Gare de Boisseaux
+Gare de Toury
+Gare de Château-Gaillard
+Gare de Artenay
+Gare de Chevilly
+Gare de Cercottes
+Gare de Toury
+Gare de Cercottes
+Gare de Chevilly
+Gare de Artenay
+Gare de Château-Gaillard
+Gare de St-Martin-le-Beau
+Gare de Azay-sur-Cher
+Gare de Veretz-Montlouis
+Gare de Thesee
+Gare de Chissay-en-Touraine
+Gare de Vierzon-Forges
+Gare de Foëcy
+Gare de Mehun-sur-Yèvre
+Gare de Marmagne
+Gare de Vierzon-Forges
+Gare de Foëcy
+Gare de Mehun-sur-Yèvre
+Gare de Marmagne
+Gare de St-Germain-du-Puy
+Gare de Avord
+Gare de Bengy
+Gare de Nérondes
+Gare de La Guerche-sur-l'Aubois
+Gare de St-Germain-du-Puy
+Gare de Avord
+Gare de Bengy
+Gare de Nérondes
+Gare de La Guerche-sur-l'Aubois
+Gare de Mennetou-sur-Cher
+Gare de St-Amand-de-Vendôme
+Gare de Châteaudun
+Gare de Cloyes
+Gare de Fréteval-Morée
+Gare de Pézou
+Gare de Vendôme
+Gare de St-Amand-de-Vendôme
+Gare de Château-Renault
+Gare de Monnaie
+Gare de Notre-Dame-d'Oé
+Gare de Dourdan
+Gare de Auneau
+Gare de Voves
+Gare de Bonneval
+Gare de St-Genouph
+Gare de Savonnières
+Gare de Cinq-Mars
+Gare de Langeais
+Gare de St-Patrice
+Gare de La Chapelle-sur-Loire
+Gare de Port-Boulet
+Gare de Saumur
+Gare de Port-Boulet
+Gare de Langeais
+Gare de Cinq-Mars
+Gare de Base-Aérienne
+Gare de Valençay
+Gare de Varennes-sur-Fouzon
+Gare de Chabris
+Gare de Pruniers
+Gare de Base-Aérienne
+Gare de Les Quatre-Roues
+Gare de Romorantin-Blanc-Argent
+Gare de Faubourg-d'Orléans
+Gare de Villeherviers
+Gare de Loreux
+Gare de Selles-St-Denis
+Gare de La Ferté-Imbault
+Gare de La Verrière
+Gare de Rambouillet
+Gare de Gazeran
+Gare de Epernon
+Gare de Maintenon
+Gare de St-Piat
+Gare de Jouy
+Gare de La Villette-St-Prest
+Gare de Paris-Montparnasse 1-2
+Gare de Versailles-Chantiers
+Gare de Condé-sur-Huisne
+Gare de Bretoncelles
+Gare de La Loupe
+Gare de Pontgouin
+Gare de Courville-sur-Eure
+Gare de St-Aubin-St-Luperce
+Gare de Amilly-Ouerray
+Gare de Lucé
+Gare de La Taye
+Gare de Bailleau-le-Pin
+Gare de Magny-Blandainville
+Gare de Illiers-Combray
+Gare de Brou
+Gare de Lucé
+Gare de Arrou
+Gare de Courtalain-St-Pellerin
+Gare de Nouzonville
+Gare de Bogny-sur-Meuse
+Gare de Monthermé
+Gare de Deville
+Gare de Laifour
+Gare de Anchamps
+Gare de Revin
+Gare de Fumay
+Gare de Haybes
+Gare de Fépin
+Gare de Vireux-Molhain
+Gare de Aubrives
+Gare de Givet
+Gare de Laon
+Gare de Coucy-les-Eppes
+Gare de St-Erme
+Gare de Amifontaine
+Gare de Guignicourt (Aisne)
+Gare de Aguilcourt-Variscourt
+Gare de Loivre
+Gare de Courcy-Brimont
+Gare de Vignory
+Gare de Bologne
+Gare de Château-Thierry
+Gare de Dormans
+Gare de Epernay
+Gare de Culmont-Chalindrey
+Gare de Charleville-Mézières
+Gare de Sedan
+Gare de Carignan
+Gare de Montmédy
+Gare de Mohon
+Gare de Lumes-Halte
+Gare de Nouvion-sur-Meuse
+Gare de Vrigne-Meuse
+Gare de Donchery
+Gare de Audun-le-Roman
+Gare de Hayange
+Gare de Couffoulens-Leuc
+Gare de Verzeille
+Gare de Pomas
+Gare de Couffoulens-Leuc
+Gare de Verzeille
+Gare de Pomas
+Gare de Limoux-Flassian
+Gare de Limoux
+Gare de Boucoiran
+Gare de Nozières-Brignon
+Gare de Fons-St-Mamert
+Gare de Ste-Cécile-d'Andorge
+Gare de La Levade
+Gare de Marvejols
+Gare de Chirac
+Gare de Le Monastier
+Gare de Les Salelles
+Gare de Chanac
+Gare de Le Bruel
+Gare de Barjac
+Gare de Balsieges-Bourg
+Gare de Mende
+Gare de Bagnols-Chadenet
+Gare de Allenc
+Gare de Belvezet
+Gare de Chasserades
+Gare de Chirac
+Gare de St-Césaire
+Gare de Vauvert
+Gare de Le Cailar
+Gare de St-Laurent-d'Aigouze
+Gare de Aigues-Mortes
+Gare de Le Grau-du-Roi
+Gare de Générac
+Gare de Beauvoisin
+Gare de Vauvert
+Gare de Le Cailar
+Gare de Aimargues
+Gare de St-Laurent-d'Aigouze
+Gare de Aigues-Mortes
+Gare de Le Grau-du-Roi
+Gare de Aimargues
+Gare de Castelnaudary
+Gare de Bram
+Gare de Labège-Innopole
+Gare de Labège-Village
+Gare de Escalquens
+Gare de Montlaur
+Gare de Baziège
+Gare de Villenouvelle
+Gare de Villefranche-Lauragais
+Gare de Avignonet
+Gare de Lézignan-Corbières
+Gare de Narbonne
+Millas
+Ille-sur-Têt
+Vinça
+Marquixanes
+Prades-Molitg-les-Bains
+Ria
+Gare de Villefranche-Vernet-l.B
+Gare de Montaigut (Creuse)
+Gare de Vieilleville
+Gare de Marsac (Creuse)
+Gare de St-Sulpice-Laurière
+Gare de Ambazac
+Gare de Limoges-Bénédictins
+Gare de Guéret
+Gare de Montaigut (Creuse)
+Gare de Vieilleville
+Gare de Marsac (Creuse)
+Gare de St-Sulpice-Laurière
+Gare de Ambazac
+Gare de Limoges-Bénédictins
+Gare de Lavaufranche
+Gare de Busseau-sur-Creuse
+Gare de Huriel
+Gare de Parsac-Gouzon
+Gare de Le Dorat
+Gare de Bellac
+Gare de Nantiat
+Gare de Nieul
+Gare de Le Dorat
+Gare de Bellac
+Gare de Nantiat
+Gare de Peyrilhac-St-Jouvent
+Gare de Nieul
+Gare de Lussac-les-Châteaux
+Gare de Montmorillon
+Gare de Mignaloux-Nouaillé
+Gare de Lussac-les-Châteaux
+Gare de Montmorillon
+Gare de Lathus
+Gare de Peyrilhac-St-Jouvent
+Gare de Mignaloux-Nouaillé
+Gare de Lathus
+Gare de Limoges-Montjovis
+Gare de Aixe-sur-Vienne
+Gare de St-Victurnien
+Gare de St-Brice-sur-Vienne
+Gare de St-Junien
+Gare de Saillat-Chassenon
+Gare de Saillat-Chassenon
+Gare de St-Junien
+Gare de St-Brice-sur-Vienne
+Gare de St-Victurnien
+Gare de Aixe-sur-Vienne
+Gare de Limoges-Montjovis
+Gare de Nexon
+Gare de Thiviers
+Gare de Nexon
+Gare de Lafarge
+Gare de Bussière-Galant
+Gare de La Coquille
+Gare de Thiviers
+Gare de Négrondes
+Gare de Château-l'Evêque
+Gare de Lafarge
+Gare de Bussière-Galant
+Gare de La Coquille
+Gare de Négrondes
+Gare de Agonac
+Gare de Château-l'Evêque
+Gare de Agonac
+Gare de L'Aiguille
+Gare de L'Aiguille
+Gare de La Meyze
+Gare de St-Yrieix-la-Perche
+Gare de La Meyze
+Gare de St-Yrieix-la-Perche
+Coussac-Bonneval
+Lubersac
+Pompadour
+Gare de Objat
+Gare de St-Aulaire
+Gare de Le Burg
+Gare de Varetz
+Gare de Objat
+Gare de St-Aulaire
+Gare de Le Burg
+Gare de Varetz
+Vignols-St-Solve
+Gare de Solignac-le-Vigen
+Gare de Pierre-Buffière
+Gare de Magnac-Vicq
+Gare de St-Germain-les-Belles
+Gare de La-Porcherie-Gare
+Gare de Masseret
+Gare de Uzerche
+Gare de Vigeois
+Gare de Allassac
+Gare de Allassac
+Gare de Vigeois
+Gare de Uzerche
+Gare de Masseret
+Gare de La-Porcherie-Gare
+Gare de St-Germain-les-Belles
+Gare de Magnac-Vicq
+Gare de Pierre-Buffière
+Gare de Solignac-le-Vigen
+Gare de Eymoutiers-Vassiviere
+Gare de Châteauneuf-Bujaleuf
+Gare de St-Denis-des-Murs
+Gare de St-Léonard-de-Noblat-S
+Gare de Brignac
+Gare de St-Priest-Taurion
+Gare de Jassonneix
+Gare de Perols
+Gare de Bugeat
+Gare de Lacelle-Corrèze
+Gare de Eymoutiers-Vassiviere
+Gare de Châteauneuf-Bujaleuf
+Gare de St-Denis-des-Murs
+Gare de St-Léonard-de-Noblat-S
+Gare de St-Priest-Taurion
+Gare de Jassonneix
+Gare de Perols
+Gare de Bugeat
+Gare de Lacelle-Corrèze
+Gare de Brignac
+Gare de Montaignac-St-Hippolyte
+Gare de Jarville-la-Malgrange
+Gare de Laneuveville-devt-Nancy
+Gare de Varangéville-St-Nicolas
+Gare de Dombasle-sur-Meurthe
+Gare de Rosières-aux-Salines
+Gare de Blainville-Damelevières
+Gare de Jarville-la-Malgrange
+Gare de Laneuveville-devt-Nancy
+Gare de Varangéville-St-Nicolas
+Gare de Dombasle-sur-Meurthe
+Gare de Rosières-aux-Salines
+Gare de Blainville-Damelevières
+Gare de Mont-sur-Meurthe
+Gare de Lunéville
+Gare de Pouxeux
+Gare de Eloyes
+Gare de St-Nabord
+Gare de Arches
+Gare de Pouxeux
+Gare de Eloyes
+Gare de St-Nabord
+Gare de Remiremont
+Gare de Einvaux
+Gare de Bayon
+Gare de Vincey (Vosges)
+Gare de Igney
+Gare de Einvaux
+Gare de Bayon
+Gare de Charmes (Vosges)
+Gare de Vincey (Vosges)
+Gare de Châtel-Nomexy
+Gare de Igney
+Gare de Thaon
+Gare de Culmont-Chalindrey
+Gare de Neufchâteau
+Gare de Toul
+Gare de Fontenoy-sur-Moselle
+Gare de Liverdun
+Gare de Farschviller
+Gare de Farschviller
+Gare de Farebersviller
+Gare de Hundling
+Gare de Farebersviller
+Gare de Houdemont
+Gare de Ludres
+Gare de Messein
+Gare de Neuves-Maisons
+Gare de Houdemont
+Gare de Ludres
+Gare de Messein
+Gare de Neuves-Maisons
+Gare de Pont-St-Vincent
+Gare de Lérouville
+Gare de Bar-le-Duc
+Gare de Lérouville
+Gare de Châlons-en-Champagne
+Gare de Vitry-le-François
+Gare de Epernay
+Gare de Commercy
+Gare de Nançois-Tronville
+Gare de Commercy
+Gare de Pagny-sur-Meuse
+Gare de Foug
+Gare de Revigny
+Gare de Fontenoy-sur-Moselle
+Gare de Foug
+Gare de Pagny-sur-Meuse
+Gare de Nançois-Tronville
+Gare de Homécourt
+Gare de Joeuf
+Gare de Moyeuvre-Grande
+Gare de Rombas-Clouange
+Gare de Hatrize
+Gare de Valleroy-Moineville
+Gare de Auboué
+Gare de Homécourt
+Gare de Joeuf
+Gare de Moyeuvre-Grande
+Gare de Rombas-Clouange
+Gare de Gandrange-Amnéville
+Gare de Verdun
+Gare de Etain
+Gare de Hatrize
+Gare de St-Clément-Laronxe
+Gare de Chenevières
+Gare de Ménil-Flin
+Gare de Azerailles
+Gare de Baccarat
+Gare de Bertrichamps
+Gare de Thiaville
+Gare de Raon-l'Etape
+Gare de Etival-Clairefontaine
+Gare de St-Michel-sur-Meurthe
+Gare de St-Clément-Laronxe
+Gare de Chenevières
+Gare de Ménil-Flin
+Gare de Azerailles
+Gare de Baccarat
+Gare de Bertrichamps
+Gare de Thiaville
+Gare de Raon-l'Etape
+Gare de Etival-Clairefontaine
+Gare de St-Michel-sur-Meurthe
+Gare de St-Dié-des-Vosges
+Laissac-Foirail
+Embranchement Grèzes
+Gaillac-12-N88/D95
+Recoules
+Lapanouse
+Séverac-D'Aveyron-DeGau
+Hopital-Fenaille
+Aguessac
+Gare de Rodez
+Onet-Le-Chateau-Bosch
+La-Roquette-Hôt.-Rocade
+Gages-Mairie
+Bertholène (Café Girou)
+Gare de Labruguière
+Gare de Damiatte-St-Paul
+Gare de Les Cauquillous
+Gare de Montastruc-la-Conseil.
+Gare de Montrabé
+Gare de Mazamet
+Gare de Labruguière
+Gare de Castres
+Gare de Vielmur-sur-Agout
+Gare de Damiatte-St-Paul
+Gare de Lavaur
+Gare de Les Cauquillous
+Gare de St-Sulpice (Tarn)
+Gare de Montastruc-la-Conseil.
+Gare de Montrabé
+Gare de Capdenac
+Gare de Salles-Courbatiers
+Gare de Villefranche-Rouergue
+Gare de Najac
+Gare de Laguépie
+Gare de Lexos
+Gare de Cordes-Vindrac
+Gare de Gaillac
+Gare de Lisle-sur-Tarn
+Villeneuve-d'Aveyron
+Gare de Villefranche-Rouergue
+Fouillade (la)
+Gare de Laguépie
+Gare de Lexos
+Gare de Cordes-Vindrac
+Gare de Tessonnières
+Gare de Tessonnières
+Gare de Colomiers
+Gare de Colomiers-Lycée-Interna
+Gare de Pibrac
+Gare de Brax-Léguevin
+Gare de L'Isle-Jourdain (Gers)
+Gare de Gimont-Cahuzac
+Gare de Auch
+Gare de Aubiet
+Gare de Saint-Cyprien-Arènes
+Gare de Le Toec
+Gare de Lardenne
+Gare de St-Martin-du-Touch
+Gare de Les Ramassiers
+Gare de Colomiers
+Gare de Colomiers-Lycée-Interna
+Gare de Pibrac
+Gare de Brax-Léguevin
+Gare de Mérenvielle
+Gare de L'Isle-Jourdain (Gers)
+Gare de St-Agne
+Gare de Gallieni-Cancéropôle
+Gare de Gimont-Cahuzac
+Gare de Aubiet
+Gare de Auch
+Gare de Mérenvielle
+Gare de Souillac
+Gare de Gourdon
+Gare de Cahors
+Gare de Gourdon
+Gare de Cahors
+Gare de Lalbenque-Fontanes
+Gare de Caussade (T.-et-G.)
+Albias-Abri-Bus
+Gare de Montauban-Ville-Bourbon
+Gare de Gignac-Cressensac (Lot)
+Gare de Dégagnac
+Gare de Lalbenque-Fontanes
+Gare de Caussade (T.-et-G.)
+Gare de Albias
+Gare de Montauban-Ville-Bourbon
+Gare de Montbartier
+Gare de Dieupentale
+Gare de Grisolles
+Gare de Castelnau-d'Estrétefond
+Gare de St-Jory
+Gare de Lacourtensourt
+Gare de Boussens
+Gare de Fauga
+Gare de Carbonne
+Gare de Cazères-sur-Garonne
+Gare de Martres-Tolosane
+Saint-Martory Centre
+Gare de Lannemezan
+Gare de Tournay (Htes-Pyrénées)
+Gare de Portet-St-Simon
+Gare de Muret
+Gare de Fauga
+Gare de Longages-Noé
+Gare de Carbonne
+Gare de Cazères-sur-Garonne
+Gare de Martres-Tolosane
+Gare de Boussens
+Gare de Saint-Martory
+Gare de St-Gaudens
+Gare de Montréjeau-Gourdan-Pol.
+Gare de Lannemezan
+Gare de Capvern
+Gare de Tournay (Htes-Pyrénées)
+Gare de Saint-Martory
+Gare de Lamagistère
+Gare de Lamagistère
+Gare de Valence-d'Agen
+Gare de Moissac
+Gare de Castelsarrasin
+Gare de Lavilledieu
+Gare de Rocamadour-Padirac
+Gare de Rocamadour-Padirac
+Gare de Gramat
+Gare de Assier
+Gare de Viviez-Decazeville
+Gare de Aubin
+Gare de Cransac
+Gare de St-Christophe
+Gare de Rodez
+Gare de Viviez-Decazeville
+Gare de Aubin
+Gare de St-Christophe
+Gare de Croix Wasquehal
+Gare de Croix l'Allumette
+Gare de Roubaix
+Gare de Tourcoing
+Gare de Mouscron / Moeskroen
+Gare de Miraumont
+Gare de Achiet
+Gare de Boisleux
+Gare de Courcelles-le-Comte
+Gare de Iwuy
+Gare de Bouchain
+Gare de Lourches
+Gare de Denain
+Gare de Prouvy Thiant
+Gare de Trith St Léger
+Gare de Hautmont
+Gare de Maubeuge
+Gare de Jeumont
+Gare de Le Cateau
+Gare de Ors
+Gare de Landrecies
+Gare de Hachette
+Gare de Pont de Bois
+Gare de Ascq
+Gare de Baisieux
+Gare de Froyennes.
+Gare de Tournai
+Gare de Le Poirier Université
+Gare de Le Quesnoy (Nord)
+Gare de Berlaimont
+Gare de Charleroi Sud
+Gare de Ebblinghem
+Gare de Renescure
+Gare de St Omer
+Gare de Watten Eperlecques
+Gare de Ruminghem
+Gare de Audruicq
+Gare de Pont d'Ardres
+Gare de Les Fontinettes
+Gare de St-Roch (Somme)
+Gare de Dreuil-lès-Amiens
+Gare de Ailly-sur-Somme
+Gare de Picquigny
+Gare de Hangest
+Gare de Longpré-Corps-Saints
+Gare de Pont-Rémy
+Gare de Vimy
+Gare de Avion
+Gare de Pont à Vendin
+Gare de Meurchin
+Gare de Bauvin Provin
+Gare de Don Sainghin
+Gare de Wavrin
+Gare de Lille CHR
+Gare de Lille Porte de Douai
+Gare de St-Roch (Somme)
+Gare de Namps-Quevauvillers
+Gare de Poix-de-Picardie
+Gare de Fouilloy
+Gare de Abancourt
+Gare de Formerie
+Gare de Serqueux
+Gare de Sommery
+Gare de Montérolier-Buchy
+Gare de Longuerue-Vieux-Manoir
+Gare de Morgny
+Gare de Morgny
+Gare de Montérolier-Buchy
+Gare de Serqueux
+Gare de Poix-de-Picardie
+Gare de Luçon
+Gare de La Rochelle-Ville
+Gare de Clisson
+Gare de Montaigu (Vendée)
+Gare de L'Herbergement-les-Br.
+Gare de Belleville-sur-Vie
+Gare de La Roche-sur-Yon
+Gare de Montreuil-Bellay
+Gare de Thouars
+Gare de Bressuire
+Gare de Cerizay
+Gare de Pouzauges
+Gare de Chantonnay
+Gare de La Chaize-le-Vicomte
+Gare de Fougeré
+Gare de Bournezeau
+Gare de Ancenis
+Gare de Oudon
+Gare de Le Cellier
+Gare de Mauves-sur-Loire
+Gare de Thouaré
+Gare de Angers-St-Laud
+Gare de Savennières-Béhuard
+Gare de La Possonnière
+Gare de Champtocé-sur-Loire
+Gare de Ingrandes-sur-Loire
+Gare de Varades-St-Florent Le V
+Gare de Voivres
+Gare de La Suze
+Gare de Noyen
+Gare de Sablé-sur-Sarthe
+Gare de Morannes
+Gare de Etriché-Chateauneuf
+Gare de Tiercé
+Gare de Le Vieux-Briollay
+Gare de Angers-Maitre-Ecole
+Gare de Angers-St-Laud
+Gare de Angers-Maitre-Ecole
+Gare de Le Vieux-Briollay
+Gare de Tiercé
+Gare de Etriché-Chateauneuf
+Gare de Morannes
+Gare de Sablé-sur-Sarthe
+Gare de Domfront (Sarthe)
+Gare de Conlie
+Gare de Crissé
+Gare de Sillé-le-Guillaume
+Gare de Rouessé-Vassé
+Gare de Voutré
+Gare de Evron
+Gare de Neau
+Gare de Montsurs
+Gare de Louverné
+Gare de Laval
+Gare de Domfront (Sarthe)
+Gare de Conlie
+Gare de Crissé
+Gare de Sillé-le-Guillaume
+Gare de Rouessé-Vassé
+Gare de Voutré
+Gare de Evron
+Gare de Neau
+Gare de Montsurs
+Gare de Louverné
+Gare de La Menitré
+Gare de St-Mathurin
+Gare de Trélazé
+Gare de Les Rosiers-sur-Loire
+Gare de La Menitré
+Gare de St-Mathurin
+Gare de La Bohalle
+Gare de Trélazé
+Gare de La Possonnière
+Gare de Chalonnes
+Gare de Chemillé
+Gare de Chalonnes
+Gare de Chemillé
+Gare de Cholet
+Gare de Persan-Beaumont
+Gare de Chambly
+Gare de Bornel-Belle-Eglise
+Gare de Esches
+Gare de Méru
+Gare de St-Sulpice-Auteuil
+Gare de Formerie
+Gare de Ham (Somme)
+Gare de Villers-Bretonneux
+Gare de Marcelcave
+Gare de Rosières (Somme)
+Gare de Chaulnes-SNCF
+Gare de Nesle (Somme)
+Gare de Flavy-le-Martel
+Gare de Mennessis
+Gare de La Fère
+Gare de Versigny
+Gare de Crépy-Couvron
+Gare de Crépy-en-Valois
+Gare de Longpont
+Gare de Soissons
+Gare de Anizy-Pinon
+Gare de Villers-Cotterets
+Gare de Clermont-de-l'Oise
+Gare de St-Just-SNCF
+Gare de Breteuil-Embranchement
+Gare de Ailly-sur-Noye
+Gare de Liancourt-Rantigny
+Gare de Laigneville
+Gare de Ligugé
+Gare de Iteuil (Centre)
+Gare de Vivonne
+Gare de Anché-Voulon
+Gare de St-Saviol
+Gare de Ruffec (Charente)
+Gare de Luxé
+Gare de Angoulême
+Gare de Ligugé
+Gare de Iteuil (Centre)
+Gare de Vivonne
+Gare de Anché-Voulon
+Gare de Epanvilliers
+Gare de St-Saviol
+Gare de Ruffec (Charente)
+Gare de Luxé
+Gare de Angoulême
+Gare de Aytre.-Plage
+Gare de Angoulins-sur-Mer
+Gare de Chatelaillon-Plage
+Gare de St-Laurent-Fouras
+Gare de Rochefort
+Gare de St-Savinien/Charente
+Gare de Aytre.-Plage
+Gare de Angoulins-sur-Mer
+Gare de Chatelaillon-Plage
+Gare de St-Laurent-Fouras
+Gare de Rochefort
+Gare de Tonnay-Charente
+Gare de Bords
+Gare de St-Savinien/Charente
+Gare de La-Rochelle-Pt-Dauphine
+Gare de La-Rochelle-Pt-Dauphine
+Gare de Pons
+Gare de Jonzac
+Gare de Montendre
+Gare de St-Mariens-St-Yzan
+Gare de St-André-de-Cubzac
+Gare de Pons
+Gare de Jonzac
+Gare de Montendre
+Gare de St-Mariens-St-Yzan
+Gare de Bussac
+Gare de Châteauneuf/Charente
+Gare de Jarnac-Charente
+Gare de Cognac
+Gare de Cognac
+Gare de Jarnac-Charente
+Gare de Châteauneuf/Charente
+Gare de Marseille-Blancarde
+Gare de La Pomme
+Gare de St-Marcel
+Gare de La-Barasse
+Gare de La Penne-sur-Huveaune
+Gare de Aubagne
+Gare de Cassis
+Gare de La Ciotat
+Gare de St-Cyr-les-Lecq.la-Cad.
+Gare de Bandol
+Gare de Ollioules-Sanary-S-Mer
+Gare de La Seyne-Six-Fours
+Gare de La Garde
+Gare de La Pauline-Hyères
+Gare de La Crau
+Gare de Hyères
+Gare de Solliès-Pont
+Gare de Cuers-Pierrefeu
+Gare de Puget-Ville
+Gare de Gonfaron
+Gare de Le Luc-et-le-Cannet
+Gare de Pignans
+Gare de Vidauban
+Gare de Toulon
+Gare de Ollioules-Sanary-S-Mer
+Gare de Bandol
+Gare de St-Cyr-les-Lecq.la-Cad.
+Gare de La Ciotat
+Gare de Aubagne
+Gare de Miramas
+Gare de St-Martin-de-Crau
+Gare de Arles
+Gare de Avignon-Centre
+Gare de Gardanne
+Gare de Simiane
+Gare de Martigues
+Gare de Sausset-les-Pins
+Gare de Carry-le-Rouet
+Gare de Istres
+Gare de Rassuen
+Gare de Fos-sur-Mer
+Gare de Port-de-Bouc
+Gare de Croix-Sainte
+Gare de Martigues
+Gare de La Couronne
+Gare de Sausset-les-Pins
+Gare de Carry-le-Rouet
+Gare de La Redonne-Ensuès
+Gare de Niolon
+Gare de L'Estaque
+Gare de Arenc-Euroméditerranée
+Neulise
+Balbigny Gare Routière
+Gare de St-Pierre-en-Faucigny
+Gare de Marignier
+Gare de Magland
+Gare de Pringy
+Gare de Groisy-Thorens-la-Caill
+Gare de Machilly
+Gare de Perrignier
+Gare de Chedde
+Gare de Steinbourg
+Gare de Wilwisheim
+Gare de Schwindratzheim
+Gare de Stephansfeld
+Gare de Vendenheim
+Gare de Petit-Croix
+Gare de Montreux-Vieux
+Gare de Dannemarie
+Gare de Altkirch
+Gare de Walheim
+Gare de Illfurth
+Gare de Zillisheim
+Gare de Flaxlanden
+Gare de Haguenau
+Gare de Marienthal
+Gare de Bischwiller
+Gare de Kurtzenhouse
+Gare de Weyersheim
+Gare de Hoerdt
+Gare de Mundolsheim
+Gare de Soultz-sous-Forêts
+Gare de Riedseltz
+Gare de Hunspach
+Gare de Hoffen
+Gare de Hoelschloch-Surbourg
+Gare de Walbourg
+Gare de Molsheim
+Gare de Dachstein
+Gare de Duttlenheim-Ernolsheim-
+Gare de Duppigheim
+Gare de Entzheim-Aéroport
+Gare de Lingolsheim
+Gare de Strasbourg-Roethig
+Gare de Limersheim
+Gare de Graffenstaden
+Gare de Matzenheim
+Gare de Kogenheim
+Gare de Ebersheim
+Gare de Metzeral
+Gare de Muhlbach-sur-Munster
+Gare de Breitenbach
+Gare de Luttenbach-près-Munster
+Gare de Munster
+Gare de Munster-Badischhof
+Gare de Gunsbach-Griesbach
+Gare de Wihr-au-Val-Soultzbach
+Gare de Walbach-la-Forge
+Gare de St-Gilles-L (Haut-Rhin)
+Gare de Turckheim
+Gare de Ingersheim-Cité-Sc.
+Gare de Logelbach
+Gare de Colmar-Mésanges
+Gare de Colmar-St-Joseph
+Gare de Barr
+Gare de Gertwiller
+Gare de Goxwiller
+Gare de Obernai
+Gare de Bischoffsheim
+Gare de Rosheim
+Gare de Dorlisheim
+Gare de Scherwiller
+Gare de Dambach-la-Ville
+Gare de Epfig
+Gare de Eichhoffen
+Gare de Rothau
+Gare de Schirmeck-la-Broque
+Gare de Russ-Hersbach
+Gare de Wisches
+Gare de Muhlbach-sur-Bruche-Lut
+Gare de Mullerhof
+Gare de Urmatt
+Gare de Heiligenberg-Mollkirch
+Gare de Gresswiller
+Gare de Mutzig
+Gare de Saales
+Gare de Bourg-Bruche
+Gare de St-Blaise-Roche-Poutay
+Gare de Fouday
+Gare de Provenchères-sur-Fave
+Gare de Lutterbach Tram-train
+Gare de Mulhouse-Musées
+Gare de Mulhouse Dornach TT
+Gare de Zu-Rhein
+Gare de Daguerre
+Gare de Mulhouse Tour Nessel
+Gare de Mulhouse Porte Haute
+Gare de Mulhouse Mairie
+Gare de Mulhouse Porte-Jeune
+Gare de Mulhouse République
+Gare de Mulhouse-Gare-Centrale
+Gare de Thann
+Gare de Vieux-Thann
+Gare de Vieux-Thann-Zi
+Gare de Cernay (Haut-Rhin)
+Gare de Graffenwald
+Gare de Lutterbach Tram-train
+Gare de Mulhouse-Musées
+Gare de Mulhouse Dornach TT
+Gare de Zu-Rhein
+Gare de Daguerre
+Gare de Mulhouse Tour Nessel
+Gare de Mulhouse Porte Haute
+Gare de Mulhouse Mairie
+Gare de Mulhouse Porte-Jeune
+Gare de Mulhouse République
+Gare de Mulhouse-Gare-Centrale
+Gare de Thann-Saint-Jacques
+Gare de Thann-Centre
+Gare de Kruth
+Gare de Oderen
+Gare de Fellering
+Gare de Wesserling
+Gare de Ranspach
+Gare de St-Amarin
+Gare de Moosch
+Gare de Willer-sur-Thur
+Gare de Bitschwiller (Ht-Rhin)
+Gare de Thann-Saint-Jacques
+Gare de Thann-Centre
+Gare de Thann
+Gare de Vieux-Thann
+Gare de Vieux-Thann-Zi
+Gare de Cernay (Haut-Rhin)
+Gare de Graffenwald
+Gare de Lutterbach (Haut-Rhin)
+Gare de Niederbronn
+Gare de Reichshoffen-Ville
+Gare de Gundershoffen
+Gare de Mertzwiller
+Gare de Schweighouse (Bas-Rhin)
+Gare de Igney-Avricourt
+Gare de Chaumont
+Gare de Langres
+Gare de Paris-Est
+Gare de Nogent-sur-Seine
+Gare de Romilly-sur-Seine
+Gare de Troyes
+Gare de Vendeuvre (Aube)
+Gare de Bar-sur-Aube
+Gare de Longueville (S.-et-M.)
+Gare de Contrexéville
+Gare de Vittel
+Gare de Champagne-Ardenne
+Gare de Reims-Maison-Blanche
+Gare de Franchet-D'espèrey
+Gare de Reims
+Gare de Bazancourt
+Gare de Rethel
+Gare de Amagne-Lucquy
+Gare de Poix-Terron
+Gare de Château-Thierry
+Gare de Dormans
+Gare de Ay
+Gare de Avenay
+Gare de Rilly-la-Montagne
+Gare de Germaine
+Gare de Nouzonville
+Gare de Joigny-sur-Meuse
+Gare de Bogny-sur-Meuse
+Gare de Monthermé
+Gare de Deville
+Gare de Laifour
+Gare de Anchamps
+Gare de Revin
+Gare de Fumay
+Gare de Haybes
+Gare de Fépin
+Gare de Vireux-Molhain
+Gare de Aubrives
+Gare de Givet
+Gare de St-Dizier
+Gare de La Ferté-sous-Jouarre
+Gare de Fismes
+Gare de Magneux-Courlandon
+Gare de Breuil-Romain
+Gare de Jonchery-sur-Vesle
+Gare de Muizon (PN32)
+Gare de Laon
+Gare de Coucy-les-Eppes
+Gare de St-Erme
+Gare de Amifontaine
+Gare de Guignicourt (Aisne)
+Gare de Aguilcourt-Variscourt
+Gare de Loivre
+Gare de Courcy-Brimont
+Gare de Prunay
+Gare de Val-de-Vesle (Marne)
+Gare de Sept-Saulx
+Gare de Mourmelon-le-Petit
+Gare de Chevillon
+Gare de Joinville
+Gare de Donjeux
+Gare de Froncles
+Gare de Vignory
+Gare de Bologne
+Gare de Leval
+Gare de Dompierre (Nord)
+Gare de St Hilaire
+Gare de Avesnes
+Gare de Avesnelles
+Gare de Sains du Nord
+Gare de Fourmies
+Gare de Anor
+Gare de Hirson-Ecoles
+Gare de Hirson
+Gare de Orchies
+Gare de St-Amand-les-Eaux
+Gare de Valenciennes
+Gare de Le Poirier Université
+Gare de Le Quesnoy (Nord)
+Gare de Lesquin
+Gare de Templeuve
+Gare de Liart-SNCF
+Gare de Mont de Terre
+Gare de Fretin (Nord)
+Gare de Ennevelin
+Gare de Nomain
+Gare de Landas
+Gare de Rosult
+Gare de Escaudoeuvres
+Gare de Iwuy
+Gare de Bouchain
+Gare de Lourches
+Gare de Denain
+Gare de Prouvy Thiant
+Gare de Trith St Léger
+Gare de Hautmont
+Gare de Jeumont
+Gare de Berlaimont
+Gare de Sous-le-Bois
+Gare de Louvroil
+Gare de Les Bons Pères
+Gare de Recquignies
+Gare de Ors
+Gare de Landrecies
+Gare de Hachette
+Gare de Fresnoy-le-Grand
+Gare de Bohain
+Gare de Lille Porte de Douai
+Gare de Lille CHR
+Gare de Loos lès Lille
+Gare de Haubourdin
+Gare de Santes
+Gare de Wavrin
+Gare de Don Sainghin
+Gare de Marquillies
+Gare de Salomé
+Gare de La Bassée
+Gare de Cuinchy
+Gare de Beuvry (Pas de Calais)
+Gare de Béthune
+Gare de Lens
+Gare de Sallaumines
+Gare de Loison sous Lens
+Gare de Pont à Vendin
+Gare de Meurchin
+Gare de Bauvin Provin
+Gare de La Fontaine (Nord)
+Gare de Arras
+Gare de Maroeuil
+Gare de Frévin Capelle
+Gare de Aubigny en Artois
+Gare de Savy-Berlette
+Gare de Tincques
+Gare de St Pol sur Ternoise
+Gare de Les Fontinettes
+Gare de Calais Fréthun
+Gare de Wimille Wimereux
+Gare de Boulogne Tintelleries
+Gare de Le Haut-Banc
+Gare de Caffiers
+Gare de Pihen
+Gare de Hesdigneul
+Gare de Neufchâtel-Hardelot-Pge
+Gare de Dannes Camiers
+Gare de Pont de Briques
+Gare de Roeux (Pas de Calais)
+Gare de Biache St Vaast
+Gare de Vitry en Artois
+Gare de Brebières Sud
+Gare de Corbehem
+Gare de Douai
+Gare de Pont de la Deule
+Gare de Leforest
+Gare de Ostricourt
+Gare de Libercourt
+Gare de Phalempin
+Gare de Seclin
+Gare de Wattignies Templemars
+Gare de Ronchin
+Gare de Coron de Méricourt
+Gare de Billy Montigny
+Gare de Hénin Beaumont
+Gare de Dourges
+Gare de Pont de Sallaumines
+Gare de Aubigny au Bac
+Gare de Brunémont
+Gare de Arleux
+Gare de Cantin
+Gare de Sin le Noble
+Gare de Maurois
+Gare de Bertry
+Gare de Cattenières
+Gare de Wambaix
+Gare de Montigny en Ostrevent
+Gare de Somain
+Gare de Wallers
+Gare de Raismes (Nord)
+Gare de Beuvrages
+Gare de Daours
+Gare de Corbie
+Gare de Heilly
+Gare de Méricourt Ribémont
+Gare de Buire sur l'Ancre
+Gare de Albert
+Gare de Miraumont
+Gare de Achiet
+Gare de Courcelles-le-Comte
+Gare de Boisleux
+Gare de Hazebrouck
+Gare de Cassel
+Gare de Arnèke
+Gare de Esquelbecq
+Gare de Bergues
+Gare de Dunkerque
+Gare de Pérenchies
+Gare de Armentières
+Gare de Nieppe
+Gare de Steenwerck
+Gare de Bailleul (Nord)
+Gare de Strazeele
+Gare de Coudekerque Branche
+Gare de La Madeleine (Nord)
+Gare de St-André (Nord)
+Gare de Lille Europe
+Gare de Grande Synthe
+Gare de Bourbourg
+Gare de Gravelines
+Gare de Beau Marais
+Gare de Vimy
+Gare de Avion
+Gare de Bully Grenay
+Gare de Noeux
+Gare de Liévin
+Gare de Lillers
+Gare de Ham en Artois
+Gare de Isbergues
+Gare de Ebblinghem
+Gare de Renescure
+Gare de St Omer
+Gare de Watten Eperlecques
+Gare de Ruminghem
+Gare de Audruicq
+Gare de Nortkerque
+Gare de Pont d'Ardres
+Gare de Bailleul Sir Berthoult
+Gare de Farbus
+Gare de Loos en Gohelle
+Gare de Mazingarbe
+Gare de Fouquereuil
+Gare de Chocques
+Gare de Thiennes
+Gare de Steenbecque
+Gare de Origny-en-Thiérache
+Gare de La Bouteille
+Gare de Vervins
+Gare de Marle-sur-Serre
+Gare de Voyenne
+Gare de Dercy-Froidmont
+Gare de Verneuil-sur-Serre
+Gare de Barenton-Bugny
+Gare de Persan-Beaumont
+Gare de Chambly
+Gare de Bornel-Belle-Eglise
+Gare de Esches
+Gare de Méru
+Gare de Laboissière-le-Déluge
+Gare de St-Sulpice-Auteuil
+Gare de Beauvais-Gare-SNCF
+Gare de Montataire
+Gare de Cramoisy
+Gare de Cires-lès-Mello
+Gare de Balagny-St-Epin
+Gare de Mouy-Bury
+Gare de Heilles-Mouchy
+Gare de Hermes-Berthecourt
+Gare de Villers-St-Sépulcre
+Gare de Montreuil-sur-Thérain
+Gare de Rochy-Condé
+Gare de Herchies
+Gare de Milly-sur-Thérain
+Gare de St-Omer-en-Chaussée
+Gare de Marseille-en-Beauvaisis
+Gare de Grandvilliers
+Gare de Feuquières-Broquiers
+Gare de Orry-la-Ville-Coye
+Gare de Chantilly-Gouvieux
+Gare de Longueil-Annel
+Gare de Thourotte
+Gare de Ribécourt
+Gare de Ourscamps
+Gare de Appilly
+Gare de Viry-Noureuil
+Gare de Mennessis
+Gare de Montescourt
+Gare de Villers-St-Paul
+Gare de Rieux-Angicourt
+Gare de Chevrières
+Gare de Le Meux-Croix-St-Ouen
+Gare de Jaux
+Gare de Longueil-Ste-Marie
+Gare de Dreuil-lès-Amiens
+Gare de Ailly-sur-Somme
+Gare de Picquigny
+Gare de Hangest
+Gare de Longpré-Corps-Saints
+Gare de Pont-Rémy
+Gare de Rémy (Oise)
+Gare de Estrées-St-Denis
+Gare de Wacquemoulin
+Gare de Tricot
+Gare de Montdidier-SNCF
+Gare de Hargicourt-Pierrepont
+Gare de Moreuil
+Gare de Thézy-Glimont
+Gare de Boves
+Gare de Laigneville
+Gare de Liancourt-Rantigny
+Gare de St-Rémy-en-l'Eau
+Gare de Avrechy
+Gare de Gannes
+Gare de Breteuil-Embranchement
+Gare de La Faloise
+Gare de Ailly-sur-Noye
+Gare de Dommartin-Remiencourt
+Gare de Villers-Bretonneux
+Gare de Marcelcave
+Gare de Rosières (Somme)
+Gare de Chaulnes-SNCF
+Gare de Nesle (Somme)
+Gare de Ham (Somme)
+Gare de Flavy-le-Martel
+Gare de La Fère
+Gare de Versigny
+Gare de Crépy-Couvron
+Gare de Crépy-en-Valois
+Gare de Vaumoise
+Gare de Villers-Cotterets
+Gare de Corcy
+Gare de Longpont
+Gare de Vierzy
+Gare de Soissons
+Gare de Crouy
+Gare de Margival
+Gare de Vauxaillon
+Gare de Anizy-Pinon
+Gare de Clacy-Mons
+Gare de Ormoy-Villers
+Gare de Dammartin-Juilly-St-Mar
+Gare de Le Plessis-Belleville
+Gare de Nanteuil-le-Haudouin
+Gare de Rosny-sur-Seine
+Gare de Bonnières
+Gare de Montivilliers
+Gare de J.Monod-la-Demi-Lieue
+Gare de Harfleur (Halte)
+Gare de Le Havre-Graville
+Gare de Rolleville
+Gare de Epouville
+Gare de Fécamp
+Gare de Etainhus-St-Romain
+Gare de St-Laurent-Gainneville
+Gare de Harfleur
+Gare de Barentin
+Gare de Pavilly
+Gare de Foucart-Alvimare
+Gare de Tourville
+Gare de St-Etienne-du-Rouvray
+Gare de Sotteville
+Gare de Maromme
+Gare de Malaunay-le-Houlme
+Gare de Motteville
+Gare de St-Victor
+Gare de Longueville-sur-Scie
+Gare de St-Aubin-sur-Scie
+Gare de Moult-Argences
+Gare de Frénouville-Cagny
+Gare de Betton
+Gare de Chevaigne
+Gare de St-Germain-sur-Ille
+Gare de St-Médard-sur-Ille
+Gare de Montreuil-sur-Ille
+Gare de Dingé
+Gare de Combourg
+Gare de Bonnemain
+Gare de La Fresnais
+Gare de La Gouesnière-Cancale
+Gare de St-Malo
+Gare de Gourland
+Gare de Trégonneau-Squiffiec
+Gare de Brélidy-Plouec
+Gare de Pontrieux (Halte)
+Gare de Pontrieux
+Gare de Frynaudour
+Gare de Traou Nez
+Gare de Lancerf
+Gare de Paimpol
+Gare de Plounérin
+Gare de Plouigneau
+Gare de Arnage
+Gare de Laigné-St-Gervais
+Gare de Mayet
+Gare de Aubigné-Racan
+Gare de Vaas
+Gare de St-Paterne
+Gare de Neuillé-Pont-Pierre
+Gare de St-Antoine-du-Rocher
+Gare de La Membrolle-sur-Chois.
+Gare de Neuville-sur-Sarthe
+Gare de La Guierche
+Gare de Teillé (Sarthe)
+Gare de St-Nazaire
+Gare de Pornichet
+Gare de La Baule-les-Pins
+Gare de La Baule-Escoublac
+Gare de Le Pouliguen
+Gare de Batz-sur-Mer
+Gare de Le Croisic
+Gare de Chantenay
+Gare de La Basse-Indre-St-Herb.
+Gare de Couéron
+Gare de St-Etienne-de-Montluc
+Gare de Cordemais
+Gare de Donges
+Gare de Montoir-de-Bretagne
+Gare de La Croix-de-Méan
+Gare de Penhoet
+Gare de La Mothe-Achard
+Gare de Olonne-sur-Mer
+Gare de Les Sables-d'Olonne
+Gare de Rezé-Pont-Rousseau
+Gare de Bouaye
+Gare de Port-St-Père-St-M.
+Gare de Ste-Pazanne
+Gare de St-Hilaire-de-Chaléons
+Gare de Bourgneuf-en-Retz
+Gare de Les Moutiers-en-Retz
+Gare de La Bernerie-en-Retz
+Gare de Pornic
+Gare de Machecoul
+Gare de Challans
+Gare de St-Hilaire-de-Riez SNCF
+Gare de St-Gilles-Croix-de-Vie
+Gare de Châteaubriant-TT
+Gare de Issé
+Gare de Abbaretz
+Gare de Nort-sur-Erdre
+Gare de Sucé-Sur-Erdre
+Gare de La-Chapelle-Aulnay
+Gare de La-Chapelle-Centre
+Gare de Erdre-Active
+Gare de Babinière
+Gare de Haluchère-Batignolles
+Gare de Nantes
+Gare de Cugand
+Gare de Boussay-la-Bruffière
+Gare de Torfou-Tiffauges
+Gare de St-Sébastien-P-E
+Gare de St-Sébastien-F-R
+Gare de Vertou
+Gare de La Haie-Fouassière
+Gare de Le Pallet
+Gare de Gorges
+Gare de Clisson
+Gare de La Douzillère
+Gare de Montbazon
+Gare de Veigné
+Gare de Esvres
+Gare de Cormery
+Gare de Courcay-Tauxigny
+Gare de Reignac
+Gare de Chambourg
+Gare de Loches
+Gare de Magnette
+Gare de Les Trillers
+Gare de La Ville-Gozet
+Gare de Urçay
+Gare de Lunery
+Gare de Bigny
+Gare de St-Cyr-en-Val-La-Source
+Gare de La Ferté-St-Aubin
+Gare de Lamotte-Beuvron
+Gare de Nouan-le-Fuzelier
+Gare de Theillay
+Gare de Reuilly (Indre)
+Gare de Ste-Lizaigne
+Gare de Issoudun
+Gare de Neuvy-Pailloux
+Gare de Châteauroux
+Gare de Luant
+Gare de Lothiers
+Gare de Chabenet
+Gare de Argenton-sur-Creuse
+Gare de Eguzon
+Gare de St-Sébastien
+Gare de La Souterraine
+Gare de Fromental
+Gare de Bersac
+Gare de La Jonchère
+Gare de Les Bardys
+Gare de Beillant
+Gare de Montmoreau
+Gare de Chalais
+Gare de St-Aigulin-la-Roche-Cha
+Gare de Les Eglisottes
+Gare de Vayres
+Gare de St-Sulpice-Izon
+Gare de St-Loubès
+Gare de La Gorp
+Gare de Bassens
+Gare de Cavignac
+Gare de Gauriaguet
+Gare de Aubie-St-Antoine
+Gare de Cubzac-les-Ponts
+Gare de La Grave-d'Ambarès-G-i
+Gare de Ste-Eulalie-Carbon-Blan
+Gare de Bègles
+Gare de Villenave-d'Ornon
+Gare de Cadaujac
+Gare de St-Médard-d'Eyrans
+Gare de Portets
+Gare de Arbanats
+Gare de Podensac
+Gare de Barsac
+Gare de Preignac
+Gare de Felletin-Gare
+Gare de Aubusson
+Gare de Lavaveix-les-Mines
+Gare de Albi-Ville
+Gare de Marssac-sur-Tarn
+Gare de Rabastens-Couffouleux
+Gare de Gragnague
+Gare de Carmaux
+Gare de Albi-Madeleine.
+Gare de Roqueserière-Buzet
+Gare de Luc-Primaube
+Gare de Baraqueville-Carce.Pey.
+Gare de Naucelle
+Gare de Tanus
+Gare de Labège-Village
+Gare de Montlaur
+Gare de Pins Justaret
+Gare de Venerque-le-Vernet
+Gare de Auterive
+Gare de Cintegabelle
+Gare de Saverdun
+Gare de Vernet-d'Ariège
+Gare de Pamiers
+Gare de Varilhes
+Gare de St-Jean-de-Verges
+Gare de Foix
+Gare de Tarascon-sur-Ariège
+Gare de Les Cabannes
+Gare de Luzenac-Garanou
+Gare de Ax-les-Thermes
+Gare de Mérens-les-Vals
+Gare de Andorre-L'Hospitalet
+Gare de Porte-Puymorens
+Gare de Clermont - La Rotonde
+Gare de Royat-Chamalières
+Gare de Durtol-Nohanent
+Gare de Volvic
+Gare de Chantenay-St-Imbert
+Gare de Villeneuve-sur-Allier
+Gare de Vayrac
+Gare de Bétaille
+Gare de Roanne
+Gare de Tarare
+Gare de Bédarieux
+Gare de Magalas
+Gare de Millau
+Gare de St-Georges-de-Luzençon
+Gare de St-Rome-de-Cernon
+Gare de Tournemire-Roquefort
+Gare de Montpaon
+Gare de Ceilhes-Roqueredonde
+Gare de Les Cabrils
+Gare de Lunas
+Gare de Le Bousquet-d'Orb
+Gare de St-Chély-d'Apcher
+Gare de Aumont-Aubrac
+Gare de Banassac-la-Canourgue
+Gare de Campagnac-St-Geniez
+Gare de Sévérac-le-Château
+Gare de Avignon-TGV
+Gare de Montfavet
+Gare de Morières-lès-Avignon
+Gare de St-Saturnin-d'Avignon
+Gare de Gadagne
+Gare de Le Thor
+Gare de L'Isle-s-Sorgue - Font
+Gare de Cavaillon
+Gare de Orgon
+Gare de Sénas
+Gare de Lamanon
+Gare de Salon
+Gare de St-Chamas
+Gare de Rognac
+Gare de Pas-des-Lanciers
+Gare de Courthézon
+Gare de Bédarrides
+Gare de Sorgues-Chât.du-Pape
+Gare de Carpentras
+Gare de Monteux
+Gare de Entraigues-S-La-Sorgue
+Gare de St-Martin-du-Mont
+Gare de Pont-d'Ain
+Gare de Ambronay-Priay
+Gare de Pont-de-Veyle
+Gare de Vonnas
+Gare de Mézériat
+Gare de Polliat
+Gare de St-Rambert-en-Bugey
+Gare de Vions-Chanaz
+Gare de Chindrieux
+Gare de Viviers-du-Lac
+Gare de Goncelin
+Gare de Brignoud
+Gare de Lancey
+Gare de Echirolles
+Gare de Rives
+Gare de Réaumont-St-Cassien
+Gare de Voreppe
+Gare de Virieu-sur-Bourbre
+Gare de Chabons
+Gare de Le Grand-Lemps
+Gare de Poliénas
+Gare de Moirans-Galifette
+Gare de St-Egrève-St-Robert
+Gare de Pont-de-Claix
+Gare de Jarrie-Vizille
+Gare de St-Georges-de-Commiers
+Gare de Vif
+Gare de Monestier-de-Clermont
+Gare de Clelles-Mens
+Gare de Lus-la-Croix-Haute
+Gare de Aspres-sur-Buech
+Gare de St-Clair-les-Roches
+Gare de St-Rambert-d'Albon
+Gare de St-Vallier-sur-Rhône
+Gare de Lyon-Jean-Macé
+Gare de CRÊCHE SUR SAÔNE - Mair
+Gare de Pontanevaux
+Gare de Romanèche-Thorins
+Gare de St-Georges-de-Reneins
+Gare de Anse
+Gare de Quincieux
+Gare de Albigny-Neuville
+Gare de Couzon-au-Mont-d'Or
+Gare de Collonges-Fontaines
+Gare de Donzère
+Gare de Loriol
+Gare de Firminy
+Gare de Le Chambon-Feugerolles
+Gare de La Ricamarie
+Gare de St-Etienne-Bellevue
+Gare de St-Etienne-le-Clapier
+Gare de St-Etienne-Carnot
+Gare de St-Etienne-Châteaucreux
+Gare de St-Chamond
+Gare de Rive-de-Gier
+Gare de Givors-Ville
+Gare de Givors-Canal
+Gare de Grigny-Le Sablon
+Gare de Vernaison
+Gare de Irigny - Yvours
+Gare de Pierre-Bénite
+Gare de Oullins
+Gare de Ceyzériat
+Gare de Villereversure
+Gare de Simandre-sur-Suran
+Gare de Cize-Bolozon
+Gare de Nurieux Gare
+Gare de Brion-Montréal-la-Cluse
+Gare de Bellignat
+Gare de Oyonnax
+Gare de Le Coteau
+Gare de Régny
+Gare de St-Victor-Thizy
+Gare de Amplepuis
+Gare de Pontcharra-St-Forgeux
+Gare de St-Romain-de-Popey
+Gare de L'Arbresle
+Gare de Chazay-Marcilly
+Gare de La Valbonne
+Gare de Montluel
+Gare de Beynost
+Gare de St-Maurice-de-Beynost
+Gare de Miribel
+Gare de Crépieux-la-Pape
+Gare de St-Jodard
+Gare de Balbigny
+Gare de Feurs
+Gare de Montrond-les-Bains
+Gare de Veauche St Galmier
+Gare de Bouthéon
+Gare de St-Etienne-la-Terrasse
+Gare de St Fons
+Gare de Feyzin
+Gare de Sérézin
+Gare de Chasse-sur-Rhône
+Gare de Estressin
+Gare de Vénissieux
+Gare de St-Priest
+Gare de St-Quentin-Fallavier
+Gare de L'Isle-d'Abeau
+Gare de Cessieu
+Gare de Servas-Lent
+Gare de St-Paul-de-Varax
+Gare de Marlieux-Chatillon
+Gare de Villars-les-Dombes
+Gare de St-Marcel-en-Dombes
+Gare de St-André-de-Corcy
+Gare de Mionnay
+Gare de Les Echets
+Gare de Sathonay-Rillieux
+Gare de Boën
+Gare de Montbrison
+Gare de St-Romain-le-Puy
+Gare de Sury-le-Comtal
+Gare de Bonson
+Gare de Andrézieux
+Gare de La Fouillouse
+Gare de Bas-Monistrol
+Gare de Aurec
+Gare de Fraisse-Unieux
+Gare de Lavoûte-sur-Loire
+Gare de St-Vincent-le-Château
+Gare de Vorey
+Gare de Chamalières
+Gare de Retournac
+Gare de Pont-de-Lignon
+Gare de L'Arbresle
+Gare de Fleurieux-sur-Arbresle
+Gare de Lentilly
+Gare de Lentilly-Charpenay
+Gare de La Tour-de-Salvagny
+Gare de Casino-Lacroix-Laval
+Gare de Charbonnières-les-Bains
+Gare de Le Méridien
+Gare de Tassin
+Gare de Ecully-la-Demi-Lune
+Gare de Lyon-Gorge-de-Loup
+Gare de Lyon-St-Paul
+Gare de Sain-Bel
+Gare de Lozanne
+Gare de Civrieux-d'Azergues
+Gare de Dommartin-Lissieu
+Gare de Dardilly-Le-Jubin
+Gare de Dardilly-Les-Mouilles
+Gare de Les Flachères
+Gare de Brignais
+Gare de Chaponost
+Gare de Francheville
+Gare de Alai
+Gare de Sennecey-le-Grand
+Gare de Fleurville-Pont-de-Vaux
+Gare de Senozan
+Gare de Gevrey-Chambertin
+Gare de Vougeot-Gilly-Les-Cît.
+Gare de Corgoloin
+Gare de Meursault
+Gare de Rully
+Gare de Fontaines-Mercurey
+Gare de St-Léger-sur-Dheune
+Gare de Cheilly-les-Maranges
+Gare de Santenay-les-Bains
+Gare de Roche-lez-Beaupré
+Gare de Novillars
+Gare de Deluz
+Gare de Laissey
+Gare de Rennes
+Gare de Fougères
